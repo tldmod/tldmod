@@ -6066,7 +6066,8 @@ Your duty is to help in our struggle, {playername}. When you prove yourself wort
   
 #TLD: Ask a friendly king for reward items 
 [anyone|plyr,"lord_talk",[
-     (faction_slot_eq, "$g_talk_troop_faction", slot_faction_leader, "$g_talk_troop"), #must be a king
+     (this_or_next|faction_slot_eq, "$g_talk_troop_faction", slot_faction_leader, "$g_talk_troop"), #must be a king
+     (faction_slot_eq, "$g_talk_troop_faction", slot_faction_marshall, "$g_talk_troop"), #or a marshall
      (neg|troop_slot_ge, "$g_talk_troop", slot_troop_prisoner_of_party, 0)], 
 "I want to request a special item.", "lord_get_reward_item_ask",[]],
 
@@ -6075,7 +6076,12 @@ Your duty is to help in our struggle, {playername}. When you prove yourself wort
    
 [anyone|plyr|repeat_for_100,"lord_get_reward_item", [
      (store_repeat_object, ":rank_index"),
-     (is_between, ":rank_index", 0, 10),
+     (assign, ":max_rank", 10),
+     (try_begin),
+        (neg|faction_slot_eq, "$g_talk_troop_faction", slot_faction_leader, "$g_talk_troop"), #marshalls only give equipment up to rank 5
+        (assign, ":max_rank", 6),
+     (try_end),
+     (is_between, ":rank_index", 0, ":max_rank"),
      (call_script, "script_get_faction_rank", "$g_talk_troop_faction"),(assign, ":rank", reg0), #rank points to rank number 0-9
      
      (ge, ":rank", ":rank_index"), #player of sufficient rank?

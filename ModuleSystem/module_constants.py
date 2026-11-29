@@ -2236,13 +2236,13 @@ fac_reward_items_list = [
 #fac_gondor
 [(2,itm_cooking_cauldron,0),(3,itm_herbarium_reward,0),(4,itm_gondor_shield_e, 0), (5, itm_silmarillion_reward, 0), (6, itm_gon_tower_guard, 0), (7, itm_tower_guard_helm, 0), (8, itm_westernesse1h_reward, 0), (9, itm_horn_gondor_reward, 0)],
 #fac_dwarf
-[(2,itm_pipeweed_reward,0),(3,itm_hammer_reward ,0),(4,itm_dwarf_throwing_axe_reward, 0), (5, itm_dwarf_shield_reward, 0), (6, itm_gauntlets_reward, imod_lordly), (7, itm_dwarf_armor_c, imod_lordly), (8, itm_dwarf_great_axe_reward, 0), (9, itm_dwarf_helm_p, imod_lordly)],
+[(2,itm_pipeweed_reward,0),(3,itm_hammer_reward ,0),(4,itm_dwarf_throwing_axe_reward, 0), (5, itm_gauntlets_reward, imod_lordly),(6, itm_dwarf_shield_reward, 0), (7, itm_dwarf_armor_c, imod_lordly), (8, itm_dwarf_great_axe_reward, 0), (9, itm_dwarf_helm_p, imod_lordly)],
 #fac_rohan
 [(2,itm_cooking_cauldron,0),(3,itm_map           ,0),(4,itm_rohirrim_courser2, imod_heavy), (5, itm_rohan_lance_banner_horse, imod_balanced), (6, itm_rohan_armor_th, 0), (7, itm_rohan_saddle, imodbit_lordly), (8, itm_eorl_cavalry_sword, 0), (9, itm_mearas_reward, 0)],
 #fac_mordor
 [(2,itm_cooking_cauldron,0),(3,itm_orc_brew      ,0),(4,itm_orc_hammer, imod_balanced), (5, itm_warg_reward, 0), (6, itm_angmar_whip_reward, 0), (7, itm_m_cap_armor, imod_reinforced), (8, itm_mordor_warhorse2, imod_heavy), (9, itm_nazgul_sword, 0)],
 #fac_isengard
-[(2,itm_cooking_cauldron,0),(3,itm_orc_brew      ,0),(4,itm_gauntlets_reward, imod_hardened), (5, itm_warg_reward, imod_heavy), (6, itm_torque_reward, 0), (7, itm_silmarillion_reward, 0), (8, itm_isen_uruk_heavy_reward, imod_lordly), (9, itm_tome_of_knowledge, 0)],
+[(2,itm_cooking_cauldron,0),(3,itm_orc_brew      ,0),(4,itm_gauntlets_reward, imod_hardened), (5, itm_warg_reward, imod_heavy), (6, itm_pipeweed_reward, 0), (7, itm_silmarillion_reward, 0), (8, itm_isen_uruk_heavy_reward, imod_lordly), (9, itm_tome_of_knowledge, 0)],
 #fac_lorien
 [(2,itm_lembas          ,0),(3,itm_athelas_reward,0),(4,itm_elven_amulet_reward, 0), (5, itm_elven_cloak , 0), (6, itm_silmarillion_reward, 0), (7, itm_tiara_reward, 0), (8, itm_lorien_bow_reward, imod_balanced), (9, itm_phial_reward, 0)],
 #fac_imladris
