@@ -4298,7 +4298,7 @@ tld_animals_join_battle =(
         (try_begin), #Dimborn trait
             (main_party_has_troop, "trp_npc17"),
             (store_character_level, ":dimborn_level", "trp_npc17"),
-            (ge, ":dimborn_level", 7),
+            (ge, ":dimborn_level", 9),
             (troop_get_slot, ":dimborn_bear", "trp_npc17", slot_troop_state), #re-use slot
             (neq, ":dimborn_bear", -1), #slot=-1 means search forbidden
             (neq, ":dimborn_bear", 1000), #slot=1000 means trait active

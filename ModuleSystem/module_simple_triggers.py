@@ -3544,8 +3544,8 @@ simple_triggers = [
     
     (try_begin), #Dimborn asks for leave to find bear companion
       (main_party_has_troop, "trp_npc17"), #player has Dimborn
-      (troop_get_slot, ":score", "trp_npc17", slot_troop_state), #score only starts counting up after Dimborn has reached level 7
-      (this_or_next|is_between, ":score", 5, 100), #initial encounter, these high numbers help with stages
+      (troop_get_slot, ":score", "trp_npc17", slot_troop_state), #score only starts counting up after Dimborn has reached level 9
+      (this_or_next|is_between, ":score", 7, 100), #initial encounter, these high numbers help with stages
       (this_or_next|is_between, ":score", 108, 200), #first reminder
       (is_between, ":score", 206, 300), #second reminder
       (assign, "$talk_context", tc_starting_quest),

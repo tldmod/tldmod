@@ -2179,6 +2179,7 @@ game_menus = [
    "none",
 	[ (assign, "$g_player_icon_state", pis_normal),
 	  (call_script,"script_maybe_relocate_player_from_z0"),
+	  #(call_script,"script_move_party_to_hardcoded_locations", p_main_party),
 	  # (party_get_current_terrain, reg78,"p_main_party"),
 	  # (display_message, "@{!}current terrain: {reg78}"),
       	# (party_get_position, pos1, "p_main_party"),
@@ -12846,7 +12847,7 @@ game_menus = [
                               (party_stack_get_size, ":stack_size", "p_main_party", ":stack_no"),
                               (party_stack_get_num_wounded, ":num_wounded", "p_main_party", ":stack_no"),
                               (val_sub, ":stack_size", ":num_wounded"),
-                              (gt, ":stack_size"),
+                              (gt, ":stack_size", 0),
                               (troop_set_slot,"trp_temp_array_a",":slot",":stack_troop"),
                               (val_add,":slot",1),
                               (party_add_members, "p_temp_party_2", ":stack_troop", ":stack_size"),
@@ -13482,7 +13483,7 @@ game_menus = [
     (try_begin), #Dimborn trait
         (main_party_has_troop, "trp_npc17"),
         (store_character_level, ":dimborn_level", "trp_npc17"),
-        (ge, ":dimborn_level", 7),
+        (ge, ":dimborn_level", 9),
         (troop_get_slot, ":dimborn_bear", "trp_npc17", slot_troop_state), #re-use slot
         (neq, ":dimborn_bear", -1), #slot=-1 means search forbidden
         (neq, ":dimborn_bear", 1000), #slot=1000 means trait active
@@ -13978,7 +13979,7 @@ game_menus = [
           (party_stack_get_size, ":stack_size", "p_main_party", ":stack_no"),
           (party_stack_get_num_wounded, ":num_wounded", "p_main_party", ":stack_no"),
           (val_sub, ":stack_size", ":num_wounded"),
-          (gt, ":stack_size"),
+          (gt, ":stack_size", 0),
           (troop_set_slot,"trp_temp_array_a",":slot",":stack_troop"),
           (val_add,":slot",1),
           (party_add_members, "p_temp_party_2", ":stack_troop", ":stack_size"),

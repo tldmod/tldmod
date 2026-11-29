@@ -2714,7 +2714,7 @@ ai_scripts = [
 
 ]),
 
-# script_cf_check_active_factions_in_theater
+# script_check_active_factions_in_theater
 # Input: Faction Theater
 # Output: If there are no more active factions in the theater, assign reg0 to Theater Cleared (1).
 # Output: If there are still active factions in the theater, assign reg0 to  Theater NOT Cleared / Do nothing (0)

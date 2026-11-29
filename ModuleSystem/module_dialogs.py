@@ -1862,7 +1862,7 @@ Let's speak again when you are more accomplished.", "close_window", [(call_scrip
                     (eq, "$g_talk_troop", "trp_npc17"), #Dimborn
                     (eq, "$talk_context", tc_starting_quest), 
                     (troop_get_slot, ":score", "trp_npc17", slot_troop_state),
-                    (is_between, ":score", 10, 100), #first encounter
+                    (is_between, ":score", 1, 100), #first encounter
                     (troop_get_slot, ":honorific", "$g_talk_troop", slot_troop_honorific),
                     (str_store_string, s5, ":honorific"),
                      ],
