@@ -12539,14 +12539,6 @@ game_menus = [
 	 (try_end),],
 	[
 	 ("evil_war_tut_continue", [], "Continue...", [
-	 	(faction_get_slot, ":capital", "$players_kingdom", slot_faction_capital),
-	    (str_store_party_name, s1, ":capital"),
-	    (faction_get_slot, ":faction_lord", "$players_kingdom", slot_faction_leader),
-	    (str_store_troop_name_link, s9, ":faction_lord"),
-	    (setup_quest_text, "qst_tld_introduction"),
-	    (str_store_string, s2, "@Go to {s1} and speak with {s9}."),
-	    (call_script, "script_start_quest", "qst_tld_introduction", ":faction_lord"),
-	    (quest_set_slot, "qst_tld_introduction", slot_quest_target_troop, ":faction_lord"),
 	    (change_screen_map),
 	]),
 ]),

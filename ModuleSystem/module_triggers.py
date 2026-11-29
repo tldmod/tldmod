@@ -1340,14 +1340,21 @@ triggers = [
       (try_for_range, ":beacon", "p_amon_din", "p_scout_party"),
         (enable_party, ":beacon"),
       (try_end),
+
+      (faction_get_slot, ":faction_lord", "$players_kingdom", slot_faction_marshall),
+      (str_store_troop_name_link, s9, ":faction_lord"),
+      (setup_quest_text, "qst_tld_introduction"),
+      (str_store_string, s2, "@Speak with {s9} for instructions."),
+      (call_script, "script_start_quest", "qst_tld_introduction", ":faction_lord"),
+      (quest_set_slot, "qst_tld_introduction", slot_quest_target_troop, ":faction_lord"),
       
-      #Send Gandalf on a little chat
-      (try_begin),
-        (faction_slot_eq, "$players_kingdom", slot_faction_side, faction_side_good),
-        (store_and, ":already_done", "$g_tld_conversations_done", tld_conv_bit_gandalf_advice),
-        (eq, ":already_done", 0),
-        (call_script, "script_send_on_conversation_mission", tld_cc_gandalf_advice),
-      (try_end),
+      # #Send Gandalf on a little chat #disabled
+      # (try_begin),
+        # (faction_slot_eq, "$players_kingdom", slot_faction_side, faction_side_good),
+        # (store_and, ":already_done", "$g_tld_conversations_done", tld_conv_bit_gandalf_advice),
+        # (eq, ":already_done", 0),
+        # (call_script, "script_send_on_conversation_mission", tld_cc_gandalf_advice),
+      # (try_end),
     
     ###WOTT
     (else_try),

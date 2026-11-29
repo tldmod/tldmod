@@ -24697,7 +24697,7 @@ scripts = [
     #fill up dialog lines in strings s50, s51... and set number of lines
     ##GANDALF
     (try_begin),
-      (eq, ":convo_code", tld_cc_gandalf_advice),
+      (eq, ":convo_code", tld_cc_gandalf_advice), #Invain: disabled, dialog was awkward anyway and now we trigger the tutorial quest directly at war start
       
       # find closest good faction
       (faction_get_slot, ":player_capital", "$players_kingdom", slot_faction_capital),
