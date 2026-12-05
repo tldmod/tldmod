@@ -10414,6 +10414,7 @@ game_menus = [
               (store_random_in_range, ":rand", 0, 100),
               (lt, ":rand", 30),
               (try_begin),
+                (lt, ":rand", 15),
                 (call_script, "script_cf_select_random_town_allied", "$players_kingdom", 50),#Can fail
               (else_try),
                 (call_script, "script_cf_select_random_town_allied", "$players_kingdom", 75),#Can fail
