@@ -2281,7 +2281,7 @@ scripts = [
 	# Set Light Armor Slot for Berserker Trait
 	(call_script, "script_set_slot_light_armor"),
 
-    (assign,"$savegame_version", 4455),  #Rafa: Savegame version; InVain: Changed to _roughly_ show the rev number, helps with savegame inspection
+    (assign,"$savegame_version", 4550),  #Rafa: Savegame version; InVain: Changed to _roughly_ show the rev number, helps with savegame inspection
     (assign,"$original_savegame_version", "$savegame_version"),
     
 	] + (is_a_wb_script==1 and [
@@ -12433,8 +12433,6 @@ scripts = [
     (troop_set_slot, ":troop_no", slot_troop_player_order_state, spai_undefined),
     (troop_set_slot, ":troop_no", slot_troop_player_order_object, -1),
     (troop_set_slot, ":troop_no", slot_troop_prisoner_of_party, -1),
-    (call_script, "script_update_troop_notes", ":troop_no"),
-    (call_script, "script_update_faction_notes", ":troop_faction"),
 
     (store_skill_level, ":leadership", "skl_leadership", ":troop_no"),
     (try_begin),
@@ -12451,15 +12449,19 @@ scripts = [
     (try_end),
 
     #Set the troop's home to where they were first met
-    (troop_get_slot, ":town", ":troop_no", slot_troop_cur_center),
-    (troop_set_slot, ":troop_no", slot_troop_home, ":town"),
-
-    #If troop's home is destroyed spawn their party at the faction capital instead
-    (try_begin),  
-        (this_or_next|party_slot_eq, ":town", slot_center_destroyed, 1),
-        (neg|party_is_active, ":town"),
+    (try_begin),
+        (troop_get_slot, ":town", ":troop_no", slot_troop_cur_center),
+        (party_slot_eq, ":town", slot_center_destroyed, 0),
+        (is_between, ":town", centers_begin, centers_end),
+        (party_is_active, ":town"),
+    (else_try), #If troop's home is destroyed spawn their party at the faction capital instead
         (faction_get_slot, ":town", ":troop_faction", slot_faction_capital),
+        (party_slot_eq, ":town", slot_center_destroyed, 0),
+    (else_try),
+        (faction_get_slot, ":town", "$players_kingdom", slot_faction_capital),
     (try_end),
+    
+    (troop_set_slot, ":troop_no", slot_troop_home, ":town"),
 
    ] + (is_a_wb_script==1 and [
     (call_script, "script_get_template_troop_for_companion", ":troop_no"),
@@ -12524,6 +12526,8 @@ scripts = [
     
     #Create their party in the appropriate town
     (call_script, "script_create_kingdom_hero_party", ":troop_no", ":town"),
+    (call_script, "script_update_troop_notes", ":troop_no"),
+    (call_script, "script_update_faction_notes", ":troop_faction"),
 ]),
 
 # script_get_template_troop_for_companion
@@ -27195,6 +27199,21 @@ command_cursor_scripts = [
         (lt, "$savegame_version", 4510),
         (assign, "$savegame_version", 4510),
         (assign, "$tld_siege_delay", 1),
+    (try_end),
+
+    (try_begin), #fix legolas and gimli party attachements
+        (lt, "$savegame_version", 4550),
+        (assign, "$savegame_version", 4550),
+        (party_get_num_attached_parties, ":num_attached", "p_main_party"),
+        (ge, ":num_attached", 1),
+        (try_for_range, ":unused", 0, 6),
+            (try_for_range, ":rank", 0, ":num_attached"),
+                (party_get_attached_party_with_rank, ":party_no", "p_main_party", ":rank"),
+                (gt, ":party_no", 0),
+                (party_detach, ":party_no"),
+                (remove_party, ":party_no"),
+            (try_end),
+        (try_end),
     (try_end),
 
     (call_script, "script_assign_kingdom_companion_lords"),

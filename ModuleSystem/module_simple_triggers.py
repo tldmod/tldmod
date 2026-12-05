@@ -4183,7 +4183,7 @@ simple_triggers = [
       (faction_get_slot, ":player_side", "$players_kingdom", slot_faction_side),
       (try_for_range, ":faction_no", kingdoms_begin, kingdoms_end),
         (faction_get_slot, ":fac_strength", ":faction_no", slot_faction_strength),
-        (neg|faction_slot_eq, ":faction_no", slot_faction_state, sfs_defeated),
+        (faction_slot_eq, ":faction_no", slot_faction_state, sfs_active),
 
         (try_begin), #Healing of Theoden
             (eq, "$lore_mode", 1),
@@ -4269,27 +4269,12 @@ simple_triggers = [
        (try_begin), #Return of the King / evil side
             (eq, "$lore_mode", 1),
             (neq, ":player_side", faction_side_good),
-            (this_or_next|neg|faction_slot_ge, "fac_gondor", slot_faction_strength, 2000),
-            (faction_slot_ge, "fac_gondor", slot_faction_strength, 6000),
+            (eq, ":faction_no", fac_gondor),
+            (neg|is_between, ":fac_strength", 2000, 6000),
             (party_slot_eq, "p_town_minas_tirith", slot_center_destroyed, 0), #double check            
             (party_slot_eq, "p_town_minas_tirith", slot_center_is_besieged_by, -1), #triple check
             (neg|faction_slot_ge, "fac_gondor", slot_faction_leader, "trp_aragorn"),
             (jump_to_menu, "mnu_return_of_the_king"),
-            
-            #disable Denethor
-            (troop_set_slot, "trp_gondor_lord", slot_troop_wound_mask, wound_death),
-            (troop_set_faction, "trp_gondor_lord", "fac_commoners"), #remove from faction list
-            (troop_set_slot, "trp_gondor_lord", slot_troop_occupation, 0),
-            (troop_get_slot, ":denethor_party", "trp_gondor_lord", slot_troop_leaded_party),
-            (troop_set_note_available, "trp_gondor_lord", 0),
-            (try_begin),
-                (gt, ":denethor_party", 0),
-                (party_detach, ":denethor_party"),
-                (call_script, "script_safe_remove_party", ":denethor_party"),
-            (try_end),
-            
-            (call_script, "script_update_troop_notes", "trp_aragorn"),
-            (call_script, "script_update_all_notes"),
         (try_end),
 
        (try_begin), #Morannon quest failed
@@ -4307,11 +4292,15 @@ simple_triggers = [
             (store_random_in_range, ":rand", 0, 10),
             (try_begin),
                 (lt, ":rand", 3),
+                (faction_slot_eq, "fac_woodelf", slot_faction_state, sfs_active),
+                (neg|troop_slot_eq, "trp_legolas", slot_troop_occupation, slto_kingdom_hero),
                 (call_script, "script_promote_companion_to_lord", "trp_legolas"),
             (try_end),
             (store_random_in_range, ":rand2", 0, 10),
             (try_begin),
                 (lt, ":rand2", 3),
+                (faction_slot_eq, "fac_dwarf", slot_faction_state, sfs_active),
+                (neg|troop_slot_eq, "trp_legolas", slot_troop_occupation, slto_kingdom_hero),
                 (call_script, "script_promote_companion_to_lord", "trp_gimli"),
             (try_end),
         (try_end),
