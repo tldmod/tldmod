@@ -13462,6 +13462,8 @@ A {s6} roams the lands about {s7}. It has slain our hunters, scattered our serva
      (str_store_troop_name, s9, "$g_talk_troop"),
      (setup_quest_text, "qst_deal_with_night_bandits"),
      (str_store_string, s2, "@The {s9} of {s14} has asked you to deal with a group of bandits making trouble in {s14}. They only come out at night, and only attack lone people on the streets."),
+     (faction_get_slot, ":bandit_troop", "$g_encountered_party_faction", slot_faction_deserter_troop),
+     (party_set_slot, "$g_encountered_party", slot_center_has_bandits, ":bandit_troop"),
      (call_script, "script_start_quest", "qst_deal_with_night_bandits", "$g_talk_troop")]],
   
 [anyone|plyr, "merchant_quest_deal_with_night_bandits", [], "No, I'm not interested.", "merchant_quest_stall",[]],
