@@ -13997,29 +13997,22 @@ scripts = [
         (val_add,":cur_pos", 1),
     (try_end),
 
-      # TLD NPC companions
+      # TLD NPC companions (if dismissed)
       (val_max, ":cur_pos", 17), # if no one else in court, skip 16 (could be a throne)
-    #  (try_for_range, ":cur_troop", companions_begin, new_companions_end),
-    #  	(this_or_next|is_between, ":cur_troop", companions_begin, companions_end),
-    #  	(is_between, ":cur_troop", new_companions_begin, new_companions_end),
-    #    (troop_slot_eq, ":cur_troop", slot_troop_cur_center, ":center_no"),
-    #    (neg|main_party_has_troop, ":cur_troop"), # not already hired
-    #    (neq, ":cur_troop", "trp_npc20"), #Exception for Zigûrphel
-    #    (assign, ":on_lease", 0),
-    #    (try_begin),
-    #      (check_quest_active,"qst_lend_companion"),
-    #      (quest_slot_eq, "qst_lend_companion", slot_quest_target_troop, ":cur_troop"),
-    #      (assign, ":on_lease", 1),
-    #    (try_end),
-    #    (eq, ":on_lease", 0),
-    #    (store_faction_of_party, ":center_faction", ":center_no"),
-    #    (store_troop_faction, ":troop_faction", ":cur_troop"),
-    #    (store_relation, ":rel", ":center_faction", ":troop_faction"),
-    #    (ge, ":rel", 0),      # only spawn if friendly center
-    #    (lt, ":cur_pos", 32), # spawn up to entry point 31, can have multiple companions in a single town castle
-    #    (set_visitor, ":cur_pos", ":cur_troop"),
-    #    (val_add,":cur_pos", 1),
-    #  (try_end),
+     (try_for_range, ":cur_troop", companions_begin, new_companions_end),
+     	(this_or_next|is_between, ":cur_troop", companions_begin, companions_end),
+     	(is_between, ":cur_troop", new_companions_begin, new_companions_end),
+       (troop_slot_eq, ":cur_troop", slot_troop_cur_center, ":center_no"),
+       (neg|main_party_has_troop, ":cur_troop"), # not already hired
+       (troop_slot_eq, ":cur_troop", slot_troop_playerparty_history, pp_history_dismissed),
+       (store_faction_of_party, ":center_faction", ":center_no"),
+       (store_troop_faction, ":troop_faction", ":cur_troop"),
+       (store_relation, ":rel", ":center_faction", ":troop_faction"),
+       (ge, ":rel", 0),      # only spawn if friendly center
+       (lt, ":cur_pos", 32), # spawn up to entry point 31, can have multiple companions in a single town castle
+       (set_visitor, ":cur_pos", ":cur_troop"),
+       (val_add,":cur_pos", 1),
+     (try_end),
 	
 	(jump_to_scene,":castle_scene"),
 	(scene_set_slot, ":castle_scene", slot_scene_visited, 1),
@@ -24350,6 +24343,7 @@ scripts = [
                 (neg|main_party_has_troop, ":cur_troop"), #not already hired
                 (neg|troop_slot_eq, ":cur_troop", slot_troop_state, 400), #dimborn
                 (neg|troop_slot_eq, ":cur_troop", slot_troop_playerparty_history, pp_history_scattered),
+                (neg|troop_slot_eq, ":cur_troop", slot_troop_playerparty_history, pp_history_dismissed),
                 (assign, ":on_lease", 0),
                 (try_begin),
                     (check_quest_active,"qst_lend_companion"),
@@ -24420,6 +24414,19 @@ scripts = [
                     #swy-- this doesn't seem to do anything in WB unless the set_jump_mission/<stuff>/change_screen_mission is properly sandwitched ->
                     (mission_tpl_entry_set_override_flags, "mt_town_center", ":cur_pos", af_override_horse|af_override_weapons),
                 (try_end),
+                (val_add,":cur_pos", 1),
+            (try_end),
+            # TLD NPC companions (if dismissed)
+            (val_max, ":cur_pos", 17), # if no one else in court, skip 16 (could be a throne)
+            (try_for_range, ":cur_troop", companions_begin, new_companions_end),
+                (this_or_next|is_between, ":cur_troop", companions_begin, companions_end),
+                (is_between, ":cur_troop", new_companions_begin, new_companions_end),
+                (troop_slot_eq, ":cur_troop", slot_troop_cur_center, "$current_town"),
+                (neg|main_party_has_troop, ":cur_troop"), # not already hired
+                (troop_slot_eq, ":cur_troop", slot_troop_playerparty_history, pp_history_dismissed),
+                (ge, ":rel", 0),      # only spawn if friendly center
+                (lt, ":cur_pos", 23), # spawn up to entry point 22
+                (set_visitor, ":cur_pos", ":cur_troop"),
                 (val_add,":cur_pos", 1),
             (try_end),
         (try_end),
