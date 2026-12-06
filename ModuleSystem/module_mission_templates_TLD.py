@@ -1557,6 +1557,10 @@ custom_troll_hitting_new = ((is_a_wb_mt==1) and [
     (val_min, ":hp_shield", ":old_hp_shield"),
     (troop_set_slot, "trp_player", slot_troop_hp_shield, ":hp_shield"), 
     (agent_get_slot, ":damage_mod", "$current_player_agent", slot_agent_base_damage_multi),
+    (try_begin), #fallback
+        (le, ":damage_mod", 0),
+        (assign, ":damage_mod", 100),
+    (try_end),
     (agent_set_damage_modifier, "$current_player_agent", ":damage_mod"),
     (mission_cam_animate_to_screen_color, 0x00000000, 2500),
   (try_end),
