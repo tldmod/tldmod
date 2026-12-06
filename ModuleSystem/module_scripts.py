@@ -8620,6 +8620,7 @@ scripts = [
           (is_between, ":giver_center_no", centers_begin, centers_end),
           (faction_get_slot, ":bandit_troop", ":giver_faction_no", slot_faction_deserter_troop),
           (gt, ":bandit_troop", 1),
+          (neq, ":giver_center_no", "p_town_erebor"),
           #(party_slot_ge, ":giver_center_no", slot_center_has_bandits, 1),
           (assign, ":quest_target_center", ":giver_center_no"),
 		  (store_faction_of_party,":quest_object_faction",":quest_target_center"),

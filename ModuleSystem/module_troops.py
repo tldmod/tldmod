@@ -4102,6 +4102,7 @@ upgrade(troops,"isen_troll","isen_vet_troll")
 upgrade(troops,"mordor_troll","mordor_vet_troll")
 #OUTLAWS
 upgrade(troops,"looter","brigand")
+upgrade(troops,"looter","marauder")
 upgrade(troops,"marauder","i2_mordor_num_renegade")
 upgrade2(troops,"mirkwood_bandit","i3_rhun_tribal_infantry", "i2_mordor_num_renegade")
 upgrade2(troops,"rhovanion_bandit","c2_rhun_horseman","i2_mordor_num_renegade")
