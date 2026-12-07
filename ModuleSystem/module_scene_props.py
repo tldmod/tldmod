@@ -2122,6 +2122,7 @@ scene_props = [
 #You can choose a tier by scaling up; allow spawning in siege defenses
 ("troop_guard",sokf_invisible,"arrow_helper_blue","0", [(ti_on_init_scene_prop,[
     (store_trigger_param_1, ":instance_no"),
+    (eq, "$all_doors_locked", 0),
     (party_get_slot, ":troop", "$current_town", slot_town_guard_troop),
     (assign, ":var1", 0),
     (assign, ":var2", 0),
@@ -2229,6 +2230,7 @@ scene_props = [
 
 ("troop_archer",sokf_invisible,"arrow_helper_blue","0", [(ti_on_init_scene_prop,[
     (store_trigger_param_1, ":instance_no"), 
+    (eq, "$all_doors_locked", 0),
     (party_get_slot, ":troop", "$current_town", slot_town_archer_troop),
     (set_fixed_point_multiplier, 100),
     (prop_instance_get_scale, pos2, ":instance_no"),
@@ -2297,6 +2299,7 @@ scene_props = [
     
  ("troop_castle_guard",sokf_invisible,"arrow_helper_blue","0", [(ti_on_init_scene_prop,[
     (store_trigger_param_1, ":instance_no"),
+    (eq, "$all_doors_locked", 0),
     (party_get_slot, ":troop", "$current_town", slot_town_castle_guard_troop),
     (prop_instance_get_position, pos1, ":instance_no"), (set_spawn_position, pos1),  (spawn_agent, ":troop"),
     (try_begin),
@@ -2314,6 +2317,7 @@ scene_props = [
 ##### TROLLS #####
 ("troop_troll",sokf_invisible,"arrow_helper_blue","0", [(ti_on_init_scene_prop,[
     (store_trigger_param_1, ":instance_no"),
+    (eq, "$all_doors_locked", 0),
     (eq, "$gate_aggravator_agent", 0), #don't spawn guards in siege battles
     (prop_instance_get_position, pos1, ":instance_no"), (set_spawn_position, pos1),
     (store_faction_of_party, ":fac", "$current_town"),
@@ -2326,6 +2330,7 @@ scene_props = [
 ] + (is_a_wb_sceneprop==1 and [ 
 ("troop_guard_fight_single_alt",sokf_invisible,"arrow_helper_blue","0", [(ti_on_init_scene_prop,[
     (store_trigger_param_1, ":instance_no"),
+    (eq, "$all_doors_locked", 0),
     (store_faction_of_party, ":current_faction", "$current_town"),
     (faction_get_slot, ":troop", ":current_faction", slot_faction_guard_troop),
     (try_begin), #make sure it's infantry
@@ -2385,6 +2390,7 @@ scene_props = [
 ] + (is_a_wb_sceneprop==1 and [ 
 ("troop_guard_fight_duel_alt",sokf_invisible,"arrow_helper_blue","0", [(ti_on_init_scene_prop,[
     (store_trigger_param_1, ":instance_no"),
+    (eq, "$all_doors_locked", 0),
     (store_faction_of_party, ":current_faction", "$current_town"),
     (faction_get_slot, ":troop", ":current_faction", slot_faction_guard_troop),
     (try_begin), #make sure it's infantry

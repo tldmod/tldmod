@@ -15879,6 +15879,10 @@ scripts = [
       (reset_visitors),
       (party_get_slot, ":bandit_troop", "$current_town", slot_center_has_bandits),
       (troop_get_upgrade_troop, ":bandit_troop2", ":bandit_troop", 0),
+      (try_begin),
+        (le, ":bandit_troop2", 0),
+        (assign, ":bandit_troop2", ":bandit_troop"),
+      (try_end),
       (store_character_level, ":level", "trp_player"),
 
       (assign, ":spawn_amount", 1),
