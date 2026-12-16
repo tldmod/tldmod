@@ -5,17 +5,17 @@ pt_cattle_herd|Stádo dobytka
 pt_ruins|Ruiny
 pt_legendary_place|Proslulé místo
 pt_mound|Mohyla hrdiny
-pt_pyre|Pořební vatra
+pt_pyre|Pohřební vatra
 pt_wild_troll|Divoký trol
 pt_raging_trolls|Běsnící trolové
-; pt_tribal_orcs|Rogue Goblins
-; pt_forest_bandits|Orc Brigands
+pt_tribal_orcs|Loupeživí skřeti
+pt_forest_bandits|Skřetí zbojníci
 pt_mountain_bandits|Horští goblini
 pt_steppe_bandits|Vyhnanci z Vrchoviny
 pt_sea_raiders|Odpadlí Korzáři
 pt_deserters|Zběhové
 pt_merchant_caravan|Kupecká karavana
-; pt_troublesome_bandits|Troublesome Bandits
+pt_troublesome_bandits|Potížističtí lapkové
 pt_fangorn_orcs|Skřeti dřevorubci
 pt_village_farmers|Vesničané
 pt_spy_partners|Podezřelí poutníci
@@ -48,7 +48,7 @@ pt_isengard_scouts_warg|Sarumanovi jezdci na vrcích
 pt_harad_scouts|Haradští průzkumníci
 pt_dunland_scouts|Průzkumníci z Vrchoviny
 pt_umbar_scouts|Korzarští průzkumníci
-pt_khand_scouts|Vychodnanští průzkumníci
+pt_khand_scouts|Vychodňanští průzkumníci
 pt_moria_scouts|Průzkumníci z Morie
 pt_guldur_scouts|Průzkumníci Dol Gulduru
 pt_gundabad_scouts|Průzkumníci z Gundabadu
@@ -149,10 +149,10 @@ pt_refugees|Uprchlíci
 pt_retreat_troops|Záložní jednotky
 pt_radagast|Osamělý jezdec
 pt_looters_new|Kořistníci
-; pt_brigands|Brigands
-; pt_marauders|Marauders
-; pt_mirkwood_bandits|Mirkwood Bandits
-; pt_rhovanion_bandits|Rhovanion Bandits
-; pt_easterling_bandits|Easterling Bandits
-; pt_wolf_pack|Wolf Pack
-; pt_warg_pack|Warg Pack
+pt_brigands|Zbojníci
+pt_marauders|Nájezdníci
+pt_mirkwood_bandits|Lapkové z Temného hvozdu
+pt_rhovanion_bandits|Lapkové z Divočiny
+pt_easterling_bandits|Východňanští lapkové
+pt_wolf_pack|Smečka vlků
+pt_warg_pack|Smečka vrrků

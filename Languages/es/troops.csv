@@ -783,8 +783,8 @@ trp_dale_captain|Capitán de Valle
 trp_dale_captain_pl|Capitanes de Valle
 trp_harad_captain|Noble Haradrim
 trp_harad_captain_pl|Nobles Haradrim
-; trp_far_harad_captain|Far Harad Chief
-; trp_far_harad_captain_pl|Far Harad Chiefs
+trp_far_harad_captain|Cacique de la Lejana Harad
+trp_far_harad_captain_pl|Caciques de la Lejana Harad
 trp_dun_captain|Caudillo dunlendino
 trp_dun_captain_pl|Caudillo dunlendinos
 trp_gunda_captain|Cacique de Gundabad
@@ -847,8 +847,8 @@ trp_mirkwood_walker_2|Elfo del Bosque Verde
 trp_lorien_walker_1|Elfo de Lothlórien
 trp_lorien_walker_2|Elfo de Lothlórien
 trp_dwarf_walker|Enano
-; trp_beorn_walker|Vale Man
-; trp_beorn_walker_fem|Vale Woman
+trp_beorn_walker|Hombre de los valles
+trp_beorn_walker_fem|Mujer de los valles
 trp_trainer_4|Entrenador
 trp_trainer_gondor|Entrenador
 trp_trainer_rohan|Entrenador
@@ -1359,7 +1359,7 @@ trp_elder_thalls_pl| las cuevas de los elfos
 trp_elder_imladris|Intendente del campamento de Rivendel
 trp_elder_imladris_pl|l campamento
 trp_elder_wvillage|Vicente del Bosque
-trp_elder_wvillage_pl|l pueblo
+trp_elder_wvillage_pl| la aldea
 trp_elder_beorn|Anciano Beórnida
 trp_elder_beorn_pl| la aldea
 trp_elder_harad|Jefe del campamento Haradrim
@@ -1401,7 +1401,7 @@ trp_elder_woodelf_camp_pl|l campamento
 trp_elder_woodelf_west_camp|Anciano
 trp_elder_woodelf_west_camp_pl|l campamento
 trp_elder_beorn_v|Anciano Beórnida
-trp_elder_beorn_v_pl|l pueblo
+trp_elder_beorn_v_pl| la ladea
 trp_elder_troll_cave|Jefe de la cueva
 trp_elder_troll_cave_pl| las cuevas
 trp_elder_dg_outpost|Jefe del campamento
@@ -1582,22 +1582,22 @@ trp_wild_troll|Troll salvaje de las cavernas
 trp_wild_troll_pl|Trolls salvajes de las cavernas
 trp_ent|Ent
 trp_ent_pl|Ents
-; trp_i1_tribal_goblin|Tribal Goblin
-; trp_i1_tribal_goblin_pl|Tribal Goblins
-; trp_i2_goblin_raider|Mountain Goblin Raider
-; trp_i2_goblin_raider_pl|Mountain Goblin Raiders
-; trp_i3_goblin_warrior|Mountain Goblin Warrior
-; trp_i3_goblin_warrior_pl|Mountain Goblin Warriors
-; trp_i4_goblin_fell_warrior|Fell Goblin Warrior
-; trp_i4_goblin_fell_warrior_pl|Fell Goblin Warriors
-; trp_i5_goblin_great_warrior|Great Goblin Warrior
-; trp_i5_goblin_great_warrior_pl|Great Goblin Warriors
-; trp_c3_goblin_wolf_rider|Mountain Goblin Wolf Rider
-; trp_c3_goblin_wolf_rider_pl|Mountain Goblin Wolf Riders
-; trp_c4_goblin_warg_rider|Goblin Warg Rider
-; trp_c4_goblin_warg_rider_pl|Goblin Warg Riders
-; trp_c5_goblin_great_wargrider|Great Goblin Warg Rider
-; trp_c5_goblin_great_wargrider_pl|Great Goblin Warg Riders
+trp_i1_tribal_goblin|Trasgo tribal
+trp_i1_tribal_goblin_pl|Trasgos tribales
+trp_i2_goblin_raider|Trasgo de montaña incursor
+trp_i2_goblin_raider_pl|Trasgos de montaña incursores
+trp_i3_goblin_warrior|Guerrero trasgo de montaña
+trp_i3_goblin_warrior_pl|Guerreros trasgos de montaña
+trp_i4_goblin_fell_warrior|Guerrero trasgo feroz
+trp_i4_goblin_fell_warrior_pl|Guerreros trasgos feroces
+trp_i5_goblin_great_warrior|Gran guerrero trasgo
+trp_i5_goblin_great_warrior_pl|Grandes guerreros trasgos
+trp_c3_goblin_wolf_rider|Jinete trasgo de montaña
+trp_c3_goblin_wolf_rider_pl|Jinetes trasgos de montaña
+trp_c4_goblin_warg_rider|Jinete de huargo trasgo
+trp_c4_goblin_warg_rider_pl|Jinetes de huargo trasgos
+trp_c5_goblin_great_wargrider|Gran jinete de huargo trasgo
+trp_c5_goblin_great_wargrider_pl|Grandes jinetes de huargo trasgos
 trp_a3_dism_skirmisher_of_rohan|Escaramuzador de Rohan
 trp_a3_dism_skirmisher_of_rohan_pl|Escaramuzadores de Rohan
 trp_a4_dism_veteran_skirmisher_of_rohan|Escaramuzador veterano de Rohan
@@ -1626,7 +1626,7 @@ trp_bear_strong|Gran oso
 trp_bear_strong_pl|Grandes osos
 trp_wolf|el lobo
 trp_wolf_pl|Lobos
-trp_wolf_strong|Lobo enorme
+trp_wolf_strong|el lobo enorme
 trp_wolf_strong_pl|Lobos enormes
 trp_werewolf|Licántropo
 trp_werewolf_pl|Licántropos
@@ -1642,10 +1642,10 @@ trp_bull|el toro salvaje
 trp_bull_pl|Vaca salvaje
 trp_bull_strong|Gran toro
 trp_bull_strong_pl|Gran vaca salvaje
-; trp_future_animal_3|Wild Warg
-; trp_future_animal_3_pl|Wild Wargs
-; trp_future_animal_4|Huge Wild Warg
-; trp_future_animal_4_pl|Huge Wild Wargs
+trp_future_animal_3|Huargo salvaje
+trp_future_animal_3_pl|Huargos salvajes
+trp_future_animal_4|Huargo salvaje enorme
+trp_future_animal_4_pl|Huargos salvajes enormes
 trp_future_animal_5|Lobo
 trp_future_animal_5_pl|Lobos
 trp_guthlaf|Guthláf
@@ -1658,26 +1658,26 @@ trp_looter|Saqueador
 trp_looter_pl|Saqueadores
 trp_brigand|Bandolero
 trp_brigand_pl|Bandoleros
-; trp_marauder|Marauder
-; trp_marauder_pl|Marauders
-; trp_mirkwood_bandit|Mirkwood Bandit
-; trp_mirkwood_bandit_pl|Mirkwood Bandits
-; trp_easterling_bandit|Easterling Bandit
-; trp_easterling_bandit_pl|Easterling Bandits
-; trp_rhovanion_bandit|Rhovanion Bandit
-; trp_rhovanion_bandit_pl|Rhovanion Bandits
-; trp_i2_orc_straggler|Orc Straggler
+trp_marauder|Merodeador
+trp_marauder_pl|Meordeadores
+trp_mirkwood_bandit|Bnadido del Bosque Negro
+trp_mirkwood_bandit_pl|Bnadidos del Bosque Negro
+trp_easterling_bandit|Bandido oriental
+trp_easterling_bandit_pl|Bandidos orientales
+trp_rhovanion_bandit|Bandido de Rhovanion
+trp_rhovanion_bandit_pl|Bandidos de Rhovanion
+trp_i2_orc_straggler|Chusma orca
 trp_i2_orc_straggler_pl|Chusma orca
-; trp_i3_orc_brigand|Orc Brigand
-; trp_i3_orc_brigand_pl|Orc Brigands
-; trp_i4_orc_marauder|Orc Marauder
-; trp_i4_orc_marauder_pl|Orc Marauders
-; trp_i2_uruk_rogue|Uruk Rogue
-; trp_i2_uruk_rogue_pl|Uruk Rogues
-; trp_i3_uruk_brigand|Uruk Brigand
-; trp_i3_uruk_brigand_pl|Uruk Brigands
-; trp_i4_uruk_marauder|Uruk Marauder
-; trp_i4_uruk_marauder_pl|Uruk Marauders
+trp_i3_orc_brigand|Bandido orco
+trp_i3_orc_brigand_pl|Bandidos orcos
+trp_i4_orc_marauder|Merodeador orco
+trp_i4_orc_marauder_pl|Merodeadores orcos
+trp_i2_uruk_rogue|Uruk renegado
+trp_i2_uruk_rogue_pl|Uruks renegados
+trp_i3_uruk_brigand|Bandido uruk
+trp_i3_uruk_brigand_pl|Bandidos uruk
+trp_i4_uruk_marauder|Merodeador uruk
+trp_i4_uruk_marauder_pl|Merodeadores uruk
 trp_warg_ghost_1b|Huargo
 trp_warg_ghost_1b_pl|Huargos
 trp_warg_ghost_1c|Huargo
@@ -1696,9 +1696,9 @@ trp_warg_ghost_a3a|Huargo de Guerra
 trp_warg_ghost_a3a_pl|Huargos de Guerra
 trp_warg_ghost_h|Huargo Gigante
 trp_warg_ghost_h_pl|Huargos Gigantes
-; trp_wild_warg|Wild Warg
-; trp_wild_warg_pl|Wild Wargs
-; trp_wild_warg_strong|Huge Wild Warg
-; trp_wild_warg_strong_pl|Huge Wild Wargs
+trp_wild_warg|Huargo salvaje
+trp_wild_warg_pl|Huargos salvajes
+trp_wild_warg_strong|Huargo salvaje enorme
+trp_wild_warg_strong_pl|Huargos salvajes enormes
 trp_warg_ghost_wolf|Gran {Lobo/Loba}
-; trp_warg_ghost_wolf_pl|Great Wolves
+trp_warg_ghost_wolf_pl|Grandes lobos

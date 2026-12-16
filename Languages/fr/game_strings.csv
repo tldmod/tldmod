@@ -460,7 +460,7 @@ str_surname_9|{s50} d'Isengard
 str_surname_10|{s50} de Westfold
 str_surname_11|{s50} d'Erebor
 str_surname_12|{s50} d'Eastfold
-str_surname_13|{s50} du Morannon
+str_surname_13|{s50} de la Morannon
 str_surname_14|{s50} de Cirith Ungol
 str_surname_15|{s50} d'Osgiliath
 str_surname_16|{s50} de la Moria
@@ -1316,7 +1316,7 @@ str_party_greet_enemy_dwarf|Baruk Khazâd ! Khazâd ai-mênu !
 str_party_greet_friend_rohan|Salutations, et heureux de vous rencontrer, ami des Rohirrim !
 str_party_greet_enemy_rohan|Les Cavaliers du Rohan sont ici pour vous défier !
 str_party_greet_friend_mordor|Victoire pour l'Oeil !
-str_party_greet_enemy_mordor|Vos têtes feront une jolie décoration sur les portes du Morannon !
+str_party_greet_enemy_mordor|Vos têtes feront une jolie décoration sur les portes de la Morannon !
 str_party_greet_friend_isengard|Vive la Main Blanche !
 str_party_greet_enemy_isengard|Le Sage Maître sera satisfait, lorsque je lui montrerai vos cadavres !
 str_party_greet_friend_lorien|Salutations, ami de la Lórien !
@@ -1645,7 +1645,7 @@ str_mordor_rank_2|Assassin de Gorgoroth
 str_mordor_rank_3|Sentinelle de Cirith Ungol
 str_mordor_rank_4|Conducteur d'esclaves d'Udûn
 str_mordor_rank_5|Fléau de Durthang
-str_mordor_rank_6|Gardien du Morannon
+str_mordor_rank_6|Gardien de la Morannon
 str_mordor_rank_7|Capitaine de Minas Morgul
 str_mordor_rank_8|Commandant de Barad-dûr
 str_mordor_rank_9|Fléau de l'Humanité
@@ -1755,7 +1755,7 @@ str_guldur_rank_2|Hypocrite de Gorgoroth
 str_guldur_rank_3|Sentinelle de Cirith Ungol
 str_guldur_rank_4|Conducteur d'esclaves d'Udûn
 str_guldur_rank_5|Fléau de Durthang
-str_guldur_rank_6|Gardien du Morannon
+str_guldur_rank_6|Gardien de la Morannon
 str_guldur_rank_7|Capitaine de Minas Morgul
 str_guldur_rank_8|Commandant de Barad-dûr
 str_guldur_rank_9|Fléau de l'Humanité
@@ -1904,8 +1904,8 @@ str_trait_title_accursed|Maudit
 str_trait_desc_accursed|Vous sentez que vous vous êtes attiré les foudres des pouvoirs d'au-delà de la mer. Vos suivants sentent cette malédiction et ont peur de se trouver à côté de vous. Ils reçoivent une pénalité de moral hebdomadaire.
 str_trait_title_stealthy|Furtif
 str_trait_desc_stealthy|Vous avez développé des compétences impressionnantes dans l'art de l'infiltration furtive. Vous recevez un bonus de discrétion lorsque vous entreprenez de telles missions.
-; str_trait_title_berserker|Battle-fury
-; str_trait_desc_berserker|Your habit of ignoring any injuries during your reckless fighting has turned into a devastating battle fury. As long as your rage persists, you will now ignore most of the attacks directed at you and, in return, deliver terrible blows.
+str_trait_title_berserker|Fureur au combat
+str_trait_desc_berserker|Votre habitude de faire fi de vos blessures lorsque vous vous battez sans retenue s'est transformée en une fureur guerrière dévastatrice. Tant que votre rage persistera, vous ignorerez désormais la plupart des attaques qui vous sont adressées et, en retour, vous infligerez des coups redoutables.
 str_trait_title_infantry_captain|Capitaine d'infanterie
 str_trait_desc_infantry_captain|Vous avez développé des compétences impressionnantes dans le commandement des troupes d'infanterie. Grâce à vos entraînements spécialisés et rigoureux, de telles troupes reçoivent un petit bonus de santé, une fois par bataille.
 str_trait_title_archer_captain|Capitaine des archers
@@ -1923,7 +1923,7 @@ str_trait_desc_fell_beast|Votre peau est déchirée par les cicatrices d'innombr
 str_trait_title_butcher|Boucher
 str_trait_desc_butcher|L'expérience a affiné vos compétences pour extraire plus de viande de la chair de vos ennemis. Vous gagnez une livre supplémentaire de chair chaque fois que vous abattez un de vos prisonniers pour la viande. Vous récupérer également plus de viande humaine après chaque bataille. 
 str_trait_title_well_travelled|Grand Voyageur
-; str_trait_desc_well_travelled|On stone paved roads and mossy animal paths, over the tallest mountains and in the deepest vales, you've discovered hidden places and seen long forgotten marvels.
+str_trait_desc_well_travelled|Sur les routes pavées de pierre et les sentes moussues des animaux, par delà les plus hautes montagnes et les vallées les plus profondes, vous avez découvert des lieux secrets et vu des merveilles depuis longtemps oubliées.
 str_trait_title_bear_shape|Changeur de peau
 str_trait_desc_bear_shape|On dit que les hommes dans les rangs de Beorn ont la capacité de prendre la forme d'un ours. Suite à votre parenté avec les ours vous avez découvert que vous avez vous aussi ce don.
 str_wound_head|un coup dur à la tête
@@ -2052,7 +2052,7 @@ str_beorn_intro|^Ces bois, ces vieux chemins et le Gué sont les seules maisons 
 str_gondor_intro_2|^En chemin pour prêter serment à votre suzerain, vous tombez sur une caravane en train d'être attaquée par des orques.
 str_dwarf_intro_2|^En route pour les portes d'Erebor, vous tombez sur une caravane en train d'être attaquée par des orques.
 str_rohan_intro_2|^En route vers Edoras, vous tombez sur une caravane en train d'être attaquée par des orques.
-str_mordor_intro_2|^En route vers le Morannon afin de faire votre rapport à Lugbúrz, vous tombez sur un groupe d'orques en train de piller une caravane.
+str_mordor_intro_2|^En route vers la Morannon afin de faire votre rapport à Lugbúrz, vous tombez sur un groupe d'orques en train de piller une caravane.
 str_isengard_intro_2|^En route vers Isengard, vous tombez sur un groupe d'orques en train de piller une caravane.
 str_lorien_intro_2|^En route pour Caras Galadhon pour une audience avec la Dame Galadriel, vous tombez sur des alliés en train de tendre une embuscade à un groupe d'orques.
 str_imladris_intro_2|^De retour vers le camp principal de Fendeval après une mission de reconnaissance, vous tombez sur des alliés en train de tendre une embuscade à un groupe d'orques.
@@ -2060,7 +2060,7 @@ str_woodelf_intro_2|^De retour vers le palais du roi des elfes après une patrou
 str_dale_intro_2|^Sur votre route pour la cité du Val, vous tombez sur une caravane en train d'être attaquée par des orques.
 str_harad_intro_2|^Vos compagnons guerriers et cavaliers, ainsi que les puissants Mûmakil, ont établi votre camp principal de l'autre côté du fleuve, en face de la ville fortifiée des Gondoriens, celle qu'ils appellent Pelargir. Nul doute que vos chefs lui trouveront un nom plus approprié lorsqu'elle sera tombée. Par la suite vous la tiendrez pour toujours contre les hommes de l'Ouest en déclin.^^Alors que vous marchez dans une vallée boisée, un petit bruissement soudain vous fait vous arrêter. Vous avez entendu beaucoup d'histoires sur les Gondoriens qui rôdent dans ces terres, se faufilant comme des lâches. On les appelle les Coureurs, ils sont d'une précision mortelle avec un arc et des flèches tout comme les Serpents d'Or de grande renommée. Certains d'entre eux seraient-ils en train de tendre une embuscade à votre groupe ? Vous feriez mieux de sonner l'alerte !
 str_rhun_intro_2|^En route vers le camp principal de votre peuple, vous tombez sur un groupe d'orques en train de piller une caravane.
-str_khand_intro_2|^Vos camarades Variags ont été convoqués à la Morannon, la porte noire qui mènent au Mordor. Vous ne vous réjouissez pas de devoir camper si près des orques sans honneur, mais pour l'instant vous y êtes obligés. Cependant, le Seigneur de Mordor serait fou de ne pas reconnaître la valeur de votre peuple et de ne pas vous traiter en conséquence !^^ Alors que vous marchez dans une vallée boisée, un petit bruissement soudain vous fait arrêter. Vous avez entendu de nombreuses histoires sur les Gondoriens qui rôdent dans ces terres, se faufilant comme des lâches. On les appelle les Coureurs, ils sont d'une précision mortelle avec un arc et des flèches. Certains d'entre eux se préparent-ils à tendre une embuscade à votre groupe ? Vous feriez mieux de sonner l'alerte !
+str_khand_intro_2|^Vos camarades Variags ont été convoqués à la Morannon, la Porte Noire qui mène au Mordor. Vous ne vous réjouissez pas de devoir camper si près des orques sans honneur, mais pour l'instant vous y êtes obligés. Cependant, le Seigneur de Mordor serait fou de ne pas reconnaître la valeur de votre peuple et de ne pas vous traiter en conséquence !^^Alors que vous marchez dans une vallée boisée, un petit bruissement soudain vous fait arrêter. Vous avez entendu de nombreuses histoires sur les Gondoriens qui rôdent dans ces terres, se faufilant comme des lâches. On les appelle les Coureurs, ils sont d'une précision mortelle avec un arc et des flèches. Certains d'entre eux se préparent-ils à tendre une embuscade à votre groupe ? Vous feriez mieux de sonner l'alerte !
 str_umbar_intro_2|^En vous rendant à l'endroit où l'amiral a établi les fortifications de la tête de pont, vous tombez par hasard sur des orques qui attaquent une caravane.
 str_moria_intro_2|^De retour d'une mission de reconnaissance dans le Val, vous tombez sur un groupe d'orques en train de piller une caravane.
 str_guldur_intro_2|^Sur votre route pour Dol Goldur, vous tombez sur un groupe d'orques en train de piller une caravane.
@@ -2433,7 +2433,7 @@ str_woodelf_guildmaster_companion_player_ask|Avec l'autorisation de Thranduil, r
 str_woodelf_guildmaster_companion_none|Vraiment ? Alors, vous pouvez demander à ceux de notre garnison, et peut-être que certains seront prêts à vous suivre. Mais je sens que votre désir est plus profond que cela. Vous imaginez-vous en grand héros, comme ceux de Nargothrond ou de Gondolin autrefois ? Nous avons besoin de nos meilleurs guerriers pour nous protéger de l'ombre grandissante de Grand'Peur. Prenez avec vous les soldats dont nous pouvons nous passer, et soyez satisfait{/e}.
 str_woodelf_guildmaster_companion_player_none_ok|Très bien, l'ancien. Comme vous le dites.
 str_woodelf_guildmaster_player_found_ok|Je vous remercie pour votre conseil, l'ancien. Navaer !
-; str_woodelf_halls_guildmaster_companion|Indeed? There is one among us whose aid you should not despise. Luevanna is her name, and she is kin to me, as it happens. She is young, as our people reckon it, and has an abiding love for the woods and all the creatures in it, save those which are evil. Hers is a gentle spirit -- she has not fought in our array. Still, I have a hope that she may be persuaded to follow you, for then she may come to learn that though we love peaceful ways in peaceful days, times of war call for warlike deeds. She rarely stays in these halls - you will likely find her at the edge of the forest outside the gates.. Harthon gerithach lend vaer!
+str_woodelf_halls_guildmaster_companion|Vraiment ? Il y en a une parmi nous dont vous ne devez pas mépriser l'aide. Elle s'appelle Luevanna, et il se trouve qu'elle est de ma famille. Elle est jeune, comme notre peuple l'estime, et a un amour constant pour les bois et toutes les créatures qui s'y trouvent, à l'exception de celles qui sont mauvaises. Son esprit est doux : elle n'a pas combattu avec nous. J'espère néanmoins qu'elle pourra être persuadée de vous suivre, car elle pourrait alors apprendre que si nous aimons les voies pacifiques en temps de paix, les temps de guerre appellent des actes de guerre. Elle réside rarement dans ces salles, vous la trouverez sûrement à l'orée de la forêt, à l'extérieur des portes. Harthon gerithach lend vaer !
 str_dale_guildmaster_companion_player_ask|Bon maître, je cherche de robustes guerriers en recherche de de prouesses pour combattre à mes côtés dans cette guerre.
 str_dale_guildmaster_companion_none|Eh bien... Ici, dans notre ville, nous avons toujours exercé notre métier et géré nos affaires tranquillement, et ce n'est que récemment que nous avons eu un grand besoin d'hommes pour combattre. Je suppose que vous pouvez demander à notre caserne pour trouver ce que vous pouvez comme recrues dans notre garnison. Je n'en connais aucun parmi nos capitaines ici présents qui abandonnerait son poste pour vous suivre.
 str_dale_guildmaster_companion_player_none_ok|Je vais faire ça, bon maître. Adieu à vous.
@@ -2522,23 +2522,23 @@ str_shortname_region_s_anduin_vale|la partie sud du Val d'Anduin
 str_shortname_region_cair_andros|Cair Andros
 str_isengard_hunting_camp_guildmaster_player_found_ok|S'il tue bien, je le prends. Sinon, je l'étriperai comme un poisson. Et s'il s'avère être un autre asticot sans valeur, je reviendrai et je vous ferai payer pour m'avoir fait perdre mon temps !
 str_trait_title_animal_fighter|Tueu{r/se} de bêtes.
-; str_trait_desc_animal_fighter_|Wild beasts have learned to avoid you. Your skill at avoiding hostile animals through your wildcraft is greatly enhanced.
-; str_trait_title_horse_fiend|Horse Fiend
-; str_trait_desc_horse_fiend|You are a slayer of horses. Horses are frightened by your sheer presence in battle.
-; str_trait_title_warg_fiend|Warg Fiend
-; str_trait_desc_warg_fiend|Your terrible reputation as a Wolf Slayer has spread. Your presence may frighten wargs and wolves in battle.
-; str_trait_title_troll_slayer|Troll Slayer
-; str_trait_desc_troll_slayer|Your skill in fighting trolls in melee is renowned. You deal additional melee damage against trolls.
-; str_trait_title_troll_hunter|Troll Hunter
-; str_trait_desc_troll_hunter|Your skill in fighting trolls from afar is renowned. You deal additional ranged damage against trolls.
-; str_trait_title_light_armor|Light Armored
-; str_trait_desc_light_armor|You are well adapted to wearing light armor in battle. You receive a fighting and movement bonus when wearing light armor, sclaing with your agility.
-; str_trait_title_ranger|Ranger
-; str_trait_desc_ranger|You are well adapted to fighting in difficult terrain.
-; str_trait_title_night_fighter|Night Fighter
-; str_trait_desc_night_fighter|You have acquired the skills of moving and fighting in the dark. No longer is the night your enemy.
-; str_trait_title_day_fighter|Day Fighter
-; str_trait_desc_day_fighter|You do not fear the bright daylight anymore!
+str_trait_desc_animal_fighter_|Les bêtes sauvages ont appris à vous éviter. Votre capacité à éviter les animaux hostiles grâce à vos compétences en vie sauvage est considérablement améliorée.
+str_trait_title_horse_fiend|Démon des chevaux
+str_trait_desc_horse_fiend|Vous êtes {un tueur/une tueuse} de chevaux. Votre simple présence au combat suffit à effrayer les chevaux.
+str_trait_title_warg_fiend|Démon des wargs
+str_trait_desc_warg_fiend|Votre terrible réputation de chasseu{r/se} de loups s'est répandue. Votre présence pourrait effrayer les wargs et les loups au combat.
+str_trait_title_troll_slayer|Massacreur de trolls
+str_trait_desc_troll_slayer|Votre maîtrise du combat au corps à corps contre les trolls est réputée. Vous infligez des dégâts supplémentaires en corps à corps aux trolls.
+str_trait_title_troll_hunter|Chasseur de trolls
+str_trait_desc_troll_hunter|Votre talent pour combattre les trolls à distance est réputé. Vous infligez des dégâts à distance supplémentaires aux trolls.
+str_trait_title_light_armor|Armure légère
+str_trait_desc_light_armor|Vous êtes particulièrement à l'aise pour porter une armure légère au combat. Lorsque vous portez une armure légère, vous bénéficiez d'un bonus de combat et de déplacement dont la valeur dépend de votre agilité.
+str_trait_title_ranger|Ranger
+str_trait_desc_ranger|Vous êtes parfaitement à l'aise pour combattre sur des terrains difficiles.
+str_trait_title_night_fighter|Combattant de nuit
+str_trait_desc_night_fighter|Vous avez acquis les compétences nécessaires pour vous déplacer et combattre dans l'obscurité. La nuit n'est désormais plus votre ennemie.
+str_trait_title_day_fighter|Combattant diurne
+str_trait_desc_day_fighter|Vous n'avez plus peur de la lumière du jour !
 str_commander|commandant
 str_companion|compagnon
 str_i_am_s1_a_soldier_of_s2_in_the_company_of_s3|Je m'appelle {s1}, je suis soldat de {s2} et j'appartiens à la compagnie de {s3}.

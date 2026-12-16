@@ -9,7 +9,7 @@ pt_pyre|Погребальный костёр воителя
 pt_wild_troll|Дикий тролль
 pt_raging_trolls|Свирепые тролли
 ; pt_tribal_orcs|Rogue Goblins
-; pt_forest_bandits|Orc Brigands
+pt_forest_bandits|Орки-разбойники
 ; pt_mountain_bandits|Mountain Goblins
 pt_steppe_bandits|Дунландцы-изгнанники
 pt_sea_raiders|Мятежные корсары
@@ -148,11 +148,11 @@ pt_volunteers|Резервы
 pt_refugees|Беженцы
 pt_retreat_troops|Войска прикрытия
 pt_radagast|Одинокий всадник
-; pt_looters_new|Looters
+pt_looters_new|Грабители
 pt_brigands|Наёмники
-; pt_marauders|Marauders
-; pt_mirkwood_bandits|Mirkwood Bandits
-; pt_rhovanion_bandits|Rhovanion Bandits
-; pt_easterling_bandits|Easterling Bandits
+pt_marauders|Мародёры
+pt_mirkwood_bandits|Бандиты Лихолесья
+pt_rhovanion_bandits|Бандиты Рованиона
+pt_easterling_bandits|Истерлинги бандиты
 ; pt_wolf_pack|Wolf Pack
 ; pt_warg_pack|Warg Pack

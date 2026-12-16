@@ -91,7 +91,7 @@ str_calendar_spec_day_2|{reg2} T.E., Tuilérë (Día de Primavera)
 str_calendar_spec_day_3|{reg2} T.E., Loëndë (Día de Año Medio)
 str_calendar_spec_day_4|{reg2} T.E., Yáviérë (Día de la Cosecha)
 str_calendar_spec_day_5|{reg2} T.E., Mettarë (Último Día)
-str_town_nighttime|Es noche cerrada.
+str_town_nighttime| Es noche cerrada.
 str_door_locked|La puerta está cerrada.
 str_castle_is_abondened|El castillo parece abandonado.
 str_town_is_abondened|La ciudad no tiene a nadie defendiéndola.
@@ -792,7 +792,7 @@ str_npc3_morality_speech|Capitán, a nosotros los Eorlingas nunca se nos ocurrir
 str_npc4_morality_speech|No hagas caso de lo que digan los soldados, a veces {s21} es la decisión más sabia. Yo prefiero salvar la vida para poder luchar otro día, cuando la fortuna esté de nuestro lado.
 str_npc5_morality_speech|Debes reconsiderar tus acciones, capitán. Acciones como {s21} nos hacen tan poco honorables como el Enemigo y disminuyen la confianza que nuestros aliados tienen puesta en nosotros.
 str_npc7_morality_speech|No me gustó que decidieras {s21}. Caer en el campo de batalla es un honor a ojos de cualquier enano con sentido común, pero luchar en una compañía liderada por {un/una} cobarde es una desgracia. ¿Qué dirán mis primos de esto si se llegan a enterar?
-str_npc8_morality_speech|Capitán, debo objetar: {s21} es duro para los soldados e innecesario. Hago lo que puedo por aliviar su sufrimiento, pero, por favor, no cometas otro costoso error.
+str_npc8_morality_speech|Capitán, debo objetar: {s21} es un trago amargo para la tropa, e innecesario. Hago lo que puedo por aliviar su sufrimiento, pero, por favor, no cometas otro costoso error.
 str_npc9_morality_speech|Los guerreros Uruk-hai no consienten {s21}. Si {el Jefe/la Jefa} tiene pocas agallas, quizás se encuentre sin ellas una noche de estas. Gulm ha hablado.
 str_npc15_morality_speech|A lo mejor piensas que Bolzog el Grande puede curarlo todo, {playername}, ¡pero incluso yo tengo mis límites! ¡Si no dejas de {s21}, incluso mi habilidad será insuficiente! ¡Necesito algo con lo que trabajar! No puedo revivir a los muertos, ya sea porque hayan muerto de hambre o cortados en pedazos.
 str_npc1_2ary_morality_speech|Capitán, he sido criado como un Dúnadan; con valor y con honor. Preferiría no {s21}. 
@@ -1904,8 +1904,8 @@ str_trait_title_accursed|{Maldito/Maldita}
 str_trait_desc_accursed|Sientes que has atraído la ira de poderes más allá del mar. Tus seguidores también notan esta maldición y temen estar cerca de ti. Reciben una penalización semanal a la moral.
 str_trait_title_stealthy|{Sigiloso/Sigilosa}
 str_trait_desc_stealthy|Has desarrollado una sorprendente habilidad en el arte del sigilo. Recibes una bonificación a tu puntuación de sigilo cada vez que emprendes una misión de infiltración.
-; str_trait_title_berserker|Battle-fury
-; str_trait_desc_berserker|Your habit of ignoring any injuries during your reckless fighting has turned into a devastating battle fury. As long as your rage persists, you will now ignore most of the attacks directed at you and, in return, deliver terrible blows.
+str_trait_title_berserker|Furor guerrero
+str_trait_desc_berserker|Tu temeridad y tu costumbre de ignorar las heridas en el fragor de la batalla se han transformado en un devastador furor guerrero. Mientras tu furia persista, ignorarás la mayoría de los ataques dirigidos contra ti y, además asestarás golpes terribles.
 str_trait_title_infantry_captain|Capitán de infantería
 str_trait_desc_infantry_captain|Has desarrollado una asombrosa pericia para comandar tropas de infantería. Gracias a un entrenamiento riguroso y especializado, tales tropas recibirán un pequeño incremento a su salud, una vez por cada batalla.
 str_trait_title_archer_captain|Capitán de arqueros
@@ -1923,7 +1923,7 @@ str_trait_desc_fell_beast|Tu pellejo está cubierto por las cicatrices de incont
 str_trait_title_butcher|{Carnicero/Carnicera}
 str_trait_desc_butcher|La experiencia te ha enseñado a extraer más carne de los cuerpos de tus enemigos. Ganas un poco de carne adicional cada vez que sacrificas a uno de tus prisioneros por su carne. También obtienes más carne humana tras cada batalla.
 str_trait_title_well_travelled|Trotamundos
-; str_trait_desc_well_travelled|On stone paved roads and mossy animal paths, over the tallest mountains and in the deepest vales, you've discovered hidden places and seen long forgotten marvels.
+str_trait_desc_well_travelled|Por carreteras de piedra y senderos musgosos, de las más altas montañas a los valles más profundos, has descubierto lugares ocultos y has visto maravillas olvidadas.
 str_trait_title_bear_shape|Cambiapieles
 str_trait_desc_bear_shape|Se dice que los descendientes del linaje de Beorn pueden tomar la forma de osos. A través de tu gran afinidad con estas bestias, has descubierto que compartes el mismo don.
 str_wound_head|un duro golpe en la cabeza
@@ -2433,7 +2433,7 @@ str_woodelf_guildmaster_companion_player_ask|Con el permiso de Thranduil el Rey 
 str_woodelf_guildmaster_companion_none|¿De veras? Entonces, puedes preguntar a los de nuestra guarnición, y tal vez alguno esté dispuesto a seguirte. Pero percibo que tus deseos van más allá. ¿Acaso te consideras {un gran héroe/una gran heroína}, como aquellos de las antiguos reinos de Nargothrond o Gondolin? Nuestros mejores guerreros son necesarios aquí para defendernos de la creciente sombra del Bosque Negro. Confórmate con llevarte a soldados de los que podamos prescindir.
 str_woodelf_guildmaster_companion_player_none_ok|Muy bien, Anciano. Como desees.
 str_woodelf_guildmaster_player_found_ok|Te agradezco el consejo, Anciano. Navaer!
-; str_woodelf_halls_guildmaster_companion|Indeed? There is one among us whose aid you should not despise. Luevanna is her name, and she is kin to me, as it happens. She is young, as our people reckon it, and has an abiding love for the woods and all the creatures in it, save those which are evil. Hers is a gentle spirit -- she has not fought in our array. Still, I have a hope that she may be persuaded to follow you, for then she may come to learn that though we love peaceful ways in peaceful days, times of war call for warlike deeds. She rarely stays in these halls - you will likely find her at the edge of the forest outside the gates.. Harthon gerithach lend vaer!
+str_woodelf_halls_guildmaster_companion|¿De veras? Hay una entre nosotros cuya ayuda no deberías despreciar. Luevanna es su nombre, y resulta ser pariente mía. Es joven, en las cuentas de los Elfos, y siente un profundo afecto por el bosque y sus criaturas, salvo las malvadas. Tiene un espíritu delicado y nunca ha luchado en nuestras filas. Aun así, albergo la esperanza de que puedas persuadirla para que te siga. Quizás así llegue a entender que, aunque somos pacíficos en tiempos de paz, la guerra nos llama a las armas. No pasa mucho tiempo en los salones, seguramente la encontrarás ahí fuera, en la linde del bosque. Harthon gerithach lend vaer!
 str_dale_guildmaster_companion_player_ask|Mi buen señor, busco guerreros firmes y experimentados para que luchen a mi lado en esta guerra.
 str_dale_guildmaster_companion_none|La verdad es que en nuestra ciudad siempre nos hemos dedicado a nuestros oficios y nos hemos encargado de nuestros asuntos tranquilamente, y hasta hace poco no habíamos tenido gran necesidad de guerreros. Supongo que puedes preguntar en el cuartel, donde encontrarás algunos reclutas de nuestra guarnición. No creo que ninguno de nuestros capitanes esté dispuesto a abandonar su puesto para seguirte.
 str_dale_guildmaster_companion_player_none_ok|Eso haré, buen señor. Adiós.
@@ -2522,23 +2522,23 @@ str_shortname_region_s_anduin_vale|el valle sur del Anduin
 str_shortname_region_cair_andros|Cair Andros
 str_isengard_hunting_camp_guildmaster_player_found_ok|Si mata bien, me lo llevo. Si no, lo destriparé como a un pez. ¡Y si resulta ser otro gusano inútil, volveré y pagarás por hacerme perder el tiempo!
 str_trait_title_animal_fighter|Cazabestias
-; str_trait_desc_animal_fighter_|Wild beasts have learned to avoid you. Your skill at avoiding hostile animals through your wildcraft is greatly enhanced.
-; str_trait_title_horse_fiend|Horse Fiend
-; str_trait_desc_horse_fiend|You are a slayer of horses. Horses are frightened by your sheer presence in battle.
-; str_trait_title_warg_fiend|Warg Fiend
-; str_trait_desc_warg_fiend|Your terrible reputation as a Wolf Slayer has spread. Your presence may frighten wargs and wolves in battle.
-; str_trait_title_troll_slayer|Troll Slayer
-; str_trait_desc_troll_slayer|Your skill in fighting trolls in melee is renowned. You deal additional melee damage against trolls.
-; str_trait_title_troll_hunter|Troll Hunter
-; str_trait_desc_troll_hunter|Your skill in fighting trolls from afar is renowned. You deal additional ranged damage against trolls.
-; str_trait_title_light_armor|Light Armored
-; str_trait_desc_light_armor|You are well adapted to wearing light armor in battle. You receive a fighting and movement bonus when wearing light armor, sclaing with your agility.
-; str_trait_title_ranger|Ranger
-; str_trait_desc_ranger|You are well adapted to fighting in difficult terrain.
-; str_trait_title_night_fighter|Night Fighter
-; str_trait_desc_night_fighter|You have acquired the skills of moving and fighting in the dark. No longer is the night your enemy.
-; str_trait_title_day_fighter|Day Fighter
-; str_trait_desc_day_fighter|You do not fear the bright daylight anymore!
+str_trait_desc_animal_fighter_|Las bestias salvajes han aprendido a evitarte. Aumenta considerablemente las posibilidades de evitar encuentros con animales hostiles usando Dominio de las tierras salvajes.
+str_trait_title_horse_fiend|Terror de los caballos
+str_trait_desc_horse_fiend|Eres {un experto/una experta} en matar caballos. Tu mera presencia aterroriza a los caballos en combate.
+str_trait_title_warg_fiend|Terror de los huargos
+str_trait_desc_warg_fiend|Tu terrible reputación de mata-lobos se ha extendido. Tu mera presencia puede asustar a los huargos y a los lobos en combate.
+str_trait_title_troll_slayer|Mata-trolls
+str_trait_desc_troll_slayer|Tu destreza luchando cuerpo a cuerpo contra trolls es bien conocida. Infliges daño cuerpo a cuerpo adicional a los trolls.
+str_trait_title_troll_hunter|Caza-trolls
+str_trait_desc_troll_hunter|Tu destreza luchando a distancia contra trolls es bien conocida. Infliges daño adicional a los trolls a distancai.
+str_trait_title_light_armor|Armadura ligera
+str_trait_desc_light_armor|Te has acostumbrado a llevar armadura ligera en la batalla. Recibes bonificaciones al combate y al movimiento cuando llevas armadura ligera, que escalan con tu agilidad.
+str_trait_title_ranger|Montaraz
+str_trait_desc_ranger|Te has acostumbrado a luchar en terreno difícil
+str_trait_title_night_fighter|Combatiente {nocturno/nocturna}
+str_trait_desc_night_fighter|Has adquirido la habilidad de moverte y pelear en la oscuridad. La noche ya noi es tu enemiga.
+str_trait_title_day_fighter|Combatiente {diurno/diurna}
+str_trait_desc_day_fighter|¡Ya no temes a la brillante luz del sol!
 str_commander|Capitán
 str_companion|compañero
 str_i_am_s1_a_soldier_of_s2_in_the_company_of_s3|Soy {s1}, soldado de {s2} en la compañía de {s3}.

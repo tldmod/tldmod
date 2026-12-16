@@ -467,7 +467,7 @@ qstr_no_one|nessuno
 qstr_{s11}_and_{s12}|{s11} e {s12}
 qstr_{s11}_{s12}|{s11}, {s12}
 qstr_{s5}_is_ruled_by_{s6|{s5} Capo: {s6}.^Controlla: {s8}.^Isuoi comandanti sono: {s10}.^{s5} in guerra con: {s12}.
-; qstr_{s5}_is_considered_{|{s5} is considered {s23} ({reg10}).
+qstr_{s5}_is_considered_{|{s5} risulta {s23} ({reg10}). 
 qstr_You_are_{s24}__{reg1|Tu sei {s24} ({reg14}). ({reg12} influenza, {reg13} punti risorsa.)
 qstr_{s5}_has_been_defeat|{s5} è stato sconfitto !
 qstr_{s5}_has_a_strength_|{s5} ha una forza di {reg1} uomini in tutto.
@@ -475,11 +475,11 @@ qstr_no_holdings|nessun possedimento
 qstr_{s57}_and_{s58}|{s57} e {s58}
 qstr_{s57}_{s58}|{s57}, {s58}
 qstr_{reg3?She:He}|{reg3?Lei:Lui}
-; qstr_{reg6?:{reg4?{s54}_i|{reg6?:{reg4?{s54} is the ruler of {s56}.^:{s54} serves {s55} of {s56}.^}}{reg9?{reg3?She:He} commands {s58}.:}{s59}{reg10?^{reg3?She:He} died on the battlefield!:}
+qstr_{reg6?:{reg4?{s54}_i|{reg6?:{reg4?{s54} regge {s56}.^:{s54} è al servizio di {s55} di {s56}.^}}{reg9?{reg3?Lei:Lui} guida {s58}.:}{s59}{reg10?^{reg3?Lei:Lui} ha perso la vita sul campo di battaglia!:}
 qstr_The_last_time_you_sa|L'ultima volta che ho visto {reg1?lei:lui}, {s1}
 qstr_The_last_time_you_he|L'ultima volta che hai sentito parlare di {reg1?lei:lui}, {s1}
 qstr_The_{s50}|Il {s50}
-; qstr_{s50}_is_held_by_{s1|{s50} is held by {s1} of {s2}.^
+qstr_{s50}_is_held_by_{s1|{s50} è sotto il controllo di {s1} di {s2}.^
 qstr_Current_garrison_con|La guarnigione attuale consiste in {reg5} uomini.^Possiede scorte di cibo per {reg6} giorni.
 qstr_Very_Poor|Molto Debole
 qstr_Poor|Debole
@@ -514,7 +514,7 @@ qstr_Elapsed_hours:_{reg7|Ore trascorse: {reg7}
 qstr_Reputation_type:_{s1|Tipo di reputazione: {s15}
 qstr_Entries_up_to_#{reg5|Entrate fino a #{reg5} saltate
 qstr_A_new_location_is_no|Una nuova posizione è ora disponibile sulla mappa !
-; qstr_^New_trait_gained:_^|^New trait gained: ^{s5}
+qstr_^New_trait_gained:_^|^Nuovo tratto acquisito: ^{s5}
 qstr_New_trait_gained:_{s|Nuovo tratto acquisito: {s5}.
 qstr_Gained_permanent_+1_|Guadagnato permanentemente +1 alla Forza
 qstr_Gained_permanent_+1_t|Guadagnato permanentemente +1 all'Agilità
@@ -622,13 +622,13 @@ qstr_Your_deed_has_greatl|La tua azione ha dato un forte sostegno ai miei proget
 qstr_{playername}_I_will_|{playername}, adesso ti chiederò una cosa. Sei considerato un capitano abile e rispettoso; sei stato sopraffatto da grandi nemici ? Ti sei attardato troppo a lungo, per cautela o addirittura per paura ? Ecco, ora ci troviamo di fronte a un pericolo maggiore di quanto avrei potuto prevedere. La forza di Rohan è spezzata, il suo popolo disperso e senza scudi: il Fosso di Helm è caduto. Gli alberi sono appassiti prematuramente, e la notte giace sui fuochi della fucina di Isengard: gli Ent della Foresta di Fangorn sono morti o sono stati respinti.
 qstr_I...|Io...
 qstr_You_have_failed_me_{|Mi hai deluso, {playername}, o forse sono io che ho deluso te. Forse c'era qualche difetto nel mio piano, qualche grave errore che non avevo riconosciuto... Sta arrivando il terrore da Mordor. Lasciami adesso, {playername}. Potremmo incontrarci di nuovo... o forse no.
-; qstr_{playername}_I_am_gl|{playername}, I am glad to find you alive. I had feared you lost, as so many brave men of the West have been, for we have been defeated and our hopes brought very low. It may soon prove that I have failed in my errand, and that the Enemy will proclaim himself Lord of all Middle-earth once more.
-; qstr_{playername}_I_did_n|{playername}, I did not see you at the Black Gate; did you linger too long, or were you held back by some mischance? We have been defeated, and our hopes are brought very low; it may soon prove that I have failed in my errand, and that the Enemy will proclaim himself Lord of all Middle-earth once more.
-; qstr_What_can_we_do_again|What can we do against the overwhelming might of Mordor? Is there any hope left at all?
-; qstr_I_will_be_the_last_t|I will be the last to say that hope is lost. For even in our defeat there is some purpose: We called out the Enemy’s hidden strength and he has emptied his land. We must keep his gaze fixed upon us.
-; qstr_The_Enemy_in_his_tri|The Enemy, in his triumph, will now seek to secure his victory, but Lord Aragorn is still alive. He will believe that Aragorn holds the thing he most desires, and his wrath will turn upon him; thus his eye may be blind to any other, smaller perils, of which I cannot speak now.
-; qstr_But_what_can_we_do?_|But what can we do? What power is left in Middle-earth to challenge the Dark Lord?
-; qstr_Gondor_has_little_st|Gondor has little strength left to withstand another assault, but other realms yet endure. Go north, and aid the Elves, the Dwarves, and the Northmen against the enemies that assail them, that they may gather their strength and come south to the aid of Gondor before it is too late.
+qstr_{playername}_I_am_gl|{playername}, è una gioia trovarti ancora in vita. Temevo per la tua sorte, com'è avvenuto a tanti valorosi dell'Occidente, poiché siamo stati vinti e le nostre speranze si sono affievolite. Presto potrebbe risultare che non ho adempiuto il mio incarico, e che il Nemico si proclami di nuovo Signore di tutta la Terra di Mezzo.
+qstr_{playername}_I_did_n|{playername}, non ti ho scorto al Cancello Nero; hai indugiato troppo a lungo, oppure ti ha trattenuto qualche contrattempo ? Siamo stati vinti, e le nostre speranze sono assai affievolite; presto potrebbe palesarsi che non ho adempiuto al mio incarico, e che il Nemico si ergerà ancora a Signore di tutta la Terra di Mezzo.
+qstr_What_can_we_do_again|Che cosa possiamo fare contro la travolgente potenza di Mordor ? Resta davvero ancora qualche speranza ?
+qstr_I_will_be_the_last_t|Sarò l'ultimo a dire che ogni speranza è perduta. Anche nella sconfitta c'è uno scopo: abbiamo richiamato la potenza nascosta del Nemico ed egli ha svuotato la propria terra. Dobbiamo tenere il suo sguardo fisso su di noi.
+qstr_The_Enemy_in_his_tri|Il Nemico, nel proprio trionfo, vorrà ora consolidare la vittoria, ma Aragorn è ancora vivo. Penserà che Aragorn possegga quanto egli più desidera, e la sua collera si riverserà su di lui; così il suo occhio potrà restare cieco dinanzi ad altri pericoli, più minuti, dei quali ora non mi è dato parlare.
+qstr_But_what_can_we_do?_|Ma che cosa possiamo fare ? Quale potere resta nella Terra di Mezzo per fronteggiare l'Oscuro Signore?
+qstr_Gondor_has_little_st|A Gondor resta poca forza per reggere un altro assalto, ma altri regni ancora resistono. Volgiti a settentrione e reca aiuto agli Elfi, ai Nani e agli Uomini del Nord contro i nemici che li incalzano, così che possano radunare le proprie forze e scendere a sud in aiuto di Gondor prima che sia troppo tardi.
 qstr_Bagginsssss..._Ssssh|Bagginsssss... Conteaaa....
 qstr_I..._don_t_know!|Io... non so di che parli !
 qstr_It..._beckonsssssss.|Mi... Chiaaamanoo...
@@ -703,7 +703,7 @@ qstr_Many_of_your_troops_|Molte delle tue truppe stanno scappando dalla battagli
 qstr_Some_of_your_troops_|Alcune delle tue truppe stanno scappando dalla battaglia.
 qstr_A_few_of_your_troops|Un paio delle tue truppe stanno scappando dalla battaglia.
 qstr_Your_side_has_{reg5}|La tua fazione dispone di {reg5} capitani e {reg6} portabandiera.
-; qstr_Gained_1_Intelligenc|Gained 1 Intelligence
+qstr_Gained_1_Intelligenc|Guadagnato 1 in Intelligenza
 qstr_{s11}_recovered_from|{s11} ha recuperato dopo una grave ferita.
 qstr_Volunteers|Volontari
 qstr_Reserves|Riserve
@@ -786,37 +786,37 @@ qstr_Amon_Hen_the_Hill_of|Amon Hen, il Colle dell'Occhio, garantisce una vista d
 qstr_As_the_lights_begin_|Mentre le luci cominciano a tremolare e a danzare, li vedi: volti cupi e malvagi, e volti nobili e tristi. Molti volti fieri e belli, con erbacce fra i loro capelli argentati. Tutti però decadenti, in putrefazione, tutti morti.
 qstr_This_must_be_the_spi|Questo dev'essere il nido del ragno. Senza esitare, accendi una torcia e dai fuoco alle ragnatele ! Questo eliminerà i filamenti di tela di ragno a Bosco Atro.
 qstr_You_have_explored_th|Hai esplorato le caverne e ammirato la bellezza di Aglarond, una delle meraviglie del mondo settentrionale. Senti di aver acquisito una migliore comprensione di tutti gli splendori celati nelle profondità del suolo.
-; qstr_This_pillar_marks_th|This pillar marks the spot where Durin first looked in the Mirrormere. There lies the Crown of Durin till he wakes.
-; qstr_At_the_crossroads_st|At the crossroads stands a great seated figure, still and solemn. The maggot-folk of Mordor have defiled it, yet its brow is still crowned with a circlet of silver flowers. Mordor shall not prevail forever.
-; qstr_This_once_was_a_monu|This once was a monument of the Men of Gondor, but the orcs have hewn down its head and replaced it with a figure of the Great Eye. This land now belongs to the Dark Lord of Mordor!
+qstr_This_pillar_marks_th|Questo pilastro indica il punto in cui Durin scrutò per la prima volta nello Specchio delle Brame. Ivi riposa la Corona di Durin sino al suo risveglio.
+qstr_At_the_crossroads_st|Al crocevia sorge una grande figura seduta, immobile e solenne. La stirpe abietta di Mordor l'ha deturpata, eppure la sua fronte è ancora cinta da un serto di fiori d'argento. Mordor non trionferà in eterno.
+qstr_This_once_was_a_monu|In tempi remoti questo era un monumento degli Uomini di Gondor, ma gli Orchi ne recisero la testa sostituendola con l'effige del Grande Occhio. Questa terra è ormai soggetta all'Oscuro Signore di Mordor !
 qstr_You_see_the_Pelennor|Vedi i campi di Pelennor davanti a te. Più oltre, fiebilmente, le rovine di Osgiliath, un tempo capitale di Gondor, di cui Minas Tirith era solo una fortezza. E poi, incombenti all'orizzonte, i bordi frastagliati delle Montagne di Mordor, e oltre ciò un’oscurità ancora più profonda. Gli Uomini della Città Bianca vivevano in vista di quell’ombra.
 qstr_You_happen_upon_an_O|Ti imbatti in una Vecchia Locanda. Mentre ispezioni l'edificio in pietra corroso dalle intemperie, noti un gruppo di ragazzi che giocano tra i pilastri, gli unici bambini che hai visto a Minas Tirith. Uno di loro ti saluta e tu ricambi il saluto. Il tuo cuore si rallegra e dimentichi, per un breve momento, il dolore della guerra.
-; qstr_When_the_Dnedain_cam|When the Dúnedain came from the West and founded their realm in Gondor, they made Osgiliath their chief city. A great bridge they built over the Anduin, upon which there were towers and houses of stone wonderful to behold. Long now it lies broken beneath the waters.
+qstr_When_the_Dnedain_cam|Quando i Dúnedain giunsero dall'Occidente e fondarono il loro reame a Gondor, fecero di Osgiliath la propria capitale. Edificarono un grande ponte sull'Anduin, sul quale sorgevano torri e dimore di pietra mirabili a vedersi. Da lungo tempo ormai giace spezzato sotto le acque.
 qstr_As_you_look_from_the|Guardando dall'elevata punta dell'isola fino a dove l'Anduin, il Grande Fiume, si divide in due braccia, comprendi perché Cair Andros significa "Nave della Lungaschiuma".
 qstr_You_look_through_Hen|Guardi verso Henneth Annun, la Finestra del Tramonto. La splendida vista ripristina la tua fede nell'Ovest e nelle forze al di là dell'orizzonte.
 qstr_This_place_was_once_|Questo posto un tempo era un rifugio elfico, ma oggi solo le rovine raccontano la sua eredità. Pochi conoscono ancora oggi il loro vero significato.
 qstr_Tirith_Aear_the_Sea_|Tirith Aear, la Torre del Mare - La sua lenta campana guida i marinai da molti secoli.
 qstr_You_kneel_to_pay_you|Ti inginocchi per rendere omaggio ai sovrani caduti di questo bel regno. Accanto a te, una scudiera di Rohan alza la voce in un canto. "Ne sceal heartpan sweg Wigend Weccean; ne winfaet gylden guma sceal hedgen !". Il tuo cuore soffre nel sentire le sue parole.
 qstr_You_wonder_about_the|Ti interroghi sulle due file di tumuli davanti ai cancelli, ma come semplice {s24}, non ne capisci il significato.
-; qstr_Meduseld_the_Golden_|Meduseld, the Golden Hall, was raised by Brego, son of Eorl, four hundred and fifty years ago, and has been the seat of the Kings of the Riddermark ever since.
-; qstr_When_King_Helm_of_Ro|When King Helm of Rohan was beleaguered in the Hornburg during the Long Winter, he would go out by himself, clad in white, and stalk like a snow-troll into the camps of his enemies, and slay many men with his hands. To this day, the Dunlendings tremble to the name of Helm Hammerhand.
-; qstr_Men_say_that_the_hor|Men say that the horn is still heard at times in the Deep and the wraith of Helm would walk among the foes of Rohan and kill men with fear.
-; qstr_This_ancient_place_o|This ancient place once was the first capital of Rohan, when Eorl the Young took his seat here.
+qstr_Meduseld_the_Golden_|Meduseld, la Sala Dorata, sorse per opera di Brego, figlio di Eorl, quattrocentocinquant'anni or sono, ed è rimasta da allora la dimora regale dei Sovrani del Riddermark.
+qstr_When_King_Helm_of_Ro|Quando Re Helm di Rohan era assediato al Trombatorrione durante il Lungo Inverno, usciva da solo, ammantato di bianco, e si insinuava come un troll delle nevi negli accampamenti dei nemici, abbattendone molti a mani nude. Ancora oggi i Dunlandesi tremano al nome di Helm Mandimartello.
+qstr_Men_say_that_the_hor|Si narra che il corno risuoni ancora a tratti nel Fosso e che lo spettro di Helm si aggiri tra i nemici di Rohan, portando terrore e morte.
+qstr_This_ancient_place_o|Questo antico luogo fu la prima capitale di Rohan, allorché Eorl il Giovane vi prese dimora.
 qstr_The_Toy_market_of_Da|Il mercato dei giocattoli di Dale, una meraviglia del Nord, brulicante di venditori, botteghr e artigiani. Splendidi sono i giocattoli realizzati e venduti qui; corni, cornamuse e tamburi. Un acquirente con buon occhio può fare ottimi affari in questo luogo.
-; qstr_Girion_was_Lord_of_D|Girion was Lord of Dale, in the days before the dragon came. Then Smaug the Golden fell upon the city in fire, and its bells and towers were laid to waste. Long years after, Bard his heir slew the dragon, and raised Dale again from ruin to splendour.
-; qstr_The_timbered_wharves|The timbered wharves of the shore speak of the wine-trade with the Woodelves of Mirkwood. The Elven-king sends his empty casks back down the Forest River. And sometimes, hidden within those casks, lie curious secrets...
+qstr_Girion_was_Lord_of_D|Girion fu Signore di Dale, nei giorni prima che giungesse il drago. Indi Smaug 'Il Dorato' piombò sulla città col fuoco, torri e campane furono ridotte in macerie. Dopo lunghi anni, Bard suo erede abbatté il drago, e fece risorgere Dale dalla rovina allo splendore.
+qstr_The_timbered_wharves|Le banchine in legno della riva parlano del commercio di vino con gli Elfi Silvani di Bosco Atro. Il Re degli Elfi fa discendere le botti vuote per il Fiume della Foresta di Bosco Atro. E talvolta, celati dentro quelle botti, giacciono curiosi segreti...
 qstr_With_trepidation_you|Con trepidazione guardi all'interno del catino d'argento. L'acqua ti mostra orrende visioni; sangue, terrore e dolore. Indietreggi... ma poi le immagini svaniscono e vedi invece un cielo notturno limpido, con quella che sembra essere una barca argentata che galleggia attraverso la distesa. Un senso di calma ti travolge. La speranza non è del tutto scomparsa.
 qstr_The_Lady_s_garden_li|Il giardino della Signora giace tranquillo nella luce del giorno. Non provi nulla di straordinario...
 qstr_Bees_big_as_a_thumb_|Api grandi come un pollice ti circondano sciamando, raccogliendo il nettare dai prati fioriti. Producono il meraviglioso miele, apprezzato dalla gente di Beorn per i loro dolci.
-; qstr_Here_the_Woodmen_hew|Here the Woodmen hewed a clearing from the dark eaves of Mirkwood and built their homes. Life among the trees is hard, yet they are hardy and brave, fearing none of the forest’s evil creatures.
-; qstr_The_forests_of_south|The forests of southern Mirkwood lie poisoned and corrupted by the power of Dol Guldur. The Woodelves keep close watch upon their borders and hunt down any evil creature that dares venture into their realm.
+qstr_Here_the_Woodmen_hew|In questo luogo gli Uomini dei Boschi aprirono una radura dai cupi margini di Bosco Atro e vi edificarono le proprie case. La vita tra gli alberi è aspra, eppure essi sono gagliardi e audaci, e non temono alcuna delle creature malvagie della foresta.
+qstr_The_forests_of_south|Le foreste del Bosco Atro meridionale giacciono avvelenate e corrotte dal potere di Dol Guldur. Gli Elfi Silvani sorvegliano attentamente i confini e braccano ogni creatura malvagia che osi spingersi nel loro reame.
 qstr_A_flock_of_ravens_ci|Uno stormo di corvi ti volteggia attorno. Non comprendi cosa dicono, quali notizie portano da terre lontane. Eppure provi conforto, sapendo che questi saggi animali sono vecchi amici del Re sotto la Montagna.
-; qstr_The_Grey_Mountains_w|The Grey Mountains were once inhabited by Dwarves, but their halls are now deserted or infested by goblins. This gate once guarded the road between Erebor and the Grey Mountains. Now it stands as a border fortress.
+qstr_The_Grey_Mountains_w|I Monti Grigi furono un tempo abitati dai Nani, ma le loro sale sono ora deserte o infestate dai goblin. Questo cancello in passato sorvegliava la via tra Erebor e i Monti Grigi. Ora resta come fortezza di confine
 qstr_A_fierce_fight_happe|Qui si è svolto un feroce combattimento. Curiosamente, tra i resti avvizziti di nani e goblin, si vedono i corpi di orchi uccisi non molto tempo fa. ^^Dovresti dare un'occhiata più da vicino alla tomba in rovina.
-; qstr_Once_a_Great_Goblin_|Once, a Great Goblin ruled from here over this part of the Misty Mountains. A Wizard struck him down with a terrible sword, but the Goblins took vengeance and fought a great battle. However, few returned.
+qstr_Once_a_Great_Goblin_|Un tempo un Gran Goblin regnava da qui su una parte delle Montagne Nebbiose. Uno Stregone lo abbatté con una spada formidabile, ma i Goblin cercarono vendetta e ingaggiarono una grande battaglia. Nondimeno, pochi fecero ritorno.
 qstr_Alkarondas_Castle_of|Alkarondas, Castello del Mare. Prende il nome dalla famosa nave ammiraglia di Ar-Pharazôn, questa grande nave nera è l'orgoglio della flotta corsara - e il terrore delle coste di Gondor.
 qstr_The_Mmakil_greatest_|I Mûmakil, le bestie più grandi di quest'epoca ! Terribili in guerra, portano torri e arcieri in battaglia. Le proboscidi degli Olifanti, che chiamano come trombe di guerra, fanno tremare di paura gli Uomini di Gondor.
-; qstr_North_of_this_orc_to|North of this orc tower, the pathless Emyn Muil stretch along both banks of the Anduin. To the south, sickly fumes rise from the Dead Marshes and the fens of the Wetwang. These lands lie deserted, yet they form a northern and western outer shield to Mordor.
+qstr_North_of_this_orc_to|A nord di questa torre orchesca, l'impervio Emyn Muil si estende lungo entrambe le sponde dell'Anduin. A sud, esalazioni malsane si levano dalle Paludi Morte e dalle acquitrinose distese del Wetwang. Queste terre giacciono deserte, eppure formano uno scudo esterno a nord e a ovest di Mordor.
 qstr_The_famous_Variag_fi|Le famose fosse di combattimento dei Variag. Qui, giovani guerrieri e schiavi di guerra combattono per il diritto di unirsi ai ranghi della casta guerriera dei Variag. Solo i più forti sopravvivono e diventano l'élite del loro popolo. Gli altri vengono abbandonati nel fango.
 qstr_If_you_were_more_ski|Se fossi più abile, potresti imparare qualcosa guardando i combattimenti.
 qstr_Watching_the_fights_|Guardando i combattimenti, hai potuto imparare qualche trucco.
@@ -830,7 +830,7 @@ qstr_You_endure_the_horro|Sopporterai gli orrori della Città Morta ed esplorera
 qstr__You_gained_1_Charis|(Hai guadagnato +1 in Carisma.)
 qstr_You_endure_the_horror|Riesci a resistere agli orrori degli indicibili rituali in questo sacro luogo. Il crudele popolo di Rhûn riconosce la forza che hai dimostrato, e alcuni fra i più valorosi tra loro decidono di unirsi al tuo gruppo.
 qstr_Your_hackles_rise_as| peli sulla nuca si rizzano mentre ti guardi attorno e inizi a provare una strana sensazione di pericolo. Sollevando l'arma, ringhi la tua sfida al nemico invisibile. Questo potrebbe essere stato un tempo un luogo di meraviglie... ma ora, con il vero potere che hai acquisito, ti rendi conto di non avere nulla da temere dal passato dimenticato di un mondo infranto.
-; qstr_Isengard_s_furnaces_|Isengard's furnaces burn day and night, and their hunger for fuel is vast. Fangorn’s trees shall serve a higher purpose. Yet even were it not for the furnaces, orcs simply delight in slashing and beating down anything that grows.
+qstr_Isengard_s_furnaces_|Le fornaci di Isengard ardono giorno e notte, e la loro fame di combustibile è immensa. Gli alberi di Fangorn serviranno a un fine più alto. Eppure, anche se non vi fossero le fornaci, gli orchi traggono semplice diletto nel fendere e abbattere qualunque cosa cresca.
 qstr_Looking_around_you_d|Guardandoti intorno, non comprendi il significato di questo posto.
 qstr_Looking_around_you_f|Guardandoti attorno, hai la sensazione di non conoscere abbastanza bene queste persone da comprendere il significato di questo luogo.
 qstr_Looking_around_you_fe|Guardandoti attorno, senti di non godere di sufficiente stima per comprendere il significato di questo luogo.
@@ -842,7 +842,7 @@ qstr_Your_mount_stumbles!|Il tuo animale incespica ! Sembra sia zoppo.
 qstr_Bitten_by_your_own_w|Hai ricevuto un morso dal tuo stesso Warg !
 qstr_You_weigh_too_much_f|Pesi troppo per un pony !
 qstr_Your_mount_rears_ref|La bestia s'impenna, rifiuta di obbedire ai tuoi comandi !
-; qstr_Picked_up_{reg12}_pi|Picked up {reg12} pieces of ammunition (looting).
+qstr_Picked_up_{reg12}_pi|Recuperate {reg12} munizioni (saccheggio).
 qstr_The_Nazgul_retreats!|I Nazgul si ritirano !
 qstr_Shield_is_too_big_to|Lo scudo è troppo grande per essere usato con un arco.
 qstr_Shield_reduces_accur|Lo scudo riduce la precisione del {reg11} percento.
@@ -889,7 +889,7 @@ qstr_It_is_night._You_fee|È notte. Ti accorgi di come le tue forze crescano e l
 qstr_It_is_night._As_a_tr|È notte. Come Uruk addestrato, combatti alla stessa maniera di notte o di giorno, non essendo influenzato dalla luce o dall'oscurità.
 qstr_It_is_night._In_the_|È notte. Nell’oscurità devi muoverti e combattere con maggiore cautela.
 qstr_Rough_terrain:_Heavy|Terreno impervio: le truppe pesanti sono in svantaggio.
-; qstr_As_an_experienced_ra|As an experienced ranger, you are well adapted to fighting in rough terrain.
+qstr_As_an_experienced_ra|Con la tua esperienza fra boschi e sentieri, sai muoverti con sicurezza su terreni impervi.
 qstr_A_golden_mist_from_Lr|Una nebbia dorata da Lórien copre il campo di battaglia. Le tue truppe si sentono rinfrancate dalla presenza della Signora.
 qstr_A_golden_mist_from_Lri|Un'aura dorata da Lórien ricopre il campo di battaglia. La strega è vicina, fa tremare te e la spina dorsale delle tue truppe.
 qstr_Dark_clouds_from_Mord|Nubi oscure da Mordor coprono il campo di battaglia. I tuoi arcieri non vedono chiaramentte il nemico, mentre la percezione del male terrorizza i tuoi uomini.
@@ -909,10 +909,10 @@ qstr_{reg5}_captains_and_|{reg5} capitani e {reg6} portabandiera aderiscono alla
 qstr_{s5}_rallies_{reg65?|{s5} sprona {reg65?le sue:le sue} truppe !
 qstr_You_have_killed_{reg|Hai ucciso {reg1} nemici in questa battaglia !
 qstr_Your_bravery_inspire|Il tuo coraggio ispira le tue truppe !
-; qstr_You_have_entered_a_b|You have entered a battle-fury.
-; qstr_Your_battle_fury_is_|Your battle-fury is growing.
-; qstr_Your_battle_fury_is_w|Your battle-fury is waning.
-; qstr_Your_battle_fury_has|Your battle-fury has faded.
+qstr_You_have_entered_a_b|La furia della battaglia ti pervade.
+qstr_Your_battle_fury_is_|Senti la furia della battaglia salire dentro di te.
+qstr_Your_battle_fury_is_w|La furia della battaglia inizia a lasciare il tuo cuore.
+qstr_Your_battle_fury_has|La furia della battaglia si estingue dentro di te.
 qstr_Your_mount_has_falle|La tua bestia è crollata a terra sotto di te !
 qstr_Receive_{reg22}_dama|Ricevi {reg22} danno.
 qstr_You_have_been_knocke|Hai perso i sensi per mano di {s22}.
@@ -948,7 +948,7 @@ qstr_through_the_center|attraverso il centro
 qstr_Attackers_charge_{s2|Gli Assalitori Caricano {s2}
 qstr_Attackers_charge_{s1|Gli aggressori caricano  {s1}
 qstr_You_must_break_the_f|Devi sfondare la prima linea di difesa per poter conquistare un caposaldo.
-; qstr_You_must_weaken_the_|You must weaken the defenders before you can capture a reinforcement point.
+qstr_You_must_weaken_the_|Devi fiaccare i difensori prima di poter conquistare un punto di rinforzo.
 qstr_Capture_this_area_wi|Conquista quest’area con le tue truppe per impedire che da qui giungano rinforzi ai difensori !
 qstr_Not_enough_allies_ne|Non ci sono abbastanza alleati nelle vicinanze per catturare questo punto di rinforzo !
 qstr_Defender_reinforceme|Posizione di rinforzo del difensore catturata !
@@ -1034,10 +1034,10 @@ qstr_You_should_really_se|Dovresti vedere le foto di Steward Denetor su facebook
 qstr_Press_Space_to_conti|Premi spazio per continuare
 qstr_BY_LEVEL_/_by_day|PER LIVELLO / per giorno
 qstr_by_level_/_BY_DAY|per livello / PER GIORNO
-; qstr_War_start_mode_can_o|War start mode can only be set at game start; ^see options to adjust level or date.
+qstr_War_start_mode_can_o|Puoi impostare la modalità di avvio della guerra soltanto a inizio partita; ^consulta le opzioni per modificare livello o data.
 qstr_OFF|NO
 qstr_ON|SI
-; qstr_Lore_events_can_alte|Lore events can alter the course of your campaign. ^More lore events may be added in the future. ^If you prefer a classic TLD experience, you can turn them off. Can only be set at game start.
+qstr_Lore_events_can_alte|Gli eventi della lore possono mutare il destino della tua campagna. ^In futuro potrebbero aggiungersene altri. ^Se cerchi un'esperienza TLD più classica, puoi disattivarli. Puoi impostarlo soltanto all'inizio della partita.
 qstr_If_you_are_new_to_TL|Se sei nuovo in TLD, ti raccomandiamo di leggere i testi della guida
 qstr_You_are_in_perfect_h|Sei in perfetta salute.
 qstr_You_are_suffering_fr|Stai soffrendo per {s1}.
@@ -1075,7 +1075,7 @@ qstr_Savagery|Ferocia
 qstr_Traits_gained:^{s2}|Tratto acquisito:^{s2}
 qstr_^^You_are_{s17}.|^^Tu sei {s17}.
 qstr_Assassins_in_the_cam|Assassini nel campo, difenditi !
-; qstr_Be_aware_that_the_li|Be aware that the limit does not account for the player's bonus on party skills.
+qstr_Be_aware_that_the_li|Tieni presente che il limite non considera il bonus del giocatore sulle abilità del gruppo.
 qstr_OFF__cheat_|NO (cheat)
 qstr_All_messages|Tutti i messaggi
 qstr_{reg0}__will_most_li|{reg0} (Molto probabilmente causerà il crash dei salvataggi)
@@ -1191,7 +1191,7 @@ qstr_the_place|il luogo
 qstr_the_castle|il castello
 qstr_the_Throne_Room|La Stanza del Trono
 qstr_the_Secret_Cave|La Caverna Segreta
-qstr_Meduseld_the_Golden_H|Meduseld, il Palazzo d'Oro
+qstr_Meduseld_the_Golden_H|Meduseld, la Sala Dorata
 qstr_the_Lord_Halls|le Sale del Re
 qstr_the_Leader_s_Cave|La Caverna del Capo
 qstr_the_Tower|La Torre
@@ -1253,7 +1253,7 @@ qstr_destroyed._Only_smol|è distrutto. Restano solo fumanti rovine.
 qstr_^^^You_lost_your_fig|^^^Hai avuto la peggio contro l'ammutinamento ! ^Sembra che la tua armata di orchi ha un nuovo comandante ora .
 qstr_^^^You_have_slain_th|^^^Hai ucciso l'autore del reato, e gli altri orchi rapidamente tornano in linea. ^Per qualche tempo queste spregevoli creature saranno tranquille di sicuro.
 qstr_^^A_fierce_fight_bre|^^Scoppia una violenta battaglia, ma le tue fedeli truppe prendono rapidamente il sopravvento e uccidono l'usurpatore con i suoi ammutinati. Questo metterà a tacere tutti i cospiratori per un bel po'. ^^Perdite: ^^{s8}
-; qstr_Your_Casualties:_{s1|Your Casualties: {s11}
+qstr_Your_Casualties:_{s1|Perdite subite: {s11}
 qstr_You_cover_up_your_tr|Copri le tue tracce e continui a muoverti.
 qstr_the_Eye|l'Occhio
 qstr_the_Hand|la Mano
@@ -1266,48 +1266,48 @@ qstr_The_men_in_your_part|Gli uomini del tuo gruppo hanno detestato il viaggio n
 qstr_However_the_dangerou|Tuttavia, il periglioso viaggio ha avuto conseguenze: ^^{s0}
 qstr_You_have_tracked_dow|Hai rintracciato la bestia e hai ordinato al tuo gruppo di accerchiarla, in modo che non possa allontanarsi dalla zona. Ora, devi decidere quanti compagni ti affiancheranno nella caccia. Più ne porterai con te, più facile sarà trovare e uccidere la bestia, ma in quel caso il tuo ruolo nella caccia sarà minore.
 qstr_You_have_tracked_down|Hai rintracciato la bestia.
-; qstr_{s6}_s_soldiers_have|{s6}'s soldiers have tracked down the beast and encircled it, so it may not escape from the area. {s6} and you now need to meet it in fight.
-; qstr_The_{s7}_lies_dead_b|The {s7} lies dead before you. You and {reg11?{s12}:your troops} celebrate the triumph and share the experience of the successful hunt.
-; qstr_The_{s7}_lies_dead_be|The {s7} lies dead before you. Everyone will acknowledge that you have slain it all by yourself.
-; qstr_Shared_{reg16}_exper|Shared {reg16} experience with {reg15} {reg14?companions:companion}.
+qstr_{s6}_s_soldiers_have|I soldati di {s6} hanno rintracciato e accerchiato la bestia per impedirle la fuga. Ora tu e {s6} dovete affrontarla in combattimento.
+qstr_The_{s7}_lies_dead_b|{s7} giace esanime davanti a te. Tu e {reg11?{s12}:i tuoi uomini} celebrate il trionfo e condividete il frutto di una caccia vittoriosa.
+qstr_The_{s7}_lies_dead_be|{s7} giace esanime ai tuoi piedi. Tutti riconosceranno che hai prevalso con le tue sole forze.
+qstr_Shared_{reg16}_exper|Condivisi {reg16} punti esperienza con {reg15} {reg14?compagni:compagno}.
 qstr_The_beast_has_overco|La bestia ti ha sopraffatto e solo per pura fortuna hai evitato che il tuo corpo fosse fatto a pezzi. Quando finalmente riprendi i sensi, scopri che le tracce si sono perse. La creatura è ormai irraggiungibile e non c'è speranza di catturarla di nuovo.
-; qstr_Heavily_wounded_the_|Heavily wounded, the beast tried to escape. It was hunted down and slain by {reg11?{s12}'s:your} men.
-; qstr_The_beast_has_escaped|The beast has escaped. {reg11?The hunt has ended.:You need to pick up its track again.}
-; qstr_You_barely_lifted_yo|You barely lifted your blade in that hunt, {playername}. I had hoped for more from you.^^
-; qstr_Nay|Nay
-; qstr_You_hardly_swung_you|You hardly swung your blade, {playername}. Useless. I should have brought someone else.^^
-; qstr_What_s_more|What's more
-; qstr_Yet|Yet
-; qstr_You_fought_well_toda|You fought well today! I am glad that I had you at my side.^^
-; qstr_You_fought_well_{pla|You fought well, {playername}. Don't let it go to your head.^^
-; qstr_Well_fought_{playern|Well fought, {playername}.^^
-; qstr_You_weren_t_as_usele|You weren't as useless as I had feared.^^
-; qstr_{s11}_I_had_to_drag_|{s11}, I had to drag you out of there like a sack of grain. Be more careful next time, or stay behind and rot.
-; qstr_{s11}_I_had_to_save_|{s11}, I had to save your life there. Watch your back next time.
-; qstr_{s11}_that_beast_nea|{s11}, that beast nearly killed me, and you were nowhere! Where were you, hiding in the trees?
-; qstr_{s11}_I_nearly_died_|{s11}, I nearly died there! Where were you when the beast came for me?
-; qstr_Host_of_the_West|Host of the West
-; qstr_All_faithful_command|All faithful commanders of the west are summoned to Morannon, to challenge the might of the Dark Lord.
-; qstr_^^^The_Return_of_the|^^^The Return of the King^^Gondor has a King again! Aragorn Elessar, the Heir of Elendil, has taken up the Winged Crown!
-; qstr_{s8}_gained_faction_|{s8} gained faction strength.
-; qstr_^^^The_Return_of_the_|^^^The Return of the King^^One who calls himself Elessar has claimed the crown of Gondor. Let him have it, for now! It needs more to make a king than a piece of Elvish glass, or a rabble such as his following.
-; qstr_King_Aragorn_Elessar|King Aragorn Elessar
-; qstr_King|King
-; qstr_Before_long_all_thei|Before long, all their hopes will be crushed und their pride humbled!
-; qstr_Let_the_old_king_rou|Let the old king rouse his horsemen; they shall find their end on the field.
-; qstr_The_Lord_of_the_Mark|The Lord of the Mark will ride! Forth Eorlingas!
+qstr_Heavily_wounded_the_|Gravemente ferita, la bestia ha tentato la fuga. È stata braccata e abbattuta {reg11?dagli uomini di {s12}:dai tuoi uomini}.
+qstr_The_beast_has_escaped|La bestia è fuggita. {reg11?La caccia è terminata.:Devi riprenderne le tracce.}
+qstr_You_barely_lifted_yo|In quella caccia hai alzato la lama a stento, {playername}. Da te avevo atteso ben altro.^^
+qstr_Nay|Nient'affatto.
+qstr_You_hardly_swung_you|Hai brandito la lama quasi per nulla, {playername}. Hai mostrato ben poco il tuo valore. Avrei dovuto condurre altri con me.^^
+qstr_What_s_more|E non è tutto,
+qstr_Yet|Nondimeno,
+qstr_You_fought_well_toda|Oggi hai combattuto con onore ! Celebro con gioia il fatto che fossimo insieme.^^
+qstr_You_fought_well_{pla|Hai combattuto con valore, {playername}. Fa che ciò non gonfi il tuo orgoglio.^^
+qstr_Well_fought_{playern|Hai combattuto con valore, {playername}.^^
+qstr_You_weren_t_as_usele|Il tuo apporto non è stato vano quanto avevo temuto.^^
+qstr_{s11}_I_had_to_drag_|{s11}, ti ho dovuto trascinare via di peso come un sacco di grano. La prossima volta fa' più attenzione, o resta indietro a marcire.
+qstr_{s11}_I_had_to_save_|{s11}, ti ho salvato la pelle laggiù. La prossima volta guardati le spalle.
+qstr_{s11}_that_beast_nea|{s11}, quella belva mi ha quasi ucciso, e di te non c'era traccia ! Dov'eri, a nasconderti tra gli alberi ?
+qstr_{s11}_I_nearly_died_|{s11}, ho quasi perso la vita laggiù ! Dov'eri quando quella belva si è avventata su di me ?
+qstr_Host_of_the_West|Armata dell'Ovest
+qstr_All_faithful_command|Tutti i leali comandanti dell'Ovest sono chiamati al Morannon, per affrontare la potenza dell'Oscuro Signore.
+qstr_^^^The_Return_of_the|^^^Il Ritorno del Re^^Gondor ha di nuovo un Re ! Aragorn Elessar, l'Erede di Elendil, ha cinto la Corona Alata !
+qstr_{s8}_gained_faction_|{s8} ha guadagnato forza per la fazione.
+qstr_^^^The_Return_of_the_|^^^Il Ritorno del Re^^Chi si fa chiamare Elessar ha rivendicato la corona di Gondor. Gliela lasci pure, per ora ! Per fare un re serve ben altro che un pezzo di vetro elfico, o una marmaglia come il suo seguito.
+qstr_King_Aragorn_Elessar|Re Aragorn Elessar
+qstr_King|Re
+qstr_Before_long_all_thei|Ben presto tutte le loro speranze saranno stroncate e il loro orgoglio umiliato !
+qstr_Let_the_old_king_rou|Che il vecchio re sproni pure i suoi cavalieri; troveranno la morte sul campo di battaglia.
+qstr_The_Lord_of_the_Mark|Il Signore del Mark scenderà in campo ! Avanti, Eorlingas !
 qstr_Breaking_camp...|Smantellamento del campo...
 qstr_Party_morale_is_low.|Il morale della compagnia è basso. Alcuni disertano.
 qstr_Desertion|Diserzione
 qstr_{s1}_has_deserted_fr|{s1} - diserzione dalla tua compagnia
 qstr_You_don_t_have_enoug|Non disponi di truppe sufficienti per fare la guardia a tutti i tuoi prigionieri. La loro possibilità di fuga è aumentata.
 qstr_{s1}_has_escaped_fro|Diserzioni dalla compagnia: {s1}
-; qstr_You_have_left_{s8}.|You have left {s8}.
-; qstr_You_are_entering_{s8|You are entering {s8} ({s9}).
-; qstr_You_are_entering_{s8}|You are entering {s8}.
+qstr_You_have_left_{s8}.|Hai lasciato {s8}.
+qstr_You_are_entering_{s8|Stai entrando in {s8} ({s9}).
+qstr_You_are_entering_{s8}|Stai entrando in  {s8}.
 qstr_The_war_expands_comm|La guerra si espande, i comandanti sono sempre più audaci ! (Ridotti i requisiti di assedio)
 qstr_Your_party_is_spotte|La tua compagnia è stata avvistata da {s1}.
-; qstr_{s9}_used_up.|{s9} used up.
+qstr_{s9}_used_up.|{s9} consumato.
 qstr_The_effects_of_the_{|Gli effetti del {s9} si sono dissipati.
 qstr_Party_has_nothing_to|Le scorte di cibo sono terminate !
 qstr_You_pay_for_accommod|Paghi per la sistemazione.
@@ -1435,7 +1435,7 @@ qstr_Ask_him_if_he_has_an|Chiedigli se ha un po' di erba-pipa da parte !
 qstr_Tell_him_I_ll_be_the|Digli che sarò quello più alto la prossima volta che ci vedremo !
 qstr_Ask_if_he_s_seen_Gan|Chiedigli se ha visto Gandalf !
 qstr_You_gained_250_exper|Hai guadagnato 250 punti d'esperienza.
-; qstr_stranger|stranger
+qstr_stranger|Straniero
 qstr_Hrooom..._Hmmm...Who|Hrooom... Hmmm... Chi sei tu ?
 qstr_Hrooom..._Hmmm...Oh_|Hrooom... Hmmm...Oh, sei ancora tu, {playername}.
 qstr_Treebeard_wants_you_|Barbalbero vuole che trovi e sconfiggi gli orchi che stanno disturbando Fangorn.
@@ -1452,7 +1452,7 @@ qstr_Good_day_to_you.|Buona giornata a te.
 qstr_Ah_it_s_you_again._G|Ah, sei tu di nuovo. Arrivederci.
 qstr_My_apologies_if_I_wa|Mi scuso per i modi rudi che ho usato in precedenza. Dimmi, qual'era la tua storia?
 qstr_I_was_reconsidering_|Stavo ripensando alla nostra ultima conversazione. Qual'era la tua storia.. Puoi ricordarmela ?
-; qstr_Bears_do_not_stay_in|Bears do not stay in one place. Maybe this is my last chance.
+qstr_Bears_do_not_stay_in|Gli orsi non restano fermi in un posto. Forse questa è la mia ultima occasione.
 
 qstr_Zigrphel_gained_{reg|Zigûrphel  ha guadagnato {reg78} punti d'esperienza.
 qstr_Thank_you_commander.|Grazie, comandante.^
@@ -1494,20 +1494,20 @@ qstr_{s4}_^Oh_and_take_bac|{s4} ^Oh, e riprenditi quei tuoi soldati, non sono de
 qstr_You_have_reinforced_|Hai fornito rinforzi a {s8} con {reg55} soldati.
 qstr_It_is_my_duty_to_pro|È mio dovere proteggere la nostra gente.
 qstr_It_is_my_duty_to_prot|Il mio dovere è proteggere i nostri alleati.
-; qstr_chieftain|chieftain
+qstr_chieftain|Capo
 qstr_captain|capitano
 qstr_I_am_{s4}_{s15}_of_{|Io sono {s4}, {s15} di {s6}
-; qstr_I_am_{s4}_a_{s16}_of|I am {s4}, a {s16} of {s6}
-; qstr_{s9}{reg5?._I_hold_c|{s9}{reg5?. I hold command over {s8}.:.
+qstr_I_am_{s4}_a_{s16}_of|Sono {s4}, {s16} di {s6}
+qstr_{s9}{reg5?._I_hold_c|{s9}{reg5?. Detengo il comando su {s8}.:}
 qstr__{s3}_gained_{reg78}| {s3} ha guadagnato {reg78} punti d'esperienza.
-; qstr_Now_the_beast_is_but|Now, the beast is butchered. That is what we came for.
-; qstr_Now_the_beast_is_sla|Now, the beast is slain. We have succeeded.
-; qstr_Now_the_beast_fled_w|Now, the beast fled wounded, but my warriors ran it down. Either way, it is dead.
-; qstr_Now_the_wounded_beas|Now, the wounded beast tried to flee, but my men hunted it down. Either way, it is dead.
-; qstr_It_was_all_useless_t|It was all useless, the beast beat us and ran. We failed.
-; qstr_Unfortunately_the_be|Unfortunately, the beast beat us and escaped. Our hunt has failed.
-; qstr_It_was_all_useless_th|It was all useless, the beast got away. The hunt is over.
-; qstr_Unfortunately_the_bea|Unfortunately, the beast slipped away. Our hunt is over.
+qstr_Now_the_beast_is_but|La bestia è macellata. Era questo che cercavamo.
+qstr_Now_the_beast_is_sla|Ora la bestia è abbattuta. L'impresa è compiuta.
+qstr_Now_the_beast_fled_w|Ora, la bestia è fuggita ferita, ma i miei guerrieri l'hanno raggiunta e abbattuta. In ogni caso, è morta.
+qstr_Now_the_wounded_beas|La bestia ferita ha tentato la fuga, ma i miei uomini l'hanno braccata. Comunque sia, è morta.
+qstr_It_was_all_useless_t|È stato tutto vano, la bestia ci ha sopraffatti ed è fuggita. Abbiamo fallito.
+qstr_Unfortunately_the_be|Purtroppo la bestia ci ha sopraffatti ed è scampata. La nostra caccia è fallita.
+qstr_It_was_all_useless_th|È stato tutto vano, la bestia si è dileguata. La caccia è terminata.
+qstr_Unfortunately_the_bea|Purtroppo la bestia è sgusciata via. La nostra caccia è terminata.
 qstr_{playername}_our_sco|{playername},  i nostri esploratori ci hanno riferito del tuo successo. Che tu possa vivere oltre questo giorno in anni benedetti ! Con gli eserciti di {s7} respinti grazie alla tua vittoria, la grande avanzata nemica è stata rallentata. Possiamo sperare che adesso si scatenino contese fra le loro file e fra i loro capitani. E, inoltre, possiamo augurarci che ora abbiano una sana paura di te ! Hai guadagnato un po' di riposo per la nostra stanchezza, quanto meno.
 qstr_Well_{playername}_yo|Bene, {playername}, hai fatto ritorno, e con buone notizie per noi, a quanto sembra. Vedo adesso che non sei una persona fatta d'aria e di fumo - ah, se solo avessi visto {s7} cadere di fronte a te con i miei stessi occhi ! I nostri nemici adesso sono affranti e disperati, senza dubbio. Hanno perso la testa, te lo garantisco. Taglia la testa del serpente, come dicono, e il resto cadrà. Bene, ora devo condurre il mio esercito alla vittoria finale. Il tuo contributo sarà riferito, {playername}, ai tuoi superiori. Non temere in merito a questo. 
 qstr_Alas_that_I_could_no|Purtroppo non ho potuto portare un colpo finale a {s7} di {s8}, ma se ci dovessimo incontrare ancora, che siano avvertiti.
@@ -1690,9 +1690,9 @@ qstr_{s9}_asked_you_to_de|{s9} ti ha chiesto di distruggere un accampamento di e
 qstr_Your_party_must_be_at|La tua compagnia deve avere una forza di almeno 10 elementi per iniziare questa missione
 qstr_{s9}_asked_you_to_def|{s9} ti ha chiesto di difendere un villaggio sotto attacco nei pressi di {s1}.
 qstr_{s9}_asked_you_to_ra|{s9} ti ha chiesto di assalire un villaggio nei pressi di {s1}.
-; qstr_Thank_you_for_offeri|Thank you for offering to help, {playername}.^^I have received reports of a {s6} stalking the surroundings. My men are worried. I will find and slay that beast. Will you join me on the hunt?
-; qstr_Care_to_join_me_on_a|Care to join me on a hunt, {playername}.^^I have received reports of a {s6} stalking the surroundings. My men are worried. I will find and slay that beast. Will you join me on the hunt?
-; qstr_{s9}_asked_you_to_jo|{s9} asked you to join the hunt for a {s6}.
+qstr_Thank_you_for_offeri|Grazie per aver offerto il tuo aiuto, {playername} .^^Mi è stato riferito che un {s6} insidia i dintorni. I miei uomini temono per la propria sorte. Darò la caccia a quella bestia e la abbatterò. Verrai con me ?
+qstr_Care_to_join_me_on_a|Ti va di unirti a me per una caccia, {playername} ?^^Ho ricevuto segnalazioni di un {s6} che si aggira nei dintorni. I miei uomini sono preoccupati. Troverò e abbatterò quella bestia. Sarai al mio fianco ?
+qstr_{s9}_asked_you_to_jo|{s9} ti ha chiesto di partecipare alla caccia a un {s6}.
 qstr_These_soldiers_may_w|Questi soldati potrebbero di sicuro dare la svolta ai miei piani, {playername}. Sono certo che li hai addestrati bene. I miei ringraziamenti e complimenti vanno a te.
 qstr_I_wish_you_had_train|Avrei preferito che tu li avessi addestrati tutti, {playername}. Ma in questi tempi malvagi, prenderò con gratitudine tutto quello che potrai offrire.
 qstr_Good_work_in_shaping|Ottimo lavoro nell' addestramento di quelle reclute, {playername}, il tuo aiuto è stato prezioso. Ho fiducia che dureranno piu' dell' ultima volta, ma torna a trovarmi se ciò non avvenisse.
@@ -1853,27 +1853,27 @@ qstr_It_was_indeed_a_fell|Era davvero una creatura orrenda. Sono felice che non 
 qstr_That_beast_was_dange|Quella bestia era piuttosto pericolosa, ma con me ha trovato pane per i suoi denti.
 qstr_town|città
 qstr_village|villaggio 
-; qstr_The_{s9}_of_{s13}_ha|The {s9} of {s13} has asked you to deal with {s6} in the surrounding countryside.
+qstr_The_{s9}_of_{s13}_ha|Il {s9} di {s13} ti ha chiesto di occuparti di {s6} nelle campagne circostanti.
 qstr_{s9}_of_{s3}_asked_y|{s9} di {s3} ti ha chiesto di portare {reg5} unità di {s6} a {s10} a {s4} in {reg6} giorni.
 qstr_The_{s9}_of_{s4}_ask|Il {s9} di {s4} ti ha chiesto di dare rinforzi a {s3} con almeno {reg5} soldati entro {reg6} giorni. Vai a parlare con il comandante della caserma di {s3}. La qualità e il tipo di truppa che fornirai non ha importanza.
 qstr_You_have_reinforced_{|Hai fornito rinforzi a {s3} con 0 soldati.
-qstr_Thank_you_for_offerin|Grazie per aver offerto il tuo aiuto, {playername}.^^Le carovane che escono ed entrano nella città sono state attaccate numerose volte da {s6}. Si stanno facendo più audaci ad ogni assalto, e si avvicinano sempre più alla città.
+qstr_Thank_you_for_offerin|Grazie per aver offerto il tuo aiuto, {playername}.^^Le carovane che escono ed entrano in città sono state attaccate numerose volte da {s6}. Si stanno facendo più audaci ad ogni assalto, e si avvicinano sempre più al centro abitato.
 qstr_Good_of_you_to_ask_{|È un bene che tu l'abbia chiesto, {playername}.^^Ci sono {s6} che si spostano nella zona, pensando di essere al comando. Nessuno sta facendo niente per cui si stanno facendo audaci e prendono ciò che ci appartiene.
 qstr_The_people_have_aske|La popolazione ha chiesto aiuto perché siano uccisi almeno {reg22} {s6}, nella speranza che questo li tenga lontani per un po'.^^Saresti in grado di farlo?
 qstr_I_want_you_to_slay_a|Voglio che tu abbatta almeno {reg22} {s6}, per mostrare a quelle pappemolli quanto sono irrilevanti.^^Che ne dici?
 qstr_We_will_get_rid_of_t|Ci libereremo di questi parassiti.
 qstr_{s9}_wants_you_to_sl|{s9} desidera che tu uccida {reg22} {s6} nelle tue battaglie.
-; qstr_Thank_you_for_offering|Thank you for offering to help, {playername}.^^A {s6} has been ranging the lands about {s7}, bringing fear wherever it goes. Few now dare to leave the safety of our walls.
+qstr_Thank_you_for_offering|Grazie per aver offerto aiuto, {playername}. ^^Mi è stato riferito che un {s6} batte le terre attorno a {s7}, seminando il terrore ovunque vada. Pochi ormai osano varcare la sicurezza delle nostre mura.
 qstr_You_have_come_at_a_g|Arrivi al momento giusto, {playername}.^^Una {s6} si aggira per le terre intorno a {s7}. Ha ucciso i nostri cacciatori, disperso i nostri servitori e si è fatta audace grazie alla sua libertà nel muoversi. Una creatura simile non può essere lasciata vagare indisturbata.
-; qstr_Hunt_down_the_{s6}_a|Hunt down the {s6} and slay it. Be warned: it has thus far escaped every hunter sent against it. A keen tracker and a handful of companions will serve you better than a great company. And when at last you draw near, take only a few men with you or it will surely try to flee.
-; qstr_Track_down_the_{s6}_|Track down the {s6} and kill it. It is a cunning beast and has slipped every snare laid for it thus far. Take a skilled tracker and a few reliable warriors. A large host will only drive it away before the trap can be sprung.
+qstr_Hunt_down_the_{s6}_a|Bracca {s6} e poni fine alla minaccia. Tieni presente che finora ha saputo sfuggire a ogni cacciatore. n abile battitore e pochi compagni ti gioveranno più di un'ampia compagnia. E quando alla fine ti avvicinerai, porta con te solo pochi uomini, altrimenti tenterà senz'altro la fuga.
+qstr_Track_down_the_{s6}_|Segui le tracce di {s6} e metti fine alla sua corsa. È una belva scaltra e finora ha saputo eludere ogni insidia tesa sul suo cammino. Porta con te un abile segugio e pochi guerrieri affidabili. Una grande schiera finirà solo per metterla in fuga prima che scatti la trappola.
 qstr_Rest_assured_we_will|Non c'è nulla di cui preoccuparsi, metteremo fine alla vita di quella creatura.
 qstr_It_will_not_escape_m|Non mi sfuggirà. Ben presto, la sua carcassa giacerà ai miei piedi.
 qstr_{s9}_asked_you_to_hunt|{s9} ti ha chiesto di dare la caccia a una {s6} nei pressi di {s7}. ^^Le cose saranno più semplici se porterai con te un abile segugio e un piccolo gruppo di uomini. Quando ti avvicinerai, sarà necessario avere con te solo pochi uomini, o per certo la bestia fuggirà.
 qstr_The_{s9}_of_{s3}_ask|Il {s9} di {s3} ti ha chiesto di portargli {reg5} unità di cibo in {reg6} giorni.
 qstr_The_{s9}_of_{s3}_aske|Il {s9} di {s3} ti ha chiesto di portargli {reg5} unità di {s6} in {reg0} giorni.
 qstr_Escort_the_supply_tr|Scorta la carovana di provviste fino a {s8}.
-; qstr_The_{s9}_of_{s4}_aske|The {s9} of {s4} asked you to hunt down the troublesome bandits in the vicinity of the town.
+qstr_The_{s9}_of_{s4}_aske|Il {s9} di {s4} ti ha chiesto di dare la caccia ai Banditi Selvaggi nei pressi della città.
 qstr_The_{s9}_of_{s14}_ha|Il {s9} di {s14} ti ha chiesto di eliminare un gruppo di banditi che creano problemi a {s14}. Loro escono solo di notte, e attaccano persone sole per le strade.
 qstr_refugees|profughi
 qstr_slaves|schiavi

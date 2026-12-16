@@ -57,9 +57,9 @@ qst_escort_merchant_caravan|Scorta il convoglio dei rifornimenti fino a {s8}
 qst_escort_merchant_caravan_text|Scorta la carovana dei rifornimenti a {s8} e parla con loro quando sei nei pressi della destinazione.
 qst_deliver_wine|Consegna {reg5} unità di {s6} a {s4}
 qst_deliver_wine_text|Il {s9} di {s3} ti ha chiesto di consegnare {reg5} unità di {s6} a {s4} in 7 giorni.
-; qst_troublesome_bandits|Hunt Down Troublesome Bandits
-; qst_troublesome_bandits_text|The {s9} of {s4} asked you to hunt down the troublesome bandits in the vicinity of the town.
-; qst_deal_with_looters|Deal with {s6}
+qst_troublesome_bandits|Caccia ai Banditi Selvaggi
+qst_troublesome_bandits_text|Il {s9} di {s4} ti ha chiesto di dare la caccia ai Banditi Selvaggi nei pressi della città.
+qst_deal_with_looters|Occupati di {s6}
 qst_deal_with_looters_text|Il Saggio di {s4} ti ha chiesto di trattare con le numerose tribù orchesche intorno a {s4}.
 qst_deal_with_night_bandits|Tratta con i Banditi Notturni
 qst_deal_with_night_bandits_text|Il Saggio di {s14} ti ha chiesto di trattare con i banditi notturni a {s14}.
@@ -78,9 +78,9 @@ qst_deliver_gift_text|Ti hanno chiesto di consegnare {s4} di {s1} a {s3} da {s2}
 qst_ring_hunters|Cacciatori dell'Anello
 qst_ring_hunters2|Cacciatori di Anelli - Completata
 qst_deliver_message_hobbit|Riguardo agli Hobbit
-; qst_hunt_beast_coop|Hunt a {s6} with {s9}
-; qst_hunt_beast_mayor|Hunt down a beast
+qst_hunt_beast_coop|Dai la caccia a {s6} con {s9}
+qst_hunt_beast_mayor|Dai la caccia a una bestia
 qst_oath_personal|Giuramento di vendetta
-; qst_morannon_quest|The Black Gate Opens
-; qst_morannon_quest_text|All faithful commanders of the west are summoned to the Black Gate, to challenge the Dark Lord.
+qst_morannon_quest|Il Nero Cancello si apre
+qst_morannon_quest_text|Tutti i fedeli comandanti dell'Ovest sono convocati al Nero Cancello, per sfidare l'Oscuro Signore.
 qst_quests_end_text|.

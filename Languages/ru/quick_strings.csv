@@ -1873,7 +1873,7 @@ qstr_{s9}_asked_you_to_hunt|{s9} попросил вас выследить {s6}
 qstr_The_{s9}_of_{s3}_ask|{s9} поселения {s3} попросил вас привезти ему {reg5} порций провизии в течение {reg6} дней.
 qstr_The_{s9}_of_{s3}_aske|{s9} поселения {s3} попросил вас привезти ему {s6}, {reg5} мешков, в течение {reg0} дней.
 qstr_Escort_the_supply_tr|Сопроводите обоз в {s8}.
-; qstr_The_{s9}_of_{s4}_aske|The {s9} of {s4} asked you to hunt down the troublesome bandits in the vicinity of the town.
+qstr_The_{s9}_of_{s4}_aske|{s9} из {s4} попросил вас выследить и устранить бандитов, доставляющих неприятности в окрестностях города.
 qstr_The_{s9}_of_{s14}_ha|{s9} поселения {s14} попросил вас покончить с шайкой бандитов, досаждающих {s14}, которые разгуливают ночью по улицам и нападают на прохожих.
 qstr_refugees|беженцев
 qstr_slaves|рабов

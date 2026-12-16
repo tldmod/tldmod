@@ -1,7 +1,7 @@
 dlga_start:mutiny_pretalk_1|Hej {playername}. Něco ti řekneme.. ^Chlapi si stěžují! Chtějí víc zábavy, méně pochodování.
-; dlga_mutiny_pretalk_1:mutiny_pretalk_2|Fall back in line, maggot! We are at war and I'm your commander. [Charisma]
-; dlga_mutiny_pretalk_1:close_window|Want some fun eh? You maggot! I will slay you here and now, that will keep the lads entertained!
-; dlga_mutiny_pretalk_1:close_window.1|I will not tolerate such treacherous talk! Guards, kill him and his cronies!
+dlga_mutiny_pretalk_1:mutiny_pretalk_2|Zpátky do řady, červe! Jsme ve válce a jsem tvůj velitel. [Charisma]
+dlga_mutiny_pretalk_1:close_window|Chceš zažít nějakou srandu co? Ty červe! Zabiju tě teď a tady, to tady chlapy na nějakou chvilku zabaví!
+dlga_mutiny_pretalk_1:close_window.1|Nebudu tolerovat takové zrádné řeči! Stráže! Zabijte ho i tu jeho bandu!
 dlga_mutiny_pretalk_2:close_window|Na váš rozkaz, veliteli. Jak si přejete...
 dlga_start:mutiny_talk_1|Zdravím veliteli. Chci vám něco říct... Chlapi nejsou moc nadšení, vlastně vůbec. ^Malo lidského masa, málo zábavy. ^Chlapi říkají, že nejste dost dobrý, veliteli!
 dlga_mutiny_talk_1:mutiny_talk_2|Cože?! Vzpoura ve válce? ^To se trestá smrtí, červe!
@@ -41,26 +41,26 @@ dlga_hobbit_pippin_talk_met:hobbit_deliver_message|Zdravím pane Pipine. Mám zd
 dlga_hobbit_deliver_message:close_window|Děkuji ti, {playername}. Udělal si dobře, že jsi mi to přinesl.
 dlga_hobbit_merry_talk_met:close_window|Zdravím, pane Smíšku.
 dlga_hobbit_pippin_talk_met:close_window|Zdravím, pane Pippine.
-; dlga_start:morannon_quest_aragorn|Well met again, {playername}. I am glad that you have come, for we come now to the very brink, where hope and despair are akin, and it is good to have true friends beside us.
-; dlga_start:morannon_quest_aragorn.1|You are welcome, {playername}. I am Aragorn, son of Arathorn, Chieftain of the Dúnedain of the North, and I am glad that you have come.
+dlga_start:morannon_quest_aragorn|Buď zdráv {playername}. Jsem rád, že jsi přišel, neboť nyní přicházíme až na samotný okraj, kde jsou si naděje a zoufalství blízké a je dobré mít po boku opravdové přátele.
+dlga_start:morannon_quest_aragorn.1|Jsi vítán {playername}. Jsem Aragorn, syn Arathornův, náčelník lidu Dúnedainu ze Severu a jsem rád, že jsi přišel.
 ; dlga_morannon_quest_aragorn:morannon_quest_start_battle|The Captains of the West now gather before the Black Gate. Our hope is small, but while Men remain true to one another, hope is not wholly lost. Come, let us show the Enemy that the Men of the West have not forgotten courage.
-; dlga_start:morannon_quest_lego_1|Another Elf to join our host? Well, I shall not complain, so long as you can wield a sword or draw a bow. We have need of every stout heart here; although I see little chance of our accomplishing much against those walls.
-; dlga_start:morannon_quest_gimli_1|Well met! My friend Gimli will be glad to see another of his own folk here. And if you wield your axe as well as he does, I shall have no complaint!
-; dlga_morannon_quest_gimli_1:morannon_quest_lego_1|Welcome, kinsman! We have need of every stout heart here; although I see little chance of our accomplishing much against those walls.
-; dlga_morannon_quest_lego_1:morannon_quest_gimli_2|Up with your beard, my friend! We have travelled dark paths and fought great battles, lead by the will and by our love of Aragorn. Oft hope is born, when all is forlorn. Now, the captains prepare to ride to the Gate, and we are to speak for the folk of the Wood and the Mountain. Let us see if we can lure out whatever is hiding behind those doors.
-; dlga_morannon_quest_gimli_2:morannon_quest_start_battle|Very well, I shall come. Whatever is still to do, I hope to have a part in it, for the honour of the folk of the Lonely Mountain. {playername}, wait here for our return. Before long, you may have your own part to play, and I would be glad to have you by my side.
-; dlga_morannon_quest_start_battle:close_window|Now, prepare yourself! The Black Gate will soon open!
-; dlga_start:close_window.1|Rejoice, {playername}, the Ring-bearer has fulfilled his Quest. The realm of Sauron is ended, and the road is open for Aragorn to claim the kingship that is his by right. You may stand by him, but I have one last errand, and I have need of speed greater than any wind. We will meet again.
-; dlga_start:close_window.2|The battle is won, and I thank you, {playername}, for standing with me in this hour of doom. We have faced the darkness together, and I expect that our paths shall cross again. Now I must return to Minas Tirith, for the time has come for me to claim the inheritance that is mine.
-; dlga_start:hd_defense_01|Hail {s24}! You come in good time, for the enemy is hard upon your heels. These walls are strong, and shall not fall while men have strength to defend them. Yet I will not deny that every sword-arm is welcome!
+dlga_start:morannon_quest_lego_1|Další Elf do našeho vojska? No dobrá, nebudu si stěžovat, dokud dokážeš udržet v ruce meč nebo natáhnout tětivu luku. Potřebujeme tady každé statečné srdce. Avšak vidím jen pramalou šanci úspěchu proti těmto zdem.
+dlga_start:morannon_quest_gimli_1|Buď zráv! Můj přítel Gimli bude jen rád, když tu uvídí někoho z jeho lidu. A pokud umíš se sekerou tak dobře jako on, tak nebudu mít žádné námitky!
+dlga_morannon_quest_gimli_1:morannon_quest_lego_1|Vítej, příbuzný. Potřebujeme tady každé statečné srdce. Avšak vidím jen pramalou šanci úspěchu proti těmto zdem.
+dlga_morannon_quest_lego_1:morannon_quest_gimli_2|Hlavu vzhůru, příteli! Procestovali jsme nejtemnější cesty a bojovali ve velkých bitvách, vedeni vůlí a naší láskou k Aragornovi. Naděje se rodí vždy, až když je vše ztraceno. Velitelé se nyní chystají vyrazit k bráně a my máme promluvit jménem lidu z Lesa a z Hor. Uvidíme, zda se nám podaří vylákat ven to, co je za těmi dveřmi skryto.
+dlga_morannon_quest_gimli_2:morannon_quest_start_battle|Dobrá tedy, já přijdu. Ať už je potřeba udělat cokoliv, budu doufat, že toho budu součástí, za čest lidu Osamělé hory. {playername}, vyčkej na náš návrat. Brzy možná budeš mít svou vlastní roli a bylo by mi milé mít tě po svém boku.
+dlga_morannon_quest_start_battle:close_window|Připravte se! Černá brána se brzy otevře!
+dlga_start:close_window.1|Můžeš se radovat {playername}, nositel prstenu splnil jeho úkol. Sauronova hrůzovláda skončila a cesta pro Aragorna je volná aby si nárokoval svoji korunu, která mu právem náleží. Můžeš stát po jeho boku, avšak já mám ještě jeden poslední úkol a potřebuji být rychlejší než jakýkoli vítr. Ještě se setkáme.
+dlga_start:close_window.2|Bitva je vyhraná a já ti děkuji, {playername}, za to, že jsi mi stál po boku v tuhle temnou hodinu. Stáli jsme proti temnotě společně a očekávám, že se naše cesty znovu zkříží. Nyní se musím vrátit do Minas Tirith, protože přišel můj čas na uplacení nároku na dědictví, které mi náleží.
+dlga_start:hd_defense_01|Buď zdráv {s24}! Přišel jsi právě včas, neboť nepřítel je ti v patách. Tyhle zdi jsou silné a nepadnou, dokud muži mají dostatek sil je ubránit. A přesto nepopřu, že každá ruka schopná držet meč je vítána!
 dlga_start:hd_defense_01.1|Je dobře že tu jsi, {playername}. Jmenuji se Aragorn, syn Arathornův, jsem Isildurův dědic - tohle je Andruil, Plamen západu, jenž nosím v bitvě. Čepel jenž byla zlomena se znovu leskne! Nebude to dlouho trvat než Sarumanovy síly dorazí k těmto zdem. Žádám tě o to aby jsi mi pomohl a chránil lid Rohanu, pro čest Lorda Marek. Nechť je toto hodina kdy spolu tasíme meče!
 dlga_start:hd_defense_01.2|Mae lovannen! Věci zde nevypadají nejlépe, {playername}, ale vypadají lépe když jsi tu s námi! Gellon len covad. Jsem Legolas z Temného Hvozdu, a i když se mi toto místo moc nelíbí, Sarumanovy Hordy se mi líbí ještě méně. Co bych dal za to aby tu byla stovka mých lidí! Je nás moc málo, až moc málo. Budeme potřebovat tvou pomoc, Veliteli, i když jsme pár listů v lese. Pojď, ukážu ti kde budou naše luky nejužitečnější.
 dlga_start:hd_defense_01.3|Rád tě vidím, příbuzný! Jsem Gimli, syn Gloinův. Proti nám teď táhne velké vojsko, ale má sekera je v mé ruce neklidná a vím, že ty cítíš totéž! Dejte nám řadu skřetích šíjí k sekání a prostor k máchání a společně je naučíme, co je to strach. Pevné nohy a tvrdé sekery, to je to, co nás provede nocí! Ai oi! Je jich dost pro nás oba. Baruk Khazaˆd! Khazaˆd ai-meˆnu!
 dlga_hd_defense_01:close_window|Teď nás nech chvilku odpočívat. Nepřítel tu bude za stmívání.
 dlga_start:aragorn_thanks_hd|{playername}, Jsem rád, že ještě žiješ. Muži jsou unaveni bojem, ale díky tobě vidí úsvit nového dne. Horští bandité se vzdali a bude jim dána práce, aby napravili zlo, k němuž se připojili, a poté se, jak doufám, vrátí do svých zemí. Saruman je snadno oklamal, neboť jim mnoho vzal a mnoho jim ještě musí vrátit; uvidíme, co se pro ně dá udělat později.
 dlga_aragorn_thanks_hd:player_thanks_hd|Doufám že se naše cesty znovu skříží, {playername}. Pro teď se s tebou loučím, jelikož musím jet za něčím urgentním. S prvním světlem ráno, musíme jít, já a moji přátele, a vyjít temnou cestou z této rokle. {playername}, časy jsou zlé, ale tvá chrabrost těší srdce celého svobodného lidu, všude, od severu po jih. Bojuj chrabře, a potkáme se znovu za stíny!
-; dlga_start:player_thanks_hd|{playername}, I am glad to see you live still. The men are weary with battle, but thanks to you they see the dawn of a new day.
-; dlga_player_thanks_hd:close_window|It was an honor to fight by sour side, lord.
+dlga_start:player_thanks_hd|{playername}, rád tě vidím stále naživu. Muži jsou znaveni bitvou, ale díky tobě uvidí úsvit nového dne.
+dlga_player_thanks_hd:close_window|Bylo mi ctí bojovat po tvém boku, můj pane.
 dlga_start:close_window.3|Za chvíli se znovu vydám na cestu, {playername}, na těžkou cestu, kterou mnozí neprošli po nespočet let. Doufám, že tvá cesta je snazší než ta moje, příteli. Mezitím se možná budeš chtít vydat do hlubokých jeskyní Helmova žlebu, o nichž můj společník trpaslík Gimli mnoho vyprávěl.
 dlga_start:close_window.4|Byl jsi už v těch jeskyních vzadu? Třpytivé jeskyně Aglarondu, {playername}! Je to radostné že tě sem šance dovedla!
 dlga_start:close_window.5|Slíbil jsem synovi svého přítele Gimliho Gloina, že až válka skončí, vrátím se sem s ním a sám uvidím Třpytivé jeskyně Aglarondu. Pokud máš čas, {playername}, mohl bys to udělat, než se opět vydáš na cestu. Krátký odpočinek od všech těch bojů!
@@ -136,10 +136,10 @@ dlga_member_separate:member_separate_confirm|Skutečně? No já tu nebudu jen ta
 dlga_member_separate_confirm:member_separate_yes|Je to pravda. Musíme se rozdělit.
 dlga_member_separate_confirm:do_member_trade|Ne, radši bych tě měl na své straně.
 dlga_member_separate_yes:close_window|Nuže. Odcházím tedy. Vyhledej mně, až mě budeš potřebovat.
-; dlga_member_talk:member_promote_lord|You should return to {s14} and gather warriors to lead against the enemy.
-; dlga_member_promote_lord:member_talk|Hrmph! Why should I care about {s14}? I'd rather stay here with you.
-; dlga_member_promote_lord:member_talk.1|Return to what? {s14} is gone. Perhaps if I had been able to return sooner it might have made some difference, but now the best place for me to seek vengeance is at your side.
-; dlga_member_promote_lord:member_talk.2|There are few who would follow me, I'm afraid. Perhaps I could learn a thing or two about leadership from you? Then we can discuss this again.
+dlga_member_talk:member_promote_lord|Měl by si se vrátit do {s14} a nabrat vojsko proti nepříteli.
+dlga_member_promote_lord:member_talk|Hmmpf! Proč bych se měl starat o {s14}? Raději bych tu zůstal s tebou.
+dlga_member_promote_lord:member_talk.1|Vrátit se kam? {s14} je pryč. Vše by mohlo dopadnout jinak, kdybych byl shopen vrátit se dřív. Ale nyní je to nejlepší místo, kde se mohu pomstít, po tvém boku.
+dlga_member_promote_lord:member_talk.2|Obávám se, že je tu málokdo, kdo by mě následoval. Možná bych se od tebe mohl přiučit o velení? Pak to můžeme probrat znovu.
 ; dlga_member_promote_lord:member_talk.3|{s14} remains strong in the face of our enemies and has no need of additional commanders. If a commander of {s14} should fall in battle let us speak of this again, but for now I think it is better if I stay with you.
 ; dlga_member_promote_lord:member_promote_lord_2|Perhaps you're right. {s14} has need of more capable commanders. {s15} Are you sure you're ready for me to leave your side?
 ; dlga_member_promote_lord_2:member_promote_lord_leaving|I am sure. You can do more leading a host of your own.
@@ -178,16 +178,16 @@ dlga_companion_rehire_refused:close_window|Dobře...vyhledej mně pokud změní�
 ; dlga_event_triggered:dimborn_ask_bear.1|{s5}, it was there again! The big bear, between the trees. I know it now. It is my kin, I can feel it. I must find it! {s10}
 ; dlga_dimborn_ask_bear:dimborn_ask_bear_response|Umm. {playername}. I would like to go and look for the bear. Only for some time. Please, can I go?
 ; dlga_dimborn_ask_bear_response:dimborn_ask_bear_leave|I grant you leave. Good luck on your quest.
-; dlga_dimborn_ask_bear_response:dimborn_ask_bear_wait|I am sorry, but I can't give you leave at the moment.
+dlga_dimborn_ask_bear_response:dimborn_ask_bear_wait|Omlouvám se, ale v tuto chvíli tě nemohu propustit.
 ; dlga_dimborn_ask_bear_response:dimborn_ask_bear_forbidden|Don't trouble me with this ever again.
 ; dlga_dimborn_ask_bear_leave:close_window|Thank you, {playername}! Thank you. I go to the woods now, the ones I know. The bear will not come quick, bears are shy, but I am patient. I am good with waiting. When I am done, I find you again. Just be somewhere in the Northern Valley of Anduin, near the woods.
 ; dlga_dimborn_ask_bear_wait:close_window|Yes, chief. Is all right. Many things to do, I know. The bear will still be there. Maybe. I hope I see it again one day.
-; dlga_dimborn_ask_bear_forbidden:close_window|Oh. Hmm. Is all right. I do not ask again, I promise. I just hope the bear is well. And I still have trees. Trees stay.
+dlga_dimborn_ask_bear_forbidden:close_window|Oh. Hmm. Je v pořádku. Neptám se znovu, přísahám. Jen doufám, že je medvěd v pořádku. A pořád mám stromy, stromy zůstanou.
 ; dlga_event_triggered:dimborn_return_response|{s5}! {s5}, I found it! The bear. It was in the woods at home, by the old oaks, like I thought. First it was shy. Then it was not. We sat together a long time, no talking. Now it knows me. It is behind me, there. Do not worry, it is friendly. Mostly.
-; dlga_dimborn_return_response:dimborn_return_join|Welcome back, Dimborn! I am glad you found your friend. You are both welcome in my company.
-; dlga_dimborn_return_response:dimborn_return_full|Welcome back, Dimborn. But I can't take on anyone else right now.
-; dlga_dimborn_return_join:close_window|Thank you, {playername}. Thank you. When there is a fight, the bear will come to my side. It knows who is friend and who is not. Better than a shield. Not better than a tree, but better than a shield. Now we go. I am ready.
-; dlga_dimborn_return_full:close_window|Oh. Yes. Is all right. We are big, the bear and me, I know. I stay near the trees and ask again soon. Please make some room.
+dlga_dimborn_return_response:dimborn_return_join|Vítej zpět, Dimborne! Jsem rád, že jsi našel svého přítele. Oba jste vítáni v mé skupině.
+dlga_dimborn_return_response:dimborn_return_full|Vítej zpět, Dimborne. Ale omlouvám se, nemohu přijmout nikoho dalšího.
+dlga_dimborn_return_join:close_window|Děkuji ti, {playername}. Děkuji. Až bude boj, medvěd mi přijde na pomoc. Ví kdo je jeho přítel a kdo ne. Lepší nežli štít. Ne lepší než strom, ale lepší než štít. Nyní odcházíme, jsem připraven.
+dlga_dimborn_return_full:close_window|Oh ano, je v pořádku. Jsme velcí, já i medvěd, já vím. Zůstanu poblíž stromům a zeptám se tě znovu. Prosím uvloni nějaké místo.
 dlga_event_triggered:ziggy_ask_prisoners|Veliteli, na slovíčko. Rozdrtil jsi naše nepřátele, a vzal zajatce - velmi dobrá práce. Nabízím ti mocné dary, ovšem za jistou maličkost: svěř do mých rukou jednoho ze zajatců.
 dlga_event_triggered:ziggy_ask_prisoners.1|Veliteli, gratuluji k tvému triumfu. Pamatuješ-li si na naši minulou rozmluvu, hodil by se mi jeden z těchto zajatců. Ujišťuji tě, veliteli, bude ti to ku prospěchu.
 dlga_ziggy_ask_prisoners:ziggy_ask_why|Dost tvých záhad, Zigûrphel! Mluv jasně! K čemu chceš ty vězně?
@@ -956,7 +956,7 @@ dlga_mayor_talk:mayor_deliver_food|Tady je to jídlo, {reg9} kusů.
 dlga_mayor_deliver_food:mayor_deliver_food_completed|vyborně ! {playername}, naše sýpky jsou zase plné,nikdo už nehladoví 
 dlga_mayor_deliver_food_completed:close_window|Dělám co je v mích silách.
 dlga_mayor_begin:mayor_looters_quest_response|Ach, {playername}. Dosáhl jsi nějakého pokroku?
-; dlga_mayor_looters_quest_response:mayor_looters_quest_destroyed|I've killed some {s5}.
+dlga_mayor_looters_quest_response:mayor_looters_quest_destroyed|Pobil jsem pár {s5}
 dlga_mayor_looters_quest_response:close_window|Ještě ne, pane. Sbohem.
 ; dlga_mayor_looters_quest_destroyed:mayor_looters_quest_destroyed_2|Aye, my scouts saw the whole thing. That should keep those {s5} at bay!^^[earned {reg14}x{reg15} Resource Points of {s14}]
 ; dlga_mayor_looters_quest_destroyed_2:close_window|And that's not the only good news! Thanks to you, the {s5} have ceased to be a threat. We've not had a single attack reported for some time now.  If there are any of them left, they've either run off or gone deep into hiding. That's good for the safety of the place!  I think that concludes your task, {playername}. Thank you, and farewell.

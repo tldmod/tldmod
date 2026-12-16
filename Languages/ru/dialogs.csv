@@ -41,12 +41,12 @@ dlga_hobbit_pippin_talk_met:hobbit_deliver_message|Здравствуйте, с�
 dlga_hobbit_deliver_message:close_window|Спасибо, {playername}. Хорошо, что ты принес это мне.
 dlga_hobbit_merry_talk_met:close_window|Здравствуйте, господин Мерри.
 dlga_hobbit_pippin_talk_met:close_window|Здравствуйте, господин Пиппин.
-; dlga_start:morannon_quest_aragorn|Well met again, {playername}. I am glad that you have come, for we come now to the very brink, where hope and despair are akin, and it is good to have true friends beside us.
-; dlga_start:morannon_quest_aragorn.1|You are welcome, {playername}. I am Aragorn, son of Arathorn, Chieftain of the Dúnedain of the North, and I am glad that you have come.
-; dlga_morannon_quest_aragorn:morannon_quest_start_battle|The Captains of the West now gather before the Black Gate. Our hope is small, but while Men remain true to one another, hope is not wholly lost. Come, let us show the Enemy that the Men of the West have not forgotten courage.
-; dlga_start:morannon_quest_lego_1|Another Elf to join our host? Well, I shall not complain, so long as you can wield a sword or draw a bow. We have need of every stout heart here; although I see little chance of our accomplishing much against those walls.
-; dlga_start:morannon_quest_gimli_1|Well met! My friend Gimli will be glad to see another of his own folk here. And if you wield your axe as well as he does, I shall have no complaint!
-; dlga_morannon_quest_gimli_1:morannon_quest_lego_1|Welcome, kinsman! We have need of every stout heart here; although I see little chance of our accomplishing much against those walls.
+dlga_start:morannon_quest_aragorn|Снова здравствуй, {playername}. Рад, что ты пришел мы подошли к самому краю, где надежда и отчаяние становятся почти одним и тем же,  и в такой момент хорошо, когда рядом верные друзья.
+dlga_start:morannon_quest_aragorn.1|Добро пожаловать, {playername}. Я  Арагорн, сын Араторна, вождь Дунэдайн Севера, и я рад, что ты пришел.
+dlga_morannon_quest_aragorn:morannon_quest_start_battle|Военачальники Запада собрались ныне перед Чёрными Вратами. Надежда наша невелика, но пока люди верны друг другу, она не утрачена окончательно. Что ж, покажем Врагу, что люди Запада не забыли, что такое мужество.
+dlga_start:morannon_quest_lego_1|Ещё один эльф в наших рядах? Что ж, жаловаться не стану  лишь бы ты умел обращаться с мечом или луком. Нам здесь нужны любые отважные сердца; хотя, признаться, мало верится, что мы многого добьёмся, штурмуя эти стены.
+dlga_start:morannon_quest_gimli_1|Приветствую! Мой друг Гимли будет рад увидеть здесь ещё одного представителя своего народа. А если ты владеешь топором так же искусно, как он,  что ж, мне останется только порадоваться!
+dlga_morannon_quest_gimli_1:morannon_quest_lego_1|Добро пожаловать, сородич! Здесь нам нужны любые отважные сердца; хотя, по правде говоря, вряд ли мы многого добьемся, штурмуя эти стены.
 ; dlga_morannon_quest_lego_1:morannon_quest_gimli_2|Up with your beard, my friend! We have travelled dark paths and fought great battles, lead by the will and by our love of Aragorn. Oft hope is born, when all is forlorn. Now, the captains prepare to ride to the Gate, and we are to speak for the folk of the Wood and the Mountain. Let us see if we can lure out whatever is hiding behind those doors.
 ; dlga_morannon_quest_gimli_2:morannon_quest_start_battle|Very well, I shall come. Whatever is still to do, I hope to have a part in it, for the honour of the folk of the Lonely Mountain. {playername}, wait here for our return. Before long, you may have your own part to play, and I would be glad to have you by my side.
 ; dlga_morannon_quest_start_battle:close_window|Now, prepare yourself! The Black Gate will soon open!

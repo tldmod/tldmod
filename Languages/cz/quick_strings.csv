@@ -1342,7 +1342,7 @@ qstr_{s5}_has_stopped_fol|{s5} tě přestali následovat.
 qstr_You_have_{reg69}_all|{reg69} spojenecká skupina tě následuje
 qstr_You_have_{reg69}_ally|{reg69} spojeneckých skupin tě následuje
 qstr_The_forces_of_{s2}_h|Síly z {s2} se přeskupily a pochodují na {s15}!
-qstr_Gondor_Advance_Camp|Pochodový tábor Gondoru
+qstr_Gondor_Advance_Camp|Předsunutý tábor Gondoru
 qstr_Your_scouts_report_s|Vaši zvědové hlásí známky {s2} poblíž.
 ; qstr_{s5}_sent_out_a_host|{s5} sent out a host against you!
 ; qstr_Your_troops_value_yo|Your troops value your effort to fulfill your oath, but acknowledge that events unfolded too quickly. The general consensus is that you are released from your oath.
@@ -1873,7 +1873,7 @@ qstr_{s9}_wants_you_to_sl|{s9} chce abys zabil {reg22} {s6} v bitvách.
 qstr_The_{s9}_of_{s3}_ask|{s9} z {s3} tě požádal aby jsi mu přinesl {reg5} jednotek jídla v {reg6} dnech.
 qstr_The_{s9}_of_{s3}_aske|{s9} z {s3} tě požádal abys mu přinesl {reg5} jednotek {s6} v {reg0} dnech.
 qstr_Escort_the_supply_tr|Doprovázej zásobovací konvoj do {s8}.
-; qstr_The_{s9}_of_{s4}_aske|The {s9} of {s4} asked you to hunt down the troublesome bandits in the vicinity of the town.
+qstr_The_{s9}_of_{s4}_aske|{s9} z {s4} tě požádal, abys dopadl lapky, kteří působí potíže v okolí města.
 qstr_The_{s9}_of_{s14}_ha|{s9} z {s14} tě požádal, aby ses vypořádal se skupinou banditů, kteří dělají potíže v {s14}. Vychází pouze v noci a útočí na samotné lidi v ulicích.
 qstr_refugees|uprchlíky
 qstr_slaves|otroky

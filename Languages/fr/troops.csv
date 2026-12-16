@@ -783,8 +783,8 @@ trp_dale_captain|Capitaine du Val
 trp_dale_captain_pl|Capitaines du Val
 trp_harad_captain|Noble haradrim
 trp_harad_captain_pl|Nobles haradrim
-; trp_far_harad_captain|Far Harad Chief
-; trp_far_harad_captain_pl|Far Harad Chiefs
+trp_far_harad_captain|Chef de Far Harad
+trp_far_harad_captain_pl|Chefs de Far Harad
 trp_dun_captain|Lieutenant dunlandais
 trp_dun_captain_pl|Lieutenants dunlandais
 trp_gunda_captain|Chef de clan de Gundabad
@@ -847,8 +847,8 @@ trp_mirkwood_walker_2|Elfe de Vertbois
 trp_lorien_walker_1|Elfe de la Lothlórien
 trp_lorien_walker_2|Elfe de la Lothlórien
 trp_dwarf_walker|Nain
-; trp_beorn_walker|Vale Man
-; trp_beorn_walker_fem|Vale Woman
+trp_beorn_walker|Homme du Val
+trp_beorn_walker_fem|Femme du Val
 trp_trainer_4|Mentor
 trp_trainer_gondor|Mentor
 trp_trainer_rohan|Mentor
@@ -1340,7 +1340,7 @@ trp_elder_westemnet|Thain de l'Ouestemnet
 trp_elder_westemnet_pl|la Ville
 trp_elder_eastfold|Thain de l'Estfolde
 trp_elder_eastfold_pl|la Ville
-trp_elder_morannon|Chef de Morannon
+trp_elder_morannon|Chef de la Morannon
 trp_elder_morannon_pl|Les grottes surplombant la Grande Porte
 trp_elder_mmorgul|Chef de Minas Morgul
 trp_elder_mmorgul_pl|la cité sinistre
@@ -1582,22 +1582,22 @@ trp_wild_troll|Troll des cavernes sauvage
 trp_wild_troll_pl|Trolls des cavernes sauvages
 trp_ent|Ent
 trp_ent_pl|Ents
-; trp_i1_tribal_goblin|Tribal Goblin
-; trp_i1_tribal_goblin_pl|Tribal Goblins
-; trp_i2_goblin_raider|Mountain Goblin Raider
-; trp_i2_goblin_raider_pl|Mountain Goblin Raiders
-; trp_i3_goblin_warrior|Mountain Goblin Warrior
-; trp_i3_goblin_warrior_pl|Mountain Goblin Warriors
-; trp_i4_goblin_fell_warrior|Fell Goblin Warrior
-; trp_i4_goblin_fell_warrior_pl|Fell Goblin Warriors
-; trp_i5_goblin_great_warrior|Great Goblin Warrior
-; trp_i5_goblin_great_warrior_pl|Great Goblin Warriors
-; trp_c3_goblin_wolf_rider|Mountain Goblin Wolf Rider
-; trp_c3_goblin_wolf_rider_pl|Mountain Goblin Wolf Riders
-; trp_c4_goblin_warg_rider|Goblin Warg Rider
-; trp_c4_goblin_warg_rider_pl|Goblin Warg Riders
-; trp_c5_goblin_great_wargrider|Great Goblin Warg Rider
-; trp_c5_goblin_great_wargrider_pl|Great Goblin Warg Riders
+trp_i1_tribal_goblin|Gobelin tribal
+trp_i1_tribal_goblin_pl|Gobelins tribaux
+trp_i2_goblin_raider|Pillard gobelin des montagnes
+trp_i2_goblin_raider_pl|Pillards gobelins des montagnes
+trp_i3_goblin_warrior|Guerrier gobelin des montagnes
+trp_i3_goblin_warrior_pl|Guerriers gobelins des montagnes
+trp_i4_goblin_fell_warrior|Guerrier gobelin des landes
+trp_i4_goblin_fell_warrior_pl|Guerriers gobelins des landes
+trp_i5_goblin_great_warrior|Grand guerrier gobelin
+trp_i5_goblin_great_warrior_pl|Grands guerriers gobelins
+trp_c3_goblin_wolf_rider|Chevaucheur de loup gobelin des montagnes
+trp_c3_goblin_wolf_rider_pl|Chevaucheurs de loup gobelins des montagnes
+trp_c4_goblin_warg_rider|Chevaucheur de warg gobelin
+trp_c4_goblin_warg_rider_pl|Chevaucheurs de warg gobelins
+trp_c5_goblin_great_wargrider|Grand chevaucheur de warg gobelin
+trp_c5_goblin_great_wargrider_pl|Grands chevaucheurs de warg gobelins
 trp_a3_dism_skirmisher_of_rohan|Tirailleur du Rohan
 trp_a3_dism_skirmisher_of_rohan_pl|Tirailleurs du Rohan
 trp_a4_dism_veteran_skirmisher_of_rohan|Tirailleur vétéran du Rohan
@@ -1642,10 +1642,10 @@ trp_bull|Taureau sauvage
 trp_bull_pl|Vache sauvage
 trp_bull_strong|Grand taureau
 trp_bull_strong_pl|Grande vache
-; trp_future_animal_3|Wild Warg
-; trp_future_animal_3_pl|Wild Wargs
-; trp_future_animal_4|Huge Wild Warg
-; trp_future_animal_4_pl|Huge Wild Wargs
+trp_future_animal_3|Warg sauvage
+trp_future_animal_3_pl|Wargs sauvages
+trp_future_animal_4|Grand warg sauvage
+trp_future_animal_4_pl|Grands wargs sauvages
 trp_future_animal_5|Loup
 trp_future_animal_5_pl|Loups
 trp_guthlaf|Guthláf
@@ -1658,26 +1658,26 @@ trp_looter|Pillard
 trp_looter_pl|Pillards
 trp_brigand|Brigand
 trp_brigand_pl|Brigands
-; trp_marauder|Marauder
-; trp_marauder_pl|Marauders
-; trp_mirkwood_bandit|Mirkwood Bandit
-; trp_mirkwood_bandit_pl|Mirkwood Bandits
-; trp_easterling_bandit|Easterling Bandit
-; trp_easterling_bandit_pl|Easterling Bandits
-; trp_rhovanion_bandit|Rhovanion Bandit
-; trp_rhovanion_bandit_pl|Rhovanion Bandits
-; trp_i2_orc_straggler|Orc Straggler
+trp_marauder|Maraudeur
+trp_marauder_pl|Maraudeurs
+trp_mirkwood_bandit|Bandit de Grand'Peur
+trp_mirkwood_bandit_pl|Bandits de Grand'Peur
+trp_easterling_bandit|Bandit de l'est
+trp_easterling_bandit_pl|Bandits de l'est
+trp_rhovanion_bandit|Bandit de Rhovanion
+trp_rhovanion_bandit_pl|Bandits du Rhovanion
+trp_i2_orc_straggler|Trainard orque
 trp_i2_orc_straggler_pl|Traînards orques
-; trp_i3_orc_brigand|Orc Brigand
-; trp_i3_orc_brigand_pl|Orc Brigands
-; trp_i4_orc_marauder|Orc Marauder
-; trp_i4_orc_marauder_pl|Orc Marauders
-; trp_i2_uruk_rogue|Uruk Rogue
-; trp_i2_uruk_rogue_pl|Uruk Rogues
-; trp_i3_uruk_brigand|Uruk Brigand
-; trp_i3_uruk_brigand_pl|Uruk Brigands
-; trp_i4_uruk_marauder|Uruk Marauder
-; trp_i4_uruk_marauder_pl|Uruk Marauders
+trp_i3_orc_brigand|Brigand orque
+trp_i3_orc_brigand_pl|Brigands orques
+trp_i4_orc_marauder|Maraudeur orque
+trp_i4_orc_marauder_pl|Maraudeurs orques
+trp_i2_uruk_rogue|Pillard Uruk
+trp_i2_uruk_rogue_pl|Pillards Uruk
+trp_i3_uruk_brigand|Brigand Uruk
+trp_i3_uruk_brigand_pl|Brigands Uruk
+trp_i4_uruk_marauder|Maraudeur Uruk
+trp_i4_uruk_marauder_pl|Maraudeurs Uruk
 trp_warg_ghost_1b|Warg
 trp_warg_ghost_1b_pl|Wargs
 trp_warg_ghost_1c|Warg
@@ -1696,9 +1696,9 @@ trp_warg_ghost_a3a|Warg en armure
 trp_warg_ghost_a3a_pl|Wargs en armures
 trp_warg_ghost_h|Warg gigantesque
 trp_warg_ghost_h_pl|Wargs gigantesques
-; trp_wild_warg|Wild Warg
-; trp_wild_warg_pl|Wild Wargs
-; trp_wild_warg_strong|Huge Wild Warg
-; trp_wild_warg_strong_pl|Huge Wild Wargs
+trp_wild_warg|Warg sauvage
+trp_wild_warg_pl|Wargs sauvages
+trp_wild_warg_strong|Grand warg sauvage
+trp_wild_warg_strong_pl|Grands wargs sauvages
 trp_warg_ghost_wolf|Grand Loup
-; trp_warg_ghost_wolf_pl|Great Wolves
+trp_warg_ghost_wolf_pl|Grands loups

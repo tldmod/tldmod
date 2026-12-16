@@ -8,14 +8,14 @@ pt_mound|Tertre de héros
 pt_pyre|Bûcher de héros
 pt_wild_troll|Troll sauvage
 pt_raging_trolls|Trolls enragés
-; pt_tribal_orcs|Rogue Goblins
-; pt_forest_bandits|Orc Brigands
+pt_tribal_orcs|Gobelins Voyous
+pt_forest_bandits|Brigands orques
 pt_mountain_bandits|Gobelins des montagnes
 pt_steppe_bandits|Parias dunlandais
 pt_sea_raiders|Corsaires renégats
 pt_deserters|Déserteurs
 pt_merchant_caravan|Caravane
-; pt_troublesome_bandits|Troublesome Bandits
+pt_troublesome_bandits|Bandits gênants
 pt_fangorn_orcs|Orques bûcherons 
 pt_village_farmers|Fermiers
 pt_spy_partners|Voyageurs méfiants
@@ -150,9 +150,9 @@ pt_retreat_troops|Troupes de couverture
 pt_radagast|Cavalier solitaire
 pt_looters_new|Pillards
 pt_brigands|Brigands
-; pt_marauders|Marauders
-; pt_mirkwood_bandits|Mirkwood Bandits
-; pt_rhovanion_bandits|Rhovanion Bandits
-; pt_easterling_bandits|Easterling Bandits
-; pt_wolf_pack|Wolf Pack
-; pt_warg_pack|Warg Pack
+pt_marauders|Maraudeurs
+pt_mirkwood_bandits|Bandits de Grand'Peur
+pt_rhovanion_bandits|Bandits du Rhovanion
+pt_easterling_bandits|Bandits de l'est
+pt_wolf_pack|Meute de loups
+pt_warg_pack|Meute de wargs

@@ -41,26 +41,26 @@ dlga_hobbit_pippin_talk_met:hobbit_deliver_message|Hola, maese Pippin. Traigo aq
 dlga_hobbit_deliver_message:close_window|Gracias, {playername}. Ha sido un detalle por tu parte traerme este mensaje.
 dlga_hobbit_merry_talk_met:close_window|Saludos, maese Merry.
 dlga_hobbit_pippin_talk_met:close_window|Saludos, maese Pippin.
-; dlga_start:morannon_quest_aragorn|Well met again, {playername}. I am glad that you have come, for we come now to the very brink, where hope and despair are akin, and it is good to have true friends beside us.
-; dlga_start:morannon_quest_aragorn.1|You are welcome, {playername}. I am Aragorn, son of Arathorn, Chieftain of the Dúnedain of the North, and I am glad that you have come.
-; dlga_morannon_quest_aragorn:morannon_quest_start_battle|The Captains of the West now gather before the Black Gate. Our hope is small, but while Men remain true to one another, hope is not wholly lost. Come, let us show the Enemy that the Men of the West have not forgotten courage.
-; dlga_start:morannon_quest_lego_1|Another Elf to join our host? Well, I shall not complain, so long as you can wield a sword or draw a bow. We have need of every stout heart here; although I see little chance of our accomplishing much against those walls.
-; dlga_start:morannon_quest_gimli_1|Well met! My friend Gimli will be glad to see another of his own folk here. And if you wield your axe as well as he does, I shall have no complaint!
-; dlga_morannon_quest_gimli_1:morannon_quest_lego_1|Welcome, kinsman! We have need of every stout heart here; although I see little chance of our accomplishing much against those walls.
-; dlga_morannon_quest_lego_1:morannon_quest_gimli_2|Up with your beard, my friend! We have travelled dark paths and fought great battles, lead by the will and by our love of Aragorn. Oft hope is born, when all is forlorn. Now, the captains prepare to ride to the Gate, and we are to speak for the folk of the Wood and the Mountain. Let us see if we can lure out whatever is hiding behind those doors.
-; dlga_morannon_quest_gimli_2:morannon_quest_start_battle|Very well, I shall come. Whatever is still to do, I hope to have a part in it, for the honour of the folk of the Lonely Mountain. {playername}, wait here for our return. Before long, you may have your own part to play, and I would be glad to have you by my side.
-; dlga_morannon_quest_start_battle:close_window|Now, prepare yourself! The Black Gate will soon open!
-; dlga_start:close_window.1|Rejoice, {playername}, the Ring-bearer has fulfilled his Quest. The realm of Sauron is ended, and the road is open for Aragorn to claim the kingship that is his by right. You may stand by him, but I have one last errand, and I have need of speed greater than any wind. We will meet again.
-; dlga_start:close_window.2|The battle is won, and I thank you, {playername}, for standing with me in this hour of doom. We have faced the darkness together, and I expect that our paths shall cross again. Now I must return to Minas Tirith, for the time has come for me to claim the inheritance that is mine.
-; dlga_start:hd_defense_01|Hail {s24}! You come in good time, for the enemy is hard upon your heels. These walls are strong, and shall not fall while men have strength to defend them. Yet I will not deny that every sword-arm is welcome!
+dlga_start:morannon_quest_aragorn|{Bienhallado/Bienhallada}, {playername}. Me alegra que hayas venido, pues nos hallamos ahora al borde del abismo, donde la esperanza y la desesperación se confunden, y es bueno tener a nuestro lado a verdaderos amigos.
+dlga_start:morannon_quest_aragorn.1|Te doy la bienvenida, {playername}. Soy Aragorn, hijo de Arathorn, Jefe de los Dúnedain del Norte, y me alegro de que hayas venido.
+dlga_morannon_quest_aragorn:morannon_quest_start_battle|Los Capitanes del Oeste se han reunido ante la Puerta Negra. Nuestras esperanzas son escasas, pero mientras se mantenga la confianza y la lealtad entre los Hombres, ninguna esperanza está perdida. Ven, mostremos al Enemigo que los Hombres del Oeste no han olvidado su valor.
+dlga_start:morannon_quest_lego_1|¿Otro Elfo se une a nuestra hueste? Bueno, no me oirás quejarme, siempre que sepas blandir una espada o tender un arco. Nos hacen falta corazones intrépidos; aunque veo pocas posibilidades de que logremos algo contra esos muros.
+dlga_start:morannon_quest_gimli_1|¡Te doy la bienvenida! Mi amigo Gimli se alegrará de ver aquí a otro de su mismo pueblo. ¡Y si esgrimes el hacha con tanta destreza como él, no me oirás quejarme!
+dlga_morannon_quest_gimli_1:morannon_quest_lego_1|¡Te doy la bienvenida, pariente! Nos hacen falta corazones intrépidos; aunque veo pocas posibilidades de que logremos algo contra esos muros.
+dlga_morannon_quest_lego_1:morannon_quest_gimli_2|¡Arriba esas barbas, amigo mío! Hemos recorrido senderos oscuros y librado grandes batallas siguiendo la voluntad de Aragorn y por amor a él. Cuando todo está perdido, llega a menudo la esperanza. Ahora, los Capitanes se preparan para cabalgar hasta la Puerta, y nosotros debemos estar allí para hablar en nombre de los pueblos del Bosque y de la Montaña. Veamos si podemos incitar a salir a lo que sea que se esconde tras esas puertas.
+dlga_morannon_quest_gimli_2:morannon_quest_start_battle|Muy bine, iré. Si aún queda algo por hacer, espero participar, por el honor del pueblo de la Montaña Solitaria. {playername}, espera aquí a que volvamos. Pronto, puede que tú también tengas un papel que jugar, y me alegrará tenerte a mi lado.
+dlga_morannon_quest_start_battle:close_window|¡Ahora, prepárate! ¡La Puerta Negra no tardará en abrirse!
+dlga_start:close_window.1|¡Albricias, {playername}, el Portador del Anillo ha cumplido su misión! El reinado de Sauron ha llegado a su fin, y Aragorn tiene vía libre para reclamar la dignidad real que le pertenece por derecho. Puedes quedarte junto a él, pero yo tengo una última tarea, y para cumplirla debo ser más veloz que ningún viento. Volveremos a vernos.
+dlga_start:close_window.2|La batalla está ganada, y te doy las gracias, {playername}, por permanecer a mi lado en esta hora decisiva. Nos hemos enfrentado juntos a la oscuridad, y espero que nuestros caminos vuelvan a cruzarse. Ahora, debo regresar a Minas Tirith, pues ha llegado el momento de reclamar al herencia que me corresponde.
+dlga_start:hd_defense_01|¡Salve, {s24}! Llegas justo a tiempo, pues el enemigo te pisa los talones. Estos muros son fuertes, y no han de caer mientras los hombres tengan fuerzas para defenderlos. ¡Pero no negaré que todo brazo capaz de empuñar una espada es bienvenido!
 dlga_start:hd_defense_01.1|Es afortunado que estés aquí, {playername}. Me llamo Aragorn, hijo de Arathorn, y soy el heredero de Isildur. Mira, he aquí Anduril, la Llama del Oeste, que ne acompaña en la batalla. ¡La Espada que estuvo Rota brilla otra vez! Las fuerzas de Saruman no tardarán en alcanzar estos muros. Te pido que me prestes tu ayuda en defensa de los Rohirrim, por el honor del Señor de la Marca. ¡Ha llegado la hora de empuñar juntos el acero!
 dlga_start:hd_defense_01.2|Mae lovannen! Nuestro futuro parece funesto, {playername}, pero menos funesto ahora que estás aquí con nosotros. Gellon len covad. Soy Legolas del Bosque Negro, y aunque no me gusta mucho este lugar, las hordas de Saruman que se acercan me gustan aún menos. ¡Cuánto daría por un centenar más de los de mi raza! Quedamos muy pocos, demasiado pocos. Necesitaremos tu ayuda, Capitán, aunque seamos solo unas pocas hojas en todo un bosque. Ven, te mostraré dónde podremos dar mejor uso a nuestros arcos…
 dlga_start:hd_defense_01.3|¡Qué contento estoy de verte, primo! Soy Gimli, hijo de Gloin. Una gran hueste se cierne sobre nosotros, pero el hacha no se está quieta en mi mano, ¡y sé que tú sientes lo mismo! ¡Que nos den una hilera de cabezas de orcos y espacio suficiente para blandir el hacha y juntos les enseñaremos lo que es el miedo. ¡Piernas robustas y hachas poderosas, eso es lo que nos hará falta para sobrevivir a esta noche! Ai oi! Hay suficientes para los dos. Baruk Khazâd! Khazâd ai-mênu!
 dlga_hd_defense_01:close_window|Ahora, descansemos un rato. El enemigo estará aquí con la puesta de sol.
 dlga_start:aragorn_thanks_hd|{playername}, me alegro de ver que sigues con vida. Los hombres están fatigados por la batalla, pero gracias a ti verán el amanecer de un nuevo día. Los montañeses se han rendido, y serán puestos a trabajar para reparar el mal del que han sido cómplices, después de lo cual espero que vuelvan a su tierra. Fueron engañados fácilmente por Saruman, pues mucho les fue arrebatado, y mucho queda por serles restituido; más adelante, tendremos que ver qué se puede hacer por ellos.
 dlga_aragorn_thanks_hd:player_thanks_hd|Espero que nuestros caminos vuelvan a cruzarse, {playername}. Ahora debo despedirme, porque la misión que he de cumplir es muy urgente. Mis amigos y yo partiremos con las primeras luces, tomando un camino oscuro para salir de este valle. {playername}, corren tiempos funestos, pero tu valor reconforta los corazones de todos los pueblos libres, del Norte al Sur. ¡Sigue luchando y puede que volvamos a vernos más allá de las sombras!
-; dlga_start:player_thanks_hd|{playername}, I am glad to see you live still. The men are weary with battle, but thanks to you they see the dawn of a new day.
-; dlga_player_thanks_hd:close_window|It was an honor to fight by sour side, lord.
+dlga_start:player_thanks_hd|{playername}, me alegra verte aún con vida. Los hombres están fatigados por la batalla, pero gracias a ti puedne ver la luz del nuevo día.
+dlga_player_thanks_hd:close_window|Ha sido un honor luchar a tu lado, señor.
 dlga_start:close_window.3|En poco tiempo, volveré al camino, {playername}, un camino difícil que muy pocos han pisado en incontables años. Espero que la ruta que te aguarda sea más fácil que la mía, camarada. Mientras tanto, quizás quieras visitar las profundas cavernas del Abismo de Helm, de las que mi compañero Gimli el Enano habla sin cesar.
 dlga_start:close_window.4|¿Has estado ya en las cuevas del fondo? ¡Las Cavernas Centelleantes de Aglarond, {playername}! ¡Feliz es el hado que ha guiado tus pasos hasta aquí!
 dlga_start:close_window.5|He prometido a mi amigo Gimli hijo de Gloin que, cuando acabe la guerra, volveré aquí con él para ver las Cavernas Centelleantes de Aglarond con mis propios ojos. Si tienes tiempo, {playername}, podrías hacer lo mismo antes de seguir tu camino. ¡Un breve respiro entre tantas batallas!
@@ -157,7 +157,7 @@ dlga_start:close_window.13|Ha sido un honor luchar a tu lado, {playername}.
 dlga_start:close_window.14|Partiremos en cuanto estés {listo/lista}.
 dlga_start:close_window.15|Por favor, no me hagas perder más tiempo por hoy. Puede que volvamos a encontrarnos.
 dlga_companion_recruit_signup_response:close_window|Por desgracia ahora mismo no tengo sitio para ti en mi grupo.
-dlga_companion_recruit_rank:close_window|Parece que mi gente no te valora lo suficiente, {playername}. Eres {s29} y por lo menos necesitas ser un {s24} para que considere unirme a tu compañía [necesitas {reg3} puntos de rango más]. ^Vuelve cuando lo hayas conseguido.
+dlga_companion_recruit_rank:close_window|Parece que mi gente no te valora lo suficiente, {playername}. Eres {s29} y por lo menos necesitas ser {s24} para que considere unirme a tu compañía [necesitas {reg3} puntos de rango más]. ^Vuelve cuando lo hayas conseguido.
 dlga_companion_recruit_rank:companion_recruit_payment.1|Me alegra ver que has conseguido llegar a {s29}, y estoy dispuesto a unirme a tu compañía.
 dlga_companion_recruit_payment_response:close_window|Bueno, entonces no creo que pueda hacer mucho al respecto.
 dlga_start:companion_recruit_meet_again|Nos encontramos de nuevo.
@@ -174,20 +174,20 @@ dlga_companion_was_dismissed:companion_rehire|{s5}. ¿Deseas que me una de nuevo
 dlga_companion_rehire:companion_recruit_signup_confirm|¡Te vuelvo a dar la bienvenida, camarada!
 dlga_companion_rehire:companion_rehire_refused|Lo siento, no tengo sitio para nadie ahora mismo.
 dlga_companion_rehire_refused:close_window|Vaya... Búscame si cambias de opinión en el futuro, ¿de acuerdo?
-; dlga_event_triggered:dimborn_ask_bear|Hey, {s5}. Did you see it? The big bear, in the fight. It came out of the trees and helped us. Very big. Very strong. And it moved so quiet, like a tree would move, if trees moved. I cannot stop thinking about it.
-; dlga_event_triggered:dimborn_ask_bear.1|{s5}, it was there again! The big bear, between the trees. I know it now. It is my kin, I can feel it. I must find it! {s10}
-; dlga_dimborn_ask_bear:dimborn_ask_bear_response|Umm. {playername}. I would like to go and look for the bear. Only for some time. Please, can I go?
-; dlga_dimborn_ask_bear_response:dimborn_ask_bear_leave|I grant you leave. Good luck on your quest.
-; dlga_dimborn_ask_bear_response:dimborn_ask_bear_wait|I am sorry, but I can't give you leave at the moment.
-; dlga_dimborn_ask_bear_response:dimborn_ask_bear_forbidden|Don't trouble me with this ever again.
-; dlga_dimborn_ask_bear_leave:close_window|Thank you, {playername}! Thank you. I go to the woods now, the ones I know. The bear will not come quick, bears are shy, but I am patient. I am good with waiting. When I am done, I find you again. Just be somewhere in the Northern Valley of Anduin, near the woods.
-; dlga_dimborn_ask_bear_wait:close_window|Yes, chief. Is all right. Many things to do, I know. The bear will still be there. Maybe. I hope I see it again one day.
-; dlga_dimborn_ask_bear_forbidden:close_window|Oh. Hmm. Is all right. I do not ask again, I promise. I just hope the bear is well. And I still have trees. Trees stay.
-; dlga_event_triggered:dimborn_return_response|{s5}! {s5}, I found it! The bear. It was in the woods at home, by the old oaks, like I thought. First it was shy. Then it was not. We sat together a long time, no talking. Now it knows me. It is behind me, there. Do not worry, it is friendly. Mostly.
-; dlga_dimborn_return_response:dimborn_return_join|Welcome back, Dimborn! I am glad you found your friend. You are both welcome in my company.
-; dlga_dimborn_return_response:dimborn_return_full|Welcome back, Dimborn. But I can't take on anyone else right now.
-; dlga_dimborn_return_join:close_window|Thank you, {playername}. Thank you. When there is a fight, the bear will come to my side. It knows who is friend and who is not. Better than a shield. Not better than a tree, but better than a shield. Now we go. I am ready.
-; dlga_dimborn_return_full:close_window|Oh. Yes. Is all right. We are big, the bear and me, I know. I stay near the trees and ask again soon. Please make some room.
+dlga_event_triggered:dimborn_ask_bear|¡Eh, {s5}! ¿Lo viste? El oso grande, en la batalla. Salió de entre los árboles y nos ayudó. Muy grande. Muy fuerte. Y se movía sin hacer ruido, como se movería un árbol, si los árboles se movieran. No dejo de pensar en ello.
+dlga_event_triggered:dimborn_ask_bear.1|¡{s5}, ahí estaba otra vez! El oso grande, entre los árboles. Ahora lo sé. Es mi pariente, puedo sentirlo. ¡Debo encontrarlo! {s10}
+dlga_dimborn_ask_bear:dimborn_ask_bear_response|Hum. {playername}. Me gustaría ir a buscar al oso. Solo durante unos días. Por favor, ¿puedo ir?
+dlga_dimborn_ask_bear_response:dimborn_ask_bear_leave|Te doy licencia. Buena suerte en tu empeño.
+dlga_dimborn_ask_bear_response:dimborn_ask_bear_wait|Lo siento, pero no puedo darte licencia en estos momentos.
+dlga_dimborn_ask_bear_response:dimborn_ask_bear_forbidden|No vuelvas a molestarme con esto.
+dlga_dimborn_ask_bear_leave:close_window|¡Gracias, {playername}! Gracias. Me iré a los bosques, los que conozco bien. El oso no vendrá enseguida, los osos son tímidos, pero yo soy paciente. Se me da bien esperar. Cuando termine, volveré a encontrarte. Quédate por el valle norte del Anduin, cerca de los bosques.
+dlga_dimborn_ask_bear_wait:close_window|Sí, {jefe/jefa}. No pasa nada. Mucho que hacer, lo sé. El oso seguirá estando ahí. Tal vez. Espero volver a verlo algún día.
+dlga_dimborn_ask_bear_forbidden:close_window|Oh. Hum. Está bien. No volveré a preguntar, lo prometo. Solo espero que el oso esté bien. Y aún me quedan los árboles. Los árboles sinmpre están ahí.
+dlga_event_triggered:dimborn_return_response|¡{s5}! ¡{s5}, lo encontré! El oso. Estaba en el bosque cerca de casa, junto a los viejos robles, como yo pensaba. Al principio, fue muy tímido. Después ya no. Nos sentamos juntos mucho rato, sin hablar. Ahora me conoce. Está ahí, detrás de mí. No tengas miedo, es amistoso. Casi siempre.
+dlga_dimborn_return_response:dimborn_return_join|¡Me alegro de volver a verte, Tarugo! Y me alegro de que encontraras a tu amigo. Ambos sois bienvenidos en mi compañía.
+dlga_dimborn_return_response:dimborn_return_full|Me alegro de volver a verte, Tarugo. Pero no puedo llevar conmigo a nadie más ahora mismo.
+dlga_dimborn_return_join:close_window|Gracias, {playername}. Gracias. Cuando haya una pelea, el oso estará a mi lado. Sabe quién es amigo y quién no. Es mejor que ningún escudo. No mejor que un árbol, pero mejor que un escudo. Podemos irnos, estamos preparados.
+dlga_dimborn_return_full:close_window|Oh. Sí, está bien. Somos muy grandes, el oso y yo, ya lo sé. Me quedaré cera de los árboles y volveré a preguntar. Por favor, haz algo de sitio.
 dlga_event_triggered:ziggy_ask_prisoners|Capitán, quiero hablar contigo. Has aplastado a nuestros enemigos y capturado algunos prisioneros; eso está muy bien. Pero tengo un poderoso regalo que ofrecerte si me otorgas a cambio una sola cosa: dame a uno de esos prisioneros.
 dlga_event_triggered:ziggy_ask_prisoners.1|Enhorabuena por tu triunfo. Ya te he hablado de lo beneficioso para ambos que sería cederme uno de los prisioneros. Te aseguro que no te arrepentirás, capitán.
 dlga_ziggy_ask_prisoners:ziggy_ask_why|¡Basta de misterios, Zigûrphel! ¡Habla claro! ¿Para qué quieres a un prisionero?
@@ -310,8 +310,8 @@ dlga_lord_meet_enemy:lord_intro|Soy {playername}.
 dlga_lord_meet_enemy:lord_intro.1|Se me conoce como {playername}. No lo olvides, oirás hablar de mí a menudo.
 dlga_start:lord_start.3|Bueno, {playername}...
 dlga_lord_start:lord_generic_mission_completed|Tu cirujano pudo convencer a mi amigo y realizó la operación.  Lo único que podemos hacer ahora es rezar por su recuperación. De todas formas, te agradezco que nos hayas cedido a tu cirujano, {playername}. Tienes un noble espíritu. No olvidaré lo que has hecho por mí.
-; dlga_lord_hunt_beast_coop_win:lord_generic_mission_thank|{s9}
-; dlga_lord_hunt_beast_coop_fail:lord_hunt_beast_coop_fail_2|{s9}
+dlga_lord_hunt_beast_coop_win:lord_generic_mission_thank|{s9}
+dlga_lord_hunt_beast_coop_fail:lord_hunt_beast_coop_fail_2|{s9}
 dlga_lord_hunt_beast_coop_fail_2:close_window|Lo haré mejor la próxima vez.
 dlga_lord_start:lord_oath_of_vengeance_fulfilled|{playername}, veo que has retornado de tu campaña contra Moria y Gundabad! ¿Qué noticias nos traes?
 dlga_lord_oath_of_vengeance_fulfilled:lord_oath_of_vengeance_fulfilled1|Mi señor, he perseguido sin descanso a la escoria orca, destruyendo y desbaratando sus ejércitos allá donde los he encontrado. Ahora tiemblan de miedo y se esconden en los rincones más profundos de sus cuevas. ¡Balin y sus seguidores han sido vengados!
@@ -577,9 +577,9 @@ dlga_lord_mission_raid_village_a:lord_raid_village_reject|No puedo hacer una exp
 dlga_lord_mission_raid_village_a:lord_raid_village_reject.1|¡No tengo tiempo para saquear aldeuchas!
 dlga_lord_raid_village_accept:close_window|¿Entonces por qué sigues aquí todavía?
 dlga_lord_raid_village_reject:close_window|Las excusas de los cobardes. Lárgate, el hedor de tu cobardía es insultante.
-; dlga_lord_mission_hunt_beast_ask:lord_mission_hunt_beast_accept|Yes, I will join you.
+dlga_lord_mission_hunt_beast_ask:lord_mission_hunt_beast_accept|Sí, me uniré a ti.
 dlga_lord_mission_hunt_beast_ask:lord_mission_rejected|No tengo tiempo para eso.
-; dlga_lord_mission_hunt_beast_accept:close_window|Very well. My scouts have already found the {s6} and its pack and made sure that it will not escape. Now it is on us to bring it to its end.
+dlga_lord_mission_hunt_beast_accept:close_window|Muy bien. Mis batidores ya saben dónde están {s6} y su manada y se han asegurado de que no tenga por donde escapar. Ahora depende de nosotros acabar con la bestia.
 dlga_lord_active_mission_1:lord_mission_sorcerer_completed|Hemos acabado con el hechicero del Bosque Negro, mi Señora.
 dlga_lord_active_mission_1:lord_mission_sorcerer_failed|Perdóname, mi Señora, pero otros asuntos urgentes me han impedido acabar con el hechicero, y ha conseguido huir.
 dlga_lord_active_mission_1:lord_mission_sorcerer_failed.1|El hechicero del Bosque Negro todavía vive. Interrumpimos sus rituales, pero ha conseguido huir.
@@ -956,17 +956,17 @@ dlga_mayor_talk:mayor_deliver_food|Aquí está tu comida, {reg9} unidades.
 dlga_mayor_deliver_food:mayor_deliver_food_completed|Muy buen trabajo, {playername}, nuestras reservas de alimentos se encuentran llenas de nuevo y nadie pasará hambre, por el momento.
 dlga_mayor_deliver_food_completed:close_window|Hago lo que puedo.
 dlga_mayor_begin:mayor_looters_quest_response|Ah, {playername}. ¿Algún progreso del que informar?
-; dlga_mayor_looters_quest_response:mayor_looters_quest_destroyed|I've killed some {s5}.
+dlga_mayor_looters_quest_response:mayor_looters_quest_destroyed|He matado a cierto número de {s5}.
 dlga_mayor_looters_quest_response:close_window|Me temo que todavía no, señor. Adiós.
-; dlga_mayor_looters_quest_destroyed:mayor_looters_quest_destroyed_2|Aye, my scouts saw the whole thing. That should keep those {s5} at bay!^^[earned {reg14}x{reg15} Resource Points of {s14}]
-; dlga_mayor_looters_quest_destroyed_2:close_window|And that's not the only good news! Thanks to you, the {s5} have ceased to be a threat. We've not had a single attack reported for some time now.  If there are any of them left, they've either run off or gone deep into hiding. That's good for the safety of the place!  I think that concludes your task, {playername}. Thank you, and farewell.
+dlga_mayor_looters_quest_destroyed:mayor_looters_quest_destroyed_2|Sí, mis batidores lo vieron todo. ¡Eso debería mantener a raya a esa plaga de {s5}!^^[has conseguido {reg14}x{reg15} Puntos de Recursos de {s14}]
+dlga_mayor_looters_quest_destroyed_2:close_window|¡Y esa no es la única buena noticia! Gracias a ti, la plaga de {s5} ha dejado de ser una amenaza. No me han informado de ningún ataque desde hace un tiempo. Si queda alguna criatura con vida, o han huido o se han ocultado en algún agujero. ¡Eso es bueno para nuestra seguridad!  Creo que esto pone fin a tu tarea, {playername}. Gracias y adiós.
 dlga_mayor_looters_quest_destroyed_2:mayor_looters_quest_response|¿Hay algo más que necesites?
 dlga_mayor_begin:close_window|Me alegra verte de nuevo, {playername}. He oído que has escoltado a esa gente a su destino sin ningún problema. Le diré a nuestro comandante que eres persona de fiar.^^[has conseguido {reg14} Puntos de Recursos de {s14}]
 dlga_mayor_begin:move_cattle_herd_failed|He oído que has perdido a esa gente de camino a {s9}. Me ha costado mucho explicarle tu fracaso al comandante. ¿Algo que decir sobre esto?
 dlga_move_cattle_herd_failed:move_cattle_herd_failed_2|Lo siento. Pero nos atacaron por el camino.
 dlga_move_cattle_herd_failed:move_cattle_herd_failed_2.1|Lo siento. Esa gente se alejó demasiado de noche y acabaron perdiéndose.
 dlga_move_cattle_herd_failed_2:close_window|Bueno, era tu responsabilidad llevarlos de manera segura a su destino, sin importar los peligros. Debes saber que el comandante ha exigido saber quién ha sido responsable de este fracaso. Así que le dije que habías sido tú.
-; dlga_mayor_begin:mayor_friendly_pretalk|I have heard about your deeds. You have given those bandits the punishment they deserved.  You are really as good as they say.^^[earned {reg14} Resource Points of {s14}]
+dlga_mayor_begin:mayor_friendly_pretalk|He oído hablar de tus hazañas. Has dado a esos bandidos el castigo que merecían. En verdad, eres tan capaz como me habían dicho.^^[has conseguido {reg14} Puntos de Recursos de {s14}]
 dlga_mayor_begin:mayor_talk|¿Qué puedo hacer por ti?
 dlga_mayor_friendly_pretalk:mayor_talk|Y ahora... ¿Qué más puedo hacer por ti?
 dlga_mayor_pretalk:mayor_talk|¿Sí?
@@ -992,10 +992,10 @@ dlga_merchant_quest_stall:mayor_pretalk|Bueno, veré si puedo encontrar a alguie
 dlga_mayor_talk_ask_location:mayor_talk_ask_location_2|Haré lo que pueda. Solo puedo conocer detalles sobre sus movimientos si han estado recientemente en alguna población importante. Si no, quizás pueda darte alguna información general de la región en la que estén, gracias a las noticias que me traen las caravanas.
 dlga_mayor_talk_ask_location_2:mayor_pretalk|No importa.
 dlga_merchant_quest_requested:merchant_quest_brief|Bueno, pareces suficientemente capaz. Creo que puedo tener alguna misión para ti.
-; dlga_merchant_quest_brief:merchant_quest_looters_choice|We've had some fighting near {s5} lately, with all the chaos that comes with it, and that's attracted a few bands of {s6} to raid the surroundings during the confusion. I need somebody to teach those pests a lesson. Sound like your kind of work?
+dlga_merchant_quest_brief:merchant_quest_looters_choice|Hemos tenido algunas escaramuzas cerca de {s5} hace poco, y todo el caos que eso conlleva ha atraído algunas bandas de {s6} que se dedican al pillaje por toda la región. Necesito que alguien dé una lección a esa chusma. ¿Te interesa? 
 dlga_merchant_quest_looters_choice:merchant_quest_looters_brief|De acuerdo, lo haré.
 dlga_merchant_quest_looters_choice:merchant_quest_stall|Me temo que tendrás que encontrar a otra persona para ese trabajo. 
-; dlga_merchant_quest_looters_brief:close_window|Excellent! You'll find the {s6} roaming around the countryside, probably looking for easy prey. Kill them, and rid us of their presence. I'll pass a word to our supply chief, and you will get rewarded for every band you destroy, until they are all are dealt with.
+dlga_merchant_quest_looters_brief:close_window|¡Excelente! Encontrarás a los {s6} deambulando por la campiña, probablemente en busca de presas fáciles. Mátalos y líbranos de su presencia. Hablaré con nuestro jefe de suministros, y se te recompensará por cada banda que destruyas, hasta que te encargues de todos.
 dlga_merchant_quest_requested:merchant_quest_brief.1|Agradezco tu ofrecimiento. Ahora mismo ando buscando a alguien para entregar {s4}. Quizás puedas encargarte de ello...
 dlga_merchant_quest_brief:merchant_quest_brief_deliver_wine|Tengo un cargamento de {s6} que hay que entregar a {s10} en {s4}. Necesitamos entregar {reg5} unidades de {s6} en {s4} antes de {reg6} días. ¿Puedes encargarte de ello?^^[conseguirás {reg14} Puntos de Recursos de {s14}]
 dlga_merchant_quest_brief_deliver_wine:merchant_quest_taken|De acuerdo. Me encargaré de la entrega.
@@ -1006,8 +1006,8 @@ dlga_merchant_quest_brief_reinforce_center:merchant_quest_taken|De acuerdo, har�
 dlga_merchant_quest_brief_reinforce_center:merchant_quest_stall|Lo siento, necesitarás encontrar a otro para este tipo de trabajo.
 dlga_mayor_mission_told_kill_quest_bandit:merchant_quest_stall|No puedo hacer eso en este momento.
 dlga_mayor_mission_told_hunt_beast:merchant_quest_stall|No puedo hacer eso en este momento.
-; dlga_merchant_quest_requested:merchant_quest_brief.5|Thanks for offering to help. Actually I was looking for someone to supply us with Food. Perhaps you can do that...
-; dlga_merchant_quest_brief:merchant_quest_brief_deliver_food|Our food supplies are dwindling and the supply trains are getting waylaid by the enemy. I need someone to bring us {reg5} units of food in {reg6} days, or we'll begin to starve. Maybe nearby friendly towns have enough for us too. What do you say?
+dlga_merchant_quest_requested:merchant_quest_brief.5|Gracias por ofrecer tu ayuda. A decir verdad, estaba buscando a alguien para que nos suministrara alimentos. Quizás puedas ser tú...
+dlga_merchant_quest_brief:merchant_quest_brief_deliver_food|Nuestras provisiones se están acabando y las caravanas de suministros son emboscadas por el enemigo. Necesito que alguien nos traiga {reg5} unidades de comida antes de que pasen {reg6} días, o empezaremos a pasar hambre. Quizás en los asentamientos aliados cercanos tengan suficiente para compartir con nosotros. ¿Qué te parece?
 dlga_merchant_quest_brief_deliver_food:merchant_quest_taken|De acuerdo. Encontraré esa comida y la traeré aquí.
 dlga_merchant_quest_brief_deliver_food:merchant_quest_stall|Lo siento, necesitarás encontrar a otro para este tipo de trabajo.
 dlga_merchant_quest_requested:merchant_quest_brief.6|¿Una tarea, dices? De hecho estoy buscando a alguien que nos suministre mineral y metal. Las minas y los caminos ya no son tan seguros como antes, y el suministro de materias primas se ha vuelto cada vez más difícil. El enemigo debe de contar con sus propios medios, sus oscuros y eficientes medios de extraer minerales, ya que hemos visto orcos y otras criaturas de baja estofa usando armaduras de metal. Su calidad es la misma que la de sus portadores, se trata de hierro barato y de mala calidad; del tipo de hierro que consideraríamos chatarra inútil no hace mucho. Pero en estos tiempos de necesidad los herreros también son capaces de trabajar con material pésimo. Toda ayuda es buena.
@@ -1030,9 +1030,9 @@ dlga_escort_merchant_caravan_talk:merchant_caravan_follow_lead|Seguidme. Os llev
 dlga_merchant_caravan_follow_lead:close_window|De acuerdo. Estaremos justo detrás de ti.
 dlga_escort_merchant_caravan_talk:merchant_caravan_stay_here|Quedaos aquí un momento. Me adelantaré para ver si hay peligros.
 dlga_merchant_caravan_stay_here:close_window|Muy bien. Te esperaremos aquí
-; dlga_merchant_quest_requested:merchant_quest_brief.9|Actually, I was looking for an able commander like you. There's this group of particularly troublesome bandits. They have infested the neighbourhood and are preying on supply trains and stray warriors. They have avoided all our patrols up to now. If someone doesn't stop them soon, I would need to request serious military action...
-; dlga_merchant_quest_brief:troublesome_bandits_quest_brief|I need someone to hunt down those troublesome bandits. It's dangerous work. But I believe that you are the one for it. What do you say?^^[you will earn {reg14} Resource Points of {s14}]
-; dlga_troublesome_bandits_quest_brief:merchant_quest_taken_bandits|Alright. I will hunt down the bandits.
+dlga_merchant_quest_requested:merchant_quest_brief.9|Lo cierto es que estaba buscando un capitán capaz como tú. Existe un grupo de bandidos especialmente molestos. Han infestado las cercanías y se dedican a asaltar caravanas de suministros y a guerreros rezagados. Han evadido a todas nuestras patrullas hasta el momento. Si nadie los detiene en breve, voy a tener que solicitar acciones militares de envergadura.
+dlga_merchant_quest_brief:troublesome_bandits_quest_brief|Necesito que alguien dé caza a esos molestos bandidos. Es un trabajo peligroso, pero creo que eres la persona adecuada para ello. ¿Qué opinas?^^[conseguirás {reg14} Puntos de Recursos de {s14}]
+dlga_troublesome_bandits_quest_brief:merchant_quest_taken_bandits|De acuerdo. Daré caza a esos bandidos.
 dlga_merchant_quest_taken_bandits:close_window|¿Lo harás? Me alegra mucho oír eso. Que tengas suerte.
 dlga_troublesome_bandits_quest_brief:merchant_quest_stall|Lo siento. No tengo tiempo para eso ahora mismo.
 dlga_merchant_quest_requested:merchant_quest_deal_with_night_bandits|¡Claro que tengo una misión para ti! Existe un grupo de bandidos sembrando el caos por los alrededores, y ya no sé cómo acabar con ellos. Han estado atacando por sorpresa y robando a reclutas borrachos, aprovechando la oscuridad de la noche, y desapareciendo rápidamente antes de que llegaran los guardias. No hemos sido capaces de capturar a uno solo de ellos. Solo atacan a personas aisladas, nunca se han atrevido a asaltar a los que van en grupo. Necesito a alguien que pueda enfrentarse a estos bandidos en solitario y acabe con ellos. Esta parece ser la única manera para hacerlo. ¿Estás a la altura de las circunstancias?
@@ -1051,8 +1051,8 @@ dlga_goods_trade_requested:goods_trade_completed|Claro, claro... echa un vistazo
 dlga_goods_trade_completed:goods_merchant_talk|¿Algo más?
 dlga_goods_merchant_talk:close_window|No, gracias.
 dlga_start:troublesome_bandits_intro_1|¿Qué? Vamos a matar. Robaremos tu comida y tus caballos y nos los comeremos. Y luego te comeremos a ti.
-; dlga_troublesome_bandits_intro_1:troublesome_bandits_intro_2|You'll regret causing trouble around these parts. You should have never left your holes.
-; dlga_troublesome_bandits_intro_2:close_window|When we're done with you, YOU will be the one to lie in the dirt!
+dlga_troublesome_bandits_intro_1:troublesome_bandits_intro_2|Vais a lamentar causar problemas en estas tierras. No deberíais haber salidos de vuestros agujeros.
+dlga_troublesome_bandits_intro_2:close_window|¡Cuando acabemos contigo, serás TÚ quien acabe en una agujero!
 dlga_start:fangorn_orcs_intro_1|¿Eh? Al Viejo no le gustará que interrumpas el trabajo de sus sirvientes.
 dlga_fangorn_orcs_intro_1:fangorn_orcs_intro_2|¡Dejad de hacer daño a este bosque y marchaos, o lo lamentaréis! 
 dlga_fangorn_orcs_intro_2:close_window|¡Jo, jo, jo! ¡Talaremos y quemaremos lo que nos apetezca! Una vez nos hagamos contigo...

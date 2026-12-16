@@ -8,14 +8,14 @@ pt_mound|Tumulo di eroe
 pt_pyre|Pira di eroe
 pt_wild_troll|Troll Selvaggio
 pt_raging_trolls|Troll Furiosi
-; pt_tribal_orcs|Rogue Goblins
-; pt_forest_bandits|Orc Brigands
+pt_tribal_orcs|Goblins Ribelli
+pt_forest_bandits|Orchi Briganti
 pt_mountain_bandits|Goblin di Montagna
 pt_steppe_bandits|Banditi Dunlandiani
 pt_sea_raiders|Corsari Rinnegati
 pt_deserters|Disertori
 pt_merchant_caravan|Carovana di mercanti
-; pt_troublesome_bandits|Troublesome Bandits
+pt_troublesome_bandits|Banditi Selvaggi
 pt_fangorn_orcs|Orchi Taglialegna
 pt_village_farmers|Contadini
 pt_spy_partners|Viandanti Sospetti
@@ -44,7 +44,7 @@ pt_woodmen_scouts|Esploratori dei Boschi
 pt_mordor_scouts|Esploratori di Mordor
 pt_morgul_scouts|Esploratori di Morgul
 pt_isengard_scouts|Esploratori di Isengard
-pt_isengard_scouts_warg|Cavalcatori di mannari di Isengard
+pt_isengard_scouts_warg|Cavalca-Warg di Isengard
 pt_harad_scouts|Esploratori di Harad
 pt_dunland_scouts|Esploratori Dunlandiani
 pt_umbar_scouts|Esploratori Corsari
@@ -150,9 +150,9 @@ pt_retreat_troops|Truppe di copertura
 pt_radagast|Viaggiatore Solitario
 pt_looters_new|Sciacalli
 pt_brigands|Briganti
-; pt_marauders|Marauders
-; pt_mirkwood_bandits|Mirkwood Bandits
-; pt_rhovanion_bandits|Rhovanion Bandits
-; pt_easterling_bandits|Easterling Bandits
-; pt_wolf_pack|Wolf Pack
-; pt_warg_pack|Warg Pack
+pt_marauders|Predoni
+pt_mirkwood_bandits|Banditi di Bosco Atro
+pt_rhovanion_bandits|Banditi del Rhovanion
+pt_easterling_bandits|Banditi Easterling
+pt_wolf_pack|Branco di Lupi
+pt_warg_pack|Branco di Warg
