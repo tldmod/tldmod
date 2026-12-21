@@ -2115,7 +2115,7 @@ scene_props = [
 ("mor_tower_a",0,"mor_tower_a","bo_mor_tower_a", []),
 ("evil_element",0,"evil_element","0", []),
 ("evil_tunnel_a",0,"evil_tunnel_a","bo_evil_tunnel_a", []),
-("minas_tirith_copy",0,"minas_tirith_new","0", []),
+("minas_tirith_copy",0,"minas_tirith_prop_far","0", []),
 
 ##### CENTER GUARDS ##### 
 #InVain: Changed helper meshes for all of these and randomized animation times; 

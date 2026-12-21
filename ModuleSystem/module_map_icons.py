@@ -186,7 +186,7 @@ map_icons = map_icons_scribbler + [
   ("helms_deep",mcn_no_shadow,"Helms_Deep", 0.7,0,[(ti_on_init_map_icon,[(store_trigger_param_1,":center"),(party_slot_eq,":center",slot_center_destroyed,1),(cur_map_icon_set_tableau_material, "tableau_icon_burnable","mesh_icon_helmsdeep")])]),
   ("henneth_annun",mcn_no_shadow,"henneth_annun", 0.4,0),
   ("isengard",mcn_no_shadow,"Isengard", 0.55,0,  1.8,1.8,0.0),
-  ("minas_tirith",mcn_no_shadow,"Minas_Tirith", 0.8,0, 0.0,-0.75,3.6,[(ti_on_init_map_icon,[(store_trigger_param_1,":center"),(party_slot_eq,":center",slot_center_destroyed,1),(cur_map_icon_set_tableau_material, "tableau_icon_burnable","mesh_icon_minastirith")])]),
+  ("minas_tirith",mcn_no_shadow,"minas_tirith_icon", 0.8,0, 0.0,-0.75,3.6,[(ti_on_init_map_icon,[(store_trigger_param_1,":center"),(party_slot_eq,":center",slot_center_destroyed,1),(cur_map_icon_set_tableau_material, "tableau_icon_burnable","mesh_icon_minastirith")])]),
   
   ("minasmorgul",mcn_no_shadow,"minasmorgul", 0.7,0),
   ("morannon",mcn_no_shadow,"Morannon", 1.0, 0, is_a_wb_map_icon and
