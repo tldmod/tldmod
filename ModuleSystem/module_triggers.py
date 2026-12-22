@@ -2136,9 +2136,6 @@ triggers = [
     (try_end),
 
     (val_clamp, ":ambush_count", 1, 15),
-    (assign, "$alarm_level", ":ambush_count"), #for tracking reinforcements in mission
-    (assign, "$meta_alarm", ":ambush_count"), #for post-battle menu
-    (assign, "$besieged_by_troop_for_menu",":ambush_troop"), #for post-battle menu
     
     (ge, ":ambush_troop", 1),
     
@@ -2176,6 +2173,9 @@ triggers = [
         (add_xp_to_troop, 200, ":max_wildcraft_owner"),
     (else_try),
         (lt, "$creature_ambush_counter", 1),
+        (assign, "$alarm_level", ":ambush_count"), #for tracking reinforcements in mission
+        (assign, "$meta_alarm", ":ambush_count"), #for post-battle menu
+        (assign, "$besieged_by_troop_for_menu",":ambush_troop"), #for post-battle menu
         (val_add, "$creature_ambush_counter", 1),
         #need to create a fake party, because the mission template assumes it's an actual encounter
         (set_spawn_radius, 1),
