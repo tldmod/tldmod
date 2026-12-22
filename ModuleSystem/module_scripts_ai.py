@@ -2531,8 +2531,8 @@ ai_scripts = [
          (gt, ":strength", fac_str_very_weak), #don't spawn hosts if faction is on the brink of defeat
          (try_begin), ## Kham - Lets give Gondor and Rohan more Hosts
             #(eq, "$gondor_ai_testing", 1),
-            (this_or_next|eq, ":faction_no", "fac_gondor"),
-			(eq, ":faction_no", "fac_rohan"),
+            (this_or_next|eq, ":troop_faction_no", "fac_gondor"),
+			(eq, ":troop_faction_no", "fac_rohan"),
 			(lt,":strength", 4500), #InVain: But only in the beginning or if they're in trouble
             (val_div, ":strength", 700), 
             #(display_message, "@Gondor AI Tweaks - Give more hosts"),

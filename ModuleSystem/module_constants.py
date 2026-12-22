@@ -1983,7 +1983,7 @@ center_list = [
 	[trp_gunda_captain, trp_town_50_weaponsmith, trp_town_50_horse_merchant, trp_village_1_elder, pt_gundabad_recruits, trp_knight_4_18,trp_i1_gunda_goblin,trp_i2_gunda_orc,trp_i3_gunda_orc_fighter,trp_i4_gunda_orc_warrior], 
 	[icon_mfc_gundabad],[500],[2,1,4,1,4,1], str_income_low, garrison_limit_evil_high, 2, tld_siegable_normal, tld_siege_battle_size_default),
 (p_town_goblin_south_outpost, [scn_goblin_south_outpost_center, -1, -1,-1,-1,scn_goblin_south_outpost_center_siege, mesh_town_evilcamp],
-	[trp_moria_captain, trp_smith_moria_s, trp_merchant_moria_s, trp_elder_moria_s, pt_moria_recruits, trp_knight_4_18,trp_i1_moria_snaga,trp_i2_moria_goblin,trp_a2_moria_goblin_archer,trp_i3_moria_large_goblin], 
+	[trp_moria_captain, trp_smith_moria_s, trp_merchant_moria_s, trp_elder_moria_s, pt_moria_recruits, trp_knight_4_2,trp_i1_moria_snaga,trp_i2_moria_goblin,trp_a2_moria_goblin_archer,trp_i3_moria_large_goblin], 
 	[icon_mfc_moria],[500],[2,1,4,1,4,1], str_income_low, garrison_limit_evil_high, 1, tld_siegable_always, tld_siege_battle_size_default),
 (p_town_gundabad_m_outpost, [scn_gundabad_mirkwood_outpost, -1, -1,-1,-1,scn_gundabad_mirkwood_outpost_siege, mesh_town_evilcamp],
 	[trp_gunda_captain, trp_smith_gundabad_m, trp_merchant_gundabad_m, trp_elder_gunda_m, pt_gundabad_recruits, trp_knight_4_17,trp_i1_gunda_goblin,trp_i2_gunda_orc,trp_i3_gunda_orc_fighter,trp_i4_gunda_orc_warrior], 
