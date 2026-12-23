@@ -7469,7 +7469,8 @@ scripts = [
         (party_slot_eq, ":cur_center", slot_center_theater, ":home_theater"), #TLD
         (party_slot_eq, ":cur_center", slot_center_is_besieged_by, -1),
         (val_add, ":no_centers", 1),
-        (party_slot_eq, ":cur_center", slot_town_lord, ":troop_no"),
+        (this_or_next|party_slot_eq, ":cur_center", slot_town_lord, ":troop_no"),
+        (troop_slot_eq, ":troop_no", slot_troop_home, ":cur_center"), #InVain
         (val_add, ":no_centers", 1000),
       (try_end),
       (gt, ":no_centers", 0), #Fail if there are no centers
@@ -7484,7 +7485,8 @@ scripts = [
         (party_slot_eq, ":cur_center", slot_center_is_besieged_by, -1),
         (val_sub, ":random_center", 1),
         (try_begin),
-          (party_slot_eq, ":cur_center", slot_town_lord, ":troop_no"),
+          (this_or_next|party_slot_eq, ":cur_center", slot_town_lord, ":troop_no"),
+          (troop_slot_eq, ":troop_no", slot_troop_home, ":cur_center"), #InVain
           (val_sub, ":random_center", 1000),
         (try_end),
         (lt, ":random_center", 0),
@@ -11327,6 +11329,11 @@ scripts = [
     [ (store_script_param_1, ":troop_no"),
       #(store_troop_faction, ":troop_faction", ":troop_no"),
       (troop_get_slot, ":troop_faction", ":troop_no", slot_troop_original_faction), #Invain, so it tracks exiles
+      (try_begin), #fallback
+        (le, ":troop_faction", 0),
+        (store_troop_faction, ":troop_faction", ":troop_no"),
+        (troop_set_slot, ":troop_no", slot_troop_original_faction, ":troop_faction"),
+      (try_end),
       (troop_get_slot, ":party_no", ":troop_no", slot_troop_leaded_party),
         # (call_script, "script_find_random_nearby_friendly_town", ":party_no", 0),
         # (assign, ":nearby_center", reg0),
@@ -11397,6 +11404,7 @@ scripts = [
           (call_script, "script_cf_reinforce_party", ":party_no"),
         (else_try),
           (gt, ":party_size", ":ideal_top_size"),
+          (gt, ":party_no", 0),
           (party_get_num_companion_stacks, ":num_stacks", ":party_no"),
           (assign, ":total_regulars", 0),
           (assign, ":total_regular_levels", 0),
@@ -29036,6 +29044,8 @@ command_cursor_scripts = [
             (troop_set_slot, "trp_knight_3_2", slot_troop_retainer_troop, "trp_i6_corsair_guard"), #umbar guard
             (troop_set_slot, "trp_knight_3_3", slot_troop_retainer_troop, "trp_i6_corsair_guard"), #umbar guard
             (troop_set_slot, "trp_woodelf_lord", slot_troop_retainer_troop, "trp_i6_greenwood_2h_axeman"), #Greenwood guard
+            (troop_set_slot, "trp_aragorn", slot_troop_retainer_troop, "trp_c6_gon_tower_knight"), 
+            (troop_set_slot, "trp_knight_3_13", slot_troop_retainer_troop, "trp_c5_arnor_knight"), #Dunedain
         ]),
     #Retainers End
 
@@ -29846,9 +29856,12 @@ command_cursor_scripts = [
         (call_script, "script_hero_leader_killed_abstractly", ":lord",":mouth_party"),
         (troop_set_slot, ":lord", slot_troop_killed_by, "trp_mordor_lord"),
     (try_end),
+    (troop_set_slot, "trp_aragorn", slot_troop_occupation, slto_kingdom_hero),
+    (troop_set_slot, "trp_aragorn", slot_troop_home, "p_town_minas_tirith"),
+    (party_set_slot, "p_town_minas_tirith", slot_town_lord, "trp_knight_1_7"),
     (faction_set_slot, "fac_gondor", slot_faction_marshall, "trp_aragorn"),
     (faction_set_slot, "fac_gondor", slot_faction_leader, "trp_knight_1_7"),
-    #todo: Notification menu
+    (call_script, "script_update_all_notes"),
     (store_current_day, ":cur_day"),
     (store_random_in_range, ":waiting_time", 5, 10),
     (val_add, ":cur_day", ":waiting_time"),
@@ -33502,7 +33515,8 @@ if is_a_wb_script==1:
            (ge, ":town_lord", 0),
            (assign, ":banner_troop", ":town_lord"),
          (else_try), #hosts
-           (party_slot_eq, ":agent_party", slot_party_type, spt_kingdom_hero_party),
+           (this_or_next|party_slot_eq, ":agent_party", slot_party_type, spt_kingdom_hero_party),
+           (party_slot_eq, ":agent_party", slot_party_type, spt_kingdom_hero_alone),
            #(             eq, ":agent_party", "p_main_party"),
            (party_get_num_companion_stacks, ":num_stacks", ":agent_party"),
            (gt, ":num_stacks", 0),
@@ -33546,6 +33560,11 @@ if is_a_wb_script==1:
          (val_sub, ":banner_spr", banner_scene_props_begin),
          (store_add, ":banner_mesh", ":banner_spr", arms_meshes_begin),
        (try_end),
+       
+        (try_begin), #slot allows to set custom banner meshes outside of range
+            (troop_slot_ge, ":banner_troop", slot_troop_banner_mesh, 1),
+            (troop_get_slot, ":banner_mesh", ":banner_troop", slot_troop_banner_mesh),
+        (try_end),
        
        (try_begin),
          (ge, ":subfaction", 1), 

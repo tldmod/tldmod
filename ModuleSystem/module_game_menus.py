@@ -14267,6 +14267,7 @@ All faithful commanders of the west are summoned to join them there, to strike f
     
     #set up Aragorn for tableau
     (troop_set_slot, "trp_aragorn", slot_troop_banner_scene_prop, "spr_banner_a"), #not yet royal banner
+    (troop_set_slot, "trp_aragorn", slot_troop_banner_mesh, "mesh_banner_aragorn"),
     (troop_add_item, "trp_aragorn", "itm_gon_leader_surcoat_cloak", imod_lordly),
     (troop_add_item, "trp_aragorn", "itm_gondor_leader_helm"),
     (troop_add_item, "trp_aragorn", "itm_gondor_heavy_greaves"),
@@ -14275,6 +14276,7 @@ All faithful commanders of the west are summoned to join them there, to strike f
     (troop_equip_items, "trp_aragorn"),
     (troop_set_slot, "trp_aragorn", slot_troop_occupation, slto_kingdom_hero),
     (troop_set_faction, "trp_aragorn", "fac_gondor"),
+    (troop_set_slot, "trp_aragorn", slot_troop_home, "p_town_minas_tirith"),
     
     (set_game_menu_tableau_mesh, "tableau_troop_note_mesh", "trp_aragorn", pos0)    ],
     
@@ -14300,6 +14302,13 @@ All faithful commanders of the west are summoned to join them there, to strike f
     
     (call_script, "script_update_troop_notes", "trp_aragorn"),
     (call_script, "script_update_all_notes"),
+    (troop_set_slot, "trp_gimli", slot_troop_lord, "trp_aragorn"),
+    (troop_set_slot, "trp_gimli", slot_troop_occupation, slto_kingdom_companion),
+    (troop_set_slot, "trp_gimli", slot_troop_lord_relation_string, str_commander),
+    (troop_set_slot, "trp_legolas", slot_troop_lord, "trp_aragorn"),
+    (troop_set_slot, "trp_legolas", slot_troop_occupation, slto_kingdom_companion),
+    (troop_set_slot, "trp_legolas", slot_troop_lord_relation_string, str_commander),
+    (troop_set_slot, "trp_aragorn", slot_troop_occupation, 0), #reset Aragorn so he's not spawned as a regular hero yet
     
     #set up advance camp and start quest
     (faction_get_slot, ":adv_camp", "fac_gondor", slot_faction_advance_camp),
@@ -14367,7 +14376,9 @@ All faithful commanders of the west are summoned to join them there, to strike f
  ("return_of_the_king",0,
    "{!}^^{s15}",
     "none",
-    [   (call_script, "script_get_victory_mesh_per_troop", "trp_aragorn"),
+    [   
+        (troop_set_faction, "trp_aragorn", "fac_gondor"),
+        (call_script, "script_get_victory_mesh_per_troop", "trp_aragorn"),
 		(set_background_mesh, reg0),
 		(set_fixed_point_multiplier, 100),
 		(position_set_x, pos0, 65),
@@ -14417,7 +14428,6 @@ All faithful commanders of the west are summoned to join them there, to strike f
             (party_slot_eq, ":cur_center", slot_town_lord, ":cur_leader"),
             (party_set_slot, ":cur_center", slot_town_lord, "trp_aragorn"),
         (try_end),
-        (troop_set_faction, "trp_aragorn", "fac_gondor"),
         (troop_set_slot, "trp_aragorn", slot_troop_original_faction, "fac_gondor"),
         (troop_set_slot, "trp_aragorn", slot_troop_occupation, slto_kingdom_hero),
         (troop_set_slot, "trp_aragorn", slot_troop_prisoner_of_party, -1),
@@ -14425,13 +14435,10 @@ All faithful commanders of the west are summoned to join them there, to strike f
         (troop_set_slot, "trp_aragorn", slot_troop_home, "p_town_minas_tirith"),
         (faction_set_slot, "fac_gondor", slot_faction_leader, "trp_aragorn"),
         (faction_set_slot,"fac_gondor",slot_faction_marshall,"trp_aragorn"),
-        (troop_set_slot, "trp_gimli", slot_troop_lord, "trp_aragorn"),
-        (troop_set_slot, "trp_gimli", slot_troop_occupation, slto_kingdom_companion),
-        (troop_set_slot, "trp_gimli", slot_troop_lord_relation_string, str_commander),
-        (troop_set_slot, "trp_legolas", slot_troop_lord, "trp_aragorn"),
-        (troop_set_slot, "trp_legolas", slot_troop_occupation, slto_kingdom_companion),
-        (troop_set_slot, "trp_legolas", slot_troop_lord_relation_string, str_commander),
-        (call_script, "script_create_kingdom_hero_party", "trp_aragorn", "p_town_minas_tirith"),
+        (try_begin),
+            (neg|troop_slot_ge, "trp_aragorn", slot_troop_leaded_party, 1),
+            (call_script, "script_create_kingdom_hero_party", "trp_aragorn", "p_town_minas_tirith"),
+        (try_end),
         (party_set_slot, "p_town_dol_amroth", slot_town_lord, "trp_knight_1_3"),
         (call_script, "script_update_all_notes"),
         

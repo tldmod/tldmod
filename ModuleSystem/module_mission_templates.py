@@ -3845,7 +3845,7 @@ mission_templates = [ # not used in game
       (agent_get_troop_id, ":troop_id", ":agent_no"),
       (troop_get_type, ":type", ":troop_id"),
       (eq, ":type", tf_troll),
-      (neg, ":troop_id", "trp_ent"),
+      (neq, ":troop_id", "trp_ent"),
       (neg|troop_is_hero, ":troop_id"),
       (agent_get_team, ":troll_team", ":agent_no"),
       (team_get_slot, ":troll_count", ":troll_team", slot_team_troll_count),
@@ -3874,7 +3874,8 @@ mission_templates = [ # not used in game
         (neq, ":troop_no", trp_ent),
         (neg|is_between, ":troop_no", trp_treebeard, trp_gandalf), #ent heroes
         (troop_get_type, ":race", ":troop_no"),
-        (neg|troop_is_hero, ":troop_id"),
+        (eq, ":race", tf_troll),
+        (neg|troop_is_hero, ":troop_no"),
         (agent_get_team, ":team", ":agent"),
         (team_get_slot, ":troll_count", ":team", slot_team_troll_count),
         (try_begin),

@@ -1317,7 +1317,7 @@ new_companions_end = trp_npc27 + 1
 #this range collects _all_ heroes that can potentially lead a party, but also many random troops in between. 
 #All ranges need to check for slot_troop_occupation = slto_kingdom_hero!
 heroes_begin = companions_begin
-heroes_end   = new_companions_end 
+heroes_end   = trp_gimli + 1 
 
 soldiers_begin = trp_farmer
 soldiers_end = trp_mirkwood_walker_1

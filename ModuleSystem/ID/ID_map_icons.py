@@ -250,3 +250,4 @@ icon_gandalf = 248
 icon_nazgul = 249
 icon_shrubbery = 250
 icon_gondor_beacon = 251
+icon_mfp_gondor_k_aragorn = 252

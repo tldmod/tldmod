@@ -254,7 +254,7 @@ map_icons = map_icons_scribbler + [
   ("ford_rocks",0,"ford_rocks", 0.6, 0),
 
   # party map banners, each followed by king vesion
-   ("mfp_gondor",    0,"map_flag_gondor_lord", banner_scale,0),
+   ("mfp_gondor",    0,"map_flag_gondor_lord_new", banner_scale,0),
    ("mfp_gondor_k",  0,"map_flag_gondor_king", banner_scale,0),
    ("mfp_rohan",     0,"map_flag_rohan_lord", banner_scale,0),
    ("mfp_rohan_k",   0,"map_flag_rohan_king", banner_scale,0),
@@ -339,5 +339,7 @@ map_icons = map_icons_scribbler + [
 
 # Gondor Beacons
   ("gondor_beacon",mcn_no_shadow,"gondor_beacon_1", 1,0),
+  
+  ("mfp_gondor_k_aragorn",  0,"map_flag_gondor_king_new", banner_scale,0),
 
 ]
