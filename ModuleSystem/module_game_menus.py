@@ -14403,6 +14403,7 @@ All faithful commanders of the west are summoned to join them there, to strike f
         (troop_set_note_available, "trp_gondor_lord", 0),
         (try_begin),
             (gt, ":denethor_party", 0),
+            (party_is_active, ":denethor_party"),
             (party_detach, ":denethor_party"),
             (call_script, "script_safe_remove_party", ":denethor_party"),
         (try_end),

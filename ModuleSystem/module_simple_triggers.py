@@ -3091,6 +3091,7 @@ simple_triggers = [
         
         #CC: spawn mordor legions of old when mordor strength is <= 2000, and mordor is the only (eye) faction left.
         (try_begin),
+          (eq, "$lore_mode", 0),
           (eq, ":faction", "fac_mordor"),
           (neg|faction_slot_ge, ":faction", slot_faction_guardian_party_spawned, 2), #CC: We use this to track wether or not the legions have been spawned.
           (neg|faction_slot_ge, ":faction", slot_faction_strength, fac_str_guardian), #CC: Skip if the faction isn't weak enough

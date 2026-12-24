@@ -1553,7 +1553,7 @@ custom_troll_hitting_new = ((is_a_wb_mt==1) and [
     (agent_set_slot, "$current_player_agent", slot_agent_troll_uncontrollable, 0),
     (display_message, "@Your battle-fury has faded."),
     (agent_get_slot, ":hp_shield", "$current_player_agent", slot_agent_hp_shield),
-    (troop_get_slot, ":old_hp_shield", "$current_player_agent", slot_troop_hp_shield),
+    (troop_get_slot, ":old_hp_shield", "trp_player", slot_troop_hp_shield),
     (val_min, ":hp_shield", ":old_hp_shield"),
     (troop_set_slot, "trp_player", slot_troop_hp_shield, ":hp_shield"), 
     (agent_get_slot, ":damage_mod", "$current_player_agent", slot_agent_base_damage_multi),
