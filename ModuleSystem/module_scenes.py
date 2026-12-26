@@ -316,8 +316,8 @@ scenes = [
 ("east_osgiliath_siege",sf_generate,"none","none",(0,0),(200,200),-100,"0x00000007300005004009c5a200000f5200005bd50000739d",[],[],"outer_terrain_osgiliath_9"),
 ("cirith_ungol_siege"    ,sf_generate,"none", "none",(0,0),(100,100),-100,"0x00000002200e95140006398d0000372f00004a8900005ff2",[],[],"outer_terrain_rohan"),
 # various battlefield scenes, use these slots for future sieges
-("custom_1" ,sf_generate,"none","none",(0,0),(200,200),-0.5,"0x0000000130000500c008521a0000783b00002d1a000012bc",[],[],"New_outer_terrain_anduin"), #plain big
-("custom_2" ,sf_generate,"none","none",(0,0),(200,200),-0.5,"0x0000000130000500c008521a000050f800005047000065ea",[],[],"New_outer_mountains2east_ithilien"), #plain med
+("custom_1" ,sf_generate,"none","none",(0,0),(200,200),-0.5,"0x0000000230000500400691a400003efe00004b34000059be",[],[],"outer_terrain_plain"), #plain big
+("custom_2" ,sf_generate,"none","none",(0,0),(200,200),-0.5,"0x0000000230000500400691a400003efe00004b34000059be",[],[],"outer_terrain_plain"), #plain med
 ("custom_3" ,sf_generate,"none","none",(0,0),(200,200),-0.5,"0x0000000130000500c008521a000050f80000504700000261",[],[],"New_outer_mountains2east_ithilien"), #plain small
 ("custom_4" ,sf_generate,"none","none",(0,0),(200,200),-0.5,"0x0000000130000500c008521a000050f80000504700003e85",[],[],"New_outer_mountains2east_ithilien"), 	#steppe big
 ("custom_5" ,sf_generate,"none","none",(0,0),(200,200),-0.5,"0x0000000130000500c008521a000050f8000050470000199c",[],[],"New_outer_mountains2east_ithilien"),	#steppe med
@@ -557,10 +557,10 @@ scenes = [
 ("lebennin_coast_4" ,sf_generate|sf_randomize,"none","none",(0,0),( 100, 100),-100.0,"0x000000003c6005000006cdb00000339200005bd50000739d",[],[],"New_outer_terrain_seaside_north_1"), #randomized coast
 ("pelennor_1" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000003300005000009c5a20000132600005bd50000739d",[],[],"New_outer_terrain_tirith_1"), #Minas Tirith in the distance
 ("pelennor_2" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000000300009b500058d63000062dc00005bd50000739d",[],[],"New_outer_terrain_tirith_1"), #Minas Tirith in the distance
-("village_gondor_battlefield_1" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000000a00005000006118400005c3000004b3400005792",[],[],"outer_mountains2south"), # Gondor village
-("village_gondor_battlefield_2" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000000a00005000006118400005c3000004b3400005792",[],[],"outer_mountains2south"), # Gondor village
-("scout_camp_gondor_battlefield_1" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000001a6681da50003ccef00005c3000004b34000071fb",[],[],"outer_mountains2south"), # Gondor village ruins
-("scout_camp_gondor_battlefield_2" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000001a6681da50003ccef00005c3000004b34000071fb",[],[],"outer_mountains2south"), # Gondor village ruins
+("pelennor_3" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x0000000230000500400691a400003efe00004b34000059be",[],[],"outer_terrain_plain"), #Minas Tirith in the distance
+("pelennor_4" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000000300009b500058d63000062dc00005bd50000739d",[],[],"New_outer_terrain_tirith_1"), #placeholder
+("pelennor_5" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000000300009b500058d63000062dc00005bd50000739d",[],[],"New_outer_terrain_tirith_1"), #placeholder
+("pelennor_6" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000000300009b500058d63000062dc00005bd50000739d",[],[],"New_outer_terrain_tirith_1"), #placeholder
 
 #sea battle scenes
 ("sea_battle_south" ,sf_generate,"none","none",(0,0),(200,200),-0.5,"0x000000073000050000084e13000006b700007d8d000025fd",[],[],"New_outer_terrain_seaside_east_1"),
@@ -697,6 +697,11 @@ scenes = [
 
 #reversed Morannon siege for quest
 ("morannon_quest_battle"    ,sf_generate,"none", "none",(0,0),(100,100),-100,"0x00000007300005004009c5a200000f5200005bd50000739d",[],[],"outer_mountains2west_mordor"),
+
+("village_gondor_battlefield_1" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000000a00005000006118400005c3000004b3400005792",[],[],"outer_mountains2south"), # Gondor village
+("village_gondor_battlefield_2" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000000a00005000006118400005c3000004b3400005792",[],[],"outer_mountains2south"), # Gondor village
+("scout_camp_gondor_battlefield_1" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000001a6681da50003ccef00005c3000004b34000071fb",[],[],"outer_mountains2south"), # Gondor village ruins
+("scout_camp_gondor_battlefield_2" ,sf_generate,"none","none",(0,0),( 100, 100),-100.0,"0x00000001a6681da50003ccef00005c3000004b34000071fb",[],[],"outer_mountains2south"), # Gondor village ruins
 
 # Non-campaign scenes (these can savely be kept at the end of the file and moved with each extension, whereas campaign scenes are stored within savegame files, for whatever reason)
 # Tutorial Scenes

@@ -13630,22 +13630,26 @@ scripts = [
 	        	(assign,":scene_to_use","scn_lebennin_4"), #custom flower hills
 	        (else_try),
 	        	(is_between,":scene",40,42),
+                (eq, ":small_scene", 1), 
 	        	(assign,":scene_to_use","scn_village_gondor_battlefield_1"), # Gondor village
 	        (else_try),
 	        	(is_between,":scene",42,44),
+                (eq, ":small_scene", 1), 
 	        	(assign,":scene_to_use","scn_village_gondor_battlefield_2"), # Gondor village
 	        (else_try),
 	        	(is_between,":scene",44,46),
+                (eq, ":small_scene", 1), 
 	        	(assign,":scene_to_use","scn_scout_camp_gondor_battlefield_1"), # Gondor village ruins
 	        (else_try),
 	        	(is_between,":scene",46,48),
+                (eq, ":small_scene", 1), 
 	        	(assign,":scene_to_use","scn_scout_camp_gondor_battlefield_2"), # Gondor village ruins
 	        (else_try),
 				(assign, ":native_terrain_to_use", rt_plain),  # gondor default
 			(try_end),
 	(else_try), #Pelennor fields
 		(eq,":region",region_pelennor), #InVain: Keep this AFTER Minas_Tirith_outside and Osgiliath_Outskirts landmark scenes!
-		(store_random_in_range, ":scene_to_use", "scn_pelennor_1", "scn_village_gondor_battlefield_1"),
+		(store_random_in_range, ":scene_to_use", "scn_pelennor_1", "scn_pelennor_4"),
 #InVain new landmark scenes end
 	(else_try),
 		(eq,":landmark","p_town_isengard"),
@@ -13743,18 +13747,22 @@ scripts = [
 			(store_random_in_range, ":scene", 1, 200),
 	        (try_begin),
 	        	(is_between,":scene",0,5),
+                (eq, ":small_scene", 1), 
 	        	(assign,":scene_to_use","scn_village_gondor_battlefield_1"), #InVain: Gondor village
 				(assign, "$small_scene_used", 1),
 	        (else_try),
 	        	(is_between,":scene",5,10),
+                (eq, ":small_scene", 1), 
 	        	(assign,":scene_to_use","scn_village_gondor_battlefield_2"), #InVain: Gondor village
 				(assign, "$small_scene_used", 1),
 	        (else_try),
 	        	(is_between,":scene",10,15),
+                (eq, ":small_scene", 1), 
 	        	(assign,":scene_to_use","scn_scout_camp_gondor_battlefield_1"), #InVain: Gondor village ruins
 				(assign, "$small_scene_used", 1),
 	        (else_try),
 	        	(is_between,":scene",15,20),
+                (eq, ":small_scene", 1), 
 	        	(assign,":scene_to_use","scn_scout_camp_gondor_battlefield_2"), #InVain: Gondor village ruins
 				(assign, "$small_scene_used", 1),
 	        (else_try),
