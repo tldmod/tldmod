@@ -1766,7 +1766,7 @@ simple_triggers = [
       (troop_get_slot, ":faction_marshall_party", ":faction_marshall", slot_troop_leaded_party),
       (gt, ":faction_marshall_party", 0),
       (assign, ":has_no_quests", 1),
-      (try_for_range, ":cur_quest", lord_quests_begin, lord_quests_end),
+      (try_for_range, ":cur_quest", lord_quests_begin, lord_quests_end_2),
         (check_quest_active, ":cur_quest"),
         (quest_slot_eq, ":cur_quest", slot_quest_giver_troop, ":faction_marshall"),
         (assign, ":has_no_quests", 0),
